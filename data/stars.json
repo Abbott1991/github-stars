@@ -1,9 +1,482 @@
 {
  "fetched_at": "2026-12-30 11:11:01",
- "total": 396,
+ "total_unique": 396,
+ "total_rows": 397,
+ "categories": [
+  {
+   "name": "IOS/MAC",
+   "count": 17,
+   "subcategories": [
+    {
+     "name": "系统与虚拟机",
+     "count": 4
+    },
+    {
+     "name": "侧载与 IPA 工具",
+     "count": 5
+    },
+    {
+     "name": "阅读与影音",
+     "count": 3
+    },
+    {
+     "name": "软件合集与 TestFlight",
+     "count": 2
+    },
+    {
+     "name": "账号、通知与创作",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "skills",
+   "count": 12,
+   "subcategories": [
+    {
+     "name": "技能库与技能蒸馏",
+     "count": 4
+    },
+    {
+     "name": "短剧与视频创作技能",
+     "count": 4
+    },
+    {
+     "name": "平台 MCP 与自动化",
+     "count": 2
+    },
+    {
+     "name": "模型接入与提示词",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "Web应用",
+   "count": 9,
+   "subcategories": [
+    {
+     "name": "博客主题",
+     "count": 1
+    },
+    {
+     "name": "域名、访问加速与证书",
+     "count": 3
+    },
+    {
+     "name": "网站检测与数据提取",
+     "count": 3
+    },
+    {
+     "name": "服务器运维与 SSH",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "Win系统",
+   "count": 53,
+   "subcategories": [
+    {
+     "name": "系统优化与清理",
+     "count": 7
+    },
+    {
+     "name": "激活、补丁与 Office 工具",
+     "count": 5
+    },
+    {
+     "name": "远程控制、终端与网络",
+     "count": 7
+    },
+    {
+     "name": "文件、剪贴板与传输",
+     "count": 5
+    },
+    {
+     "name": "桌面美化与效率工具",
+     "count": 13
+    },
+    {
+     "name": "安卓子系统与 macOS 虚拟机",
+     "count": 6
+    },
+    {
+     "name": "文档、媒体与 AI 工具",
+     "count": 7
+    },
+    {
+     "name": "自动化与其他实用工具",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "书文译",
+   "count": 17,
+   "subcategories": [
+    {
+     "name": "电子书阅读器",
+     "count": 3
+    },
+    {
+     "name": "书源与电子书资源",
+     "count": 4
+    },
+    {
+     "name": "格式转换、文档与 OCR",
+     "count": 4
+    },
+    {
+     "name": "翻译与 OCR",
+     "count": 4
+    },
+    {
+     "name": "AI 写作与开发库",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "人工智能",
+   "count": 28,
+   "subcategories": [
+    {
+     "name": "对话与写作助手",
+     "count": 4
+    },
+    {
+     "name": "Agent 与工作流",
+     "count": 9
+    },
+    {
+     "name": "本地推理与模型",
+     "count": 4
+    },
+    {
+     "name": "生成、提示词与技能",
+     "count": 10
+    },
+    {
+     "name": "其他（暂无简介）",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "传输",
+   "count": 27,
+   "subcategories": [
+    {
+     "name": "BT 与磁力",
+     "count": 4
+    },
+    {
+     "name": "通用与视频下载器",
+     "count": 8
+    },
+    {
+     "name": "网盘客户端与解析",
+     "count": 9
+    },
+    {
+     "name": "网盘搜索、转存与分享",
+     "count": 5
+    },
+    {
+     "name": "远程与其它",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "其他",
+   "count": 3,
+   "subcategories": [
+    {
+     "name": "房产与业务相关",
+     "count": 2
+    },
+    {
+     "name": "内容运营与矩阵采集",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "学习",
+   "count": 10,
+   "subcategories": [
+    {
+     "name": "编程与 AI 课程",
+     "count": 5
+    },
+    {
+     "name": "教材与知识库",
+     "count": 3
+    },
+    {
+     "name": "安全学习与项目资源",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "安卓",
+   "count": 13,
+   "subcategories": [
+    {
+     "name": "短信与通知转发",
+     "count": 3
+    },
+    {
+     "name": "电脑互联与投屏",
+     "count": 3
+    },
+    {
+     "name": "玩机与开发工具",
+     "count": 4
+    },
+    {
+     "name": "电视与桌面系统",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "影音",
+   "count": 57,
+   "subcategories": [
+    {
+     "name": "TVBox 与电视端播放",
+     "count": 11
+    },
+    {
+     "name": "桌面/手机影视与聚合客户端",
+     "count": 11
+    },
+    {
+     "name": "IPTV 直播源与工具",
+     "count": 9
+    },
+    {
+     "name": "视频下载工具",
+     "count": 3
+    },
+    {
+     "name": "音乐播放器与音源",
+     "count": 9
+    },
+    {
+     "name": "语音、AI 音频与配音",
+     "count": 9
+    },
+    {
+     "name": "视频剪辑与创作",
+     "count": 3
+    },
+    {
+     "name": "其他",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "浏览器",
+   "count": 15,
+   "subcategories": [
+    {
+     "name": "书签管理与主页",
+     "count": 3
+    },
+    {
+     "name": "资源嗅探与下载",
+     "count": 3
+    },
+    {
+     "name": "页面增强与预览",
+     "count": 4
+    },
+    {
+     "name": "工具、资讯与数据导出",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "name": "游戏",
+   "count": 4,
+   "subcategories": [
+    {
+     "name": "Steam 增强",
+     "count": 1
+    },
+    {
+     "name": "游戏修改与加速",
+     "count": 2
+    },
+    {
+     "name": "跨平台游戏移植",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "生活",
+   "count": 11,
+   "subcategories": [
+    {
+     "name": "取名、证书、二维码等生成工具",
+     "count": 4
+    },
+    {
+     "name": "生活指南与理财",
+     "count": 3
+    },
+    {
+     "name": "微信与头像",
+     "count": 2
+    },
+    {
+     "name": "查询与安全测试",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "科学上网",
+   "count": 85,
+   "subcategories": [
+    {
+     "name": "代理客户端与 VPN",
+     "count": 13
+    },
+    {
+     "name": "代理面板与服务端",
+     "count": 13
+    },
+    {
+     "name": "订阅管理、转换与检测",
+     "count": 4
+    },
+    {
+     "name": "分流规则与去广告",
+     "count": 12
+    },
+    {
+     "name": "QX/小火箭脚本与配置",
+     "count": 20
+    },
+    {
+     "name": "免费节点与订阅获取",
+     "count": 6
+    },
+    {
+     "name": "Cloudflare IP 优选与加速",
+     "count": 5
+    },
+    {
+     "name": "软路由、OpenWrt 与 HomeLab",
+     "count": 8
+    },
+    {
+     "name": "教程、图标与其他",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "网站源码",
+   "count": 12,
+   "subcategories": [
+    {
+     "name": "网址导航",
+     "count": 3
+    },
+    {
+     "name": "博客与个人主页",
+     "count": 3
+    },
+    {
+     "name": "文件管理与分享",
+     "count": 1
+    },
+    {
+     "name": "问答、问卷与商城系统",
+     "count": 3
+    },
+    {
+     "name": "影视与 AI 开发",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "网络安全",
+   "count": 5,
+   "subcategories": [
+    {
+     "name": "安全资源与综合工具",
+     "count": 2
+    },
+    {
+     "name": "测试与攻击工具",
+     "count": 2
+    },
+    {
+     "name": "解密与编码工具",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "青龙面板",
+   "count": 10,
+   "subcategories": [
+    {
+     "name": "青龙面板与加速",
+     "count": 2
+    },
+    {
+     "name": "京东脚本",
+     "count": 2
+    },
+    {
+     "name": "网盘签到与转存",
+     "count": 3
+    },
+    {
+     "name": "电信与茅台签到预约",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "未分类",
+   "count": 9,
+   "subcategories": [
+    {
+     "name": "系统与桌面工具",
+     "count": 2
+    },
+    {
+     "name": "下载与图像工具",
+     "count": 2
+    },
+    {
+     "name": "网站、博客与证书",
+     "count": 4
+    },
+    {
+     "name": "学习教程",
+     "count": 1
+    }
+   ]
+  }
+ ],
  "items": [
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "系统与虚拟机",
    "full_name": "NSRingo/iRingo",
    "url": "https://github.com/NSRingo/iRingo",
@@ -12,13 +485,10 @@
    "language": "",
    "stars": 10687,
    "forks": 366,
-   "updated": "2026-03-27T02:03:32Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-03-27T02:03:32Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "系统与虚拟机",
    "full_name": "utmapp/UTM",
    "url": "https://github.com/utmapp/UTM",
@@ -27,13 +497,10 @@
    "language": "Swift",
    "stars": 37687,
    "forks": 1963,
-   "updated": "2026-11-18T09:02:56Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-11-18T09:02:56Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "系统与虚拟机",
    "full_name": "Lakr233/vphone-cli",
    "url": "https://github.com/Lakr233/vphone-cli",
@@ -42,13 +509,10 @@
    "language": "Swift",
    "stars": 17780,
    "forks": 2081,
-   "updated": "2026-12-29T09:18:50Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-29T09:18:50Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "系统与虚拟机",
    "full_name": "luoxuhai/Alock",
    "url": "https://github.com/luoxuhai/Alock",
@@ -57,13 +521,10 @@
    "language": "TypeScript",
    "stars": 613,
    "forks": 52,
-   "updated": "2023-03-24T11:09:36Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2023-03-24T11:09:36Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "侧载与 IPA 工具",
    "full_name": "claration/impactor",
    "url": "https://github.com/claration/impactor",
@@ -72,13 +533,10 @@
    "language": "Rust",
    "stars": 4089,
    "forks": 338,
-   "updated": "2026-11-17T00:49:25Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-11-17T00:49:25Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "侧载与 IPA 工具",
    "full_name": "noneedtobesad7-sketch/Livebox",
    "url": "https://github.com/noneedtobesad7-sketch/Livebox",
@@ -87,13 +545,10 @@
    "language": "Swift",
    "stars": 27,
    "forks": "",
-   "updated": "2026-12-19T17:49:25Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-19T17:49:25Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "侧载与 IPA 工具",
    "full_name": "githubdulong/LCUpdateChecker",
    "url": "https://github.com/githubdulong/LCUpdateChecker",
@@ -102,13 +557,10 @@
    "language": "Objective-C",
    "stars": 178,
    "forks": 4,
-   "updated": "2026-12-30T02:45:07Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-30T02:45:07Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "侧载与 IPA 工具",
    "full_name": "sngxpro3/Getipa",
    "url": "https://github.com/sngxpro3/Getipa",
@@ -117,13 +569,10 @@
    "language": "Swift",
    "stars": 77,
    "forks": 5,
-   "updated": "2026-12-24T14:54:27Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-24T14:54:27Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "侧载与 IPA 工具",
    "full_name": "Re13orn/IPA-Decrypt",
    "url": "https://github.com/Re13orn/IPA-Decrypt",
@@ -132,13 +581,10 @@
    "language": "Go",
    "stars": 855,
    "forks": 90,
-   "updated": "2026-12-30T02:30:38Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-30T02:30:38Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "阅读与影音",
    "full_name": "Aidoku/Aidoku",
    "url": "https://github.com/Aidoku/Aidoku",
@@ -147,13 +593,10 @@
    "language": "Swift",
    "stars": 4979,
    "forks": 380,
-   "updated": "2026-12-19T02:29:25Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-19T02:29:25Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "阅读与影音",
    "full_name": "Aminark/legado-ios",
    "url": "https://github.com/Aminark/legado-ios",
@@ -162,13 +605,10 @@
    "language": "Swift",
    "stars": 562,
    "forks": 131,
-   "updated": "2026-12-28T02:07:14Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-28T02:07:14Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "阅读与影音",
    "full_name": "jo32/tvbox-silicon",
    "url": "https://github.com/jo32/tvbox-silicon",
@@ -177,13 +617,10 @@
    "language": "Swift",
    "stars": 884,
    "forks": 238,
-   "updated": "2026-12-29T21:27:14Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-29T21:27:14Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "软件合集与 TestFlight",
    "full_name": "pluwen/awesome-testflight-link",
    "url": "https://github.com/pluwen/awesome-testflight-link",
@@ -192,13 +629,10 @@
    "language": "Python",
    "stars": 5816,
    "forks": 295,
-   "updated": "2026-12-29T10:51:00Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-29T10:51:00Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "软件合集与 TestFlight",
    "full_name": "jaywcjlove/awesome-mac",
    "url": "https://github.com/jaywcjlove/awesome-mac",
@@ -207,13 +641,10 @@
    "language": "Swift",
    "stars": 122060,
    "forks": 12079,
-   "updated": "2026-12-29T18:46:14Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-29T18:46:14Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "账号、通知与创作",
    "full_name": "pplulee/appleid_auto",
    "url": "https://github.com/pplulee/appleid_auto",
@@ -222,13 +653,10 @@
    "language": "PHP",
    "stars": 986,
    "forks": 174,
-   "updated": "2024-03-13T11:05:13Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2024-03-13T11:05:13Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "账号、通知与创作",
    "full_name": "Finb/Bark",
    "url": "https://github.com/Finb/Bark",
@@ -237,13 +665,10 @@
    "language": "Swift",
    "stars": 9859,
    "forks": 795,
-   "updated": "2026-12-30T01:40:44Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-30T01:40:44Z"
   },
   {
-   "list": "IOS/MAC",
+   "category": "IOS/MAC",
    "subcategory": "账号、通知与创作",
    "full_name": "robbietilton/Compositor",
    "url": "https://github.com/robbietilton/Compositor",
@@ -252,13 +677,10 @@
    "language": "Swift",
    "stars": 19521,
    "forks": 1941,
-   "updated": "2026-12-29T17:30:39Z",
-   "lists": [
-    "IOS/MAC"
-   ]
+   "updated": "2026-12-29T17:30:39Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "技能库与技能蒸馏",
    "full_name": "alchaincyf/nuwa-skill",
    "url": "https://github.com/alchaincyf/nuwa-skill",
@@ -267,13 +689,10 @@
    "language": "Python",
    "stars": 41604,
    "forks": 5170,
-   "updated": "2026-12-28T09:14:10Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-28T09:14:10Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "技能库与技能蒸馏",
    "full_name": "virgiliojr94/book-to-skill",
    "url": "https://github.com/virgiliojr94/book-to-skill",
@@ -282,13 +701,10 @@
    "language": "Python",
    "stars": 41270,
    "forks": 4431,
-   "updated": "2026-12-28T13:15:09Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-28T13:15:09Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "技能库与技能蒸馏",
    "full_name": "chennchaoo/cangjie-skill",
    "url": "https://github.com/chennchaoo/cangjie-skill",
@@ -297,13 +713,10 @@
    "language": "Python",
    "stars": 1,
    "forks": "",
-   "updated": "2026-09-06T03:27:35Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-09-06T03:27:35Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "技能库与技能蒸馏",
    "full_name": "anbeime/skill",
    "url": "https://github.com/anbeime/skill",
@@ -312,13 +725,10 @@
    "language": "Python",
    "stars": 10868,
    "forks": 961,
-   "updated": "2026-12-30T02:11:00Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-30T02:11:00Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "短剧与视频创作技能",
    "full_name": "popopo-99/zy-cinematic-realism",
    "url": "https://github.com/popopo-99/zy-cinematic-realism",
@@ -327,13 +737,10 @@
    "language": "Python",
    "stars": 759,
    "forks": 65,
-   "updated": "2026-12-22T10:43:31Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-22T10:43:31Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "短剧与视频创作技能",
    "full_name": "eternityspring/shuohao-skills",
    "url": "https://github.com/eternityspring/shuohao-skills",
@@ -342,13 +749,10 @@
    "language": "JavaScript",
    "stars": 8126,
    "forks": 1153,
-   "updated": "2026-12-29T13:10:27Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-29T13:10:27Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "短剧与视频创作技能",
    "full_name": "yihui-dev/awesome-opus5-5-videos",
    "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
@@ -357,13 +761,10 @@
    "language": "",
    "stars": 18287,
    "forks": 1984,
-   "updated": "2026-12-28T06:50:44Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-28T06:50:44Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "短剧与视频创作技能",
    "full_name": "zhouxiaoka/autoclip",
    "url": "https://github.com/zhouxiaoka/autoclip",
@@ -372,13 +773,10 @@
    "language": "Python",
    "stars": 25660,
    "forks": 3159,
-   "updated": "2026-12-29T20:02:08Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-29T20:02:08Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "平台 MCP 与自动化",
    "full_name": "xpzouying/xiaohongshu-mcp",
    "url": "https://github.com/xpzouying/xiaohongshu-mcp",
@@ -387,13 +785,10 @@
    "language": "Go",
    "stars": 18119,
    "forks": 2647,
-   "updated": "2026-12-28T04:38:58Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-28T04:38:58Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "平台 MCP 与自动化",
    "full_name": "CursorTouch/Windows-MCP",
    "url": "https://github.com/CursorTouch/Windows-MCP",
@@ -402,13 +797,10 @@
    "language": "Python",
    "stars": 13338,
    "forks": 1432,
-   "updated": "2026-12-29T18:40:03Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-29T18:40:03Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "模型接入与提示词",
    "full_name": "Ebony-Vinyl/dsh-our-free-model",
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -417,13 +809,10 @@
    "language": "JavaScript",
    "stars": 103067,
    "forks": 3031,
-   "updated": "2026-12-29T15:31:24Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2026-12-29T15:31:24Z"
   },
   {
-   "list": "skills",
+   "category": "skills",
    "subcategory": "模型接入与提示词",
    "full_name": "Amery2010/midjourney-prompt-generator",
    "url": "https://github.com/Amery2010/midjourney-prompt-generator",
@@ -432,13 +821,10 @@
    "language": "TypeScript",
    "stars": 189,
    "forks": 48,
-   "updated": "2025-12-06T15:41:26Z",
-   "lists": [
-    "skills"
-   ]
+   "updated": "2025-12-06T15:41:26Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "博客主题",
    "full_name": "jerryc127/hexo-theme-butterfly",
    "url": "https://github.com/jerryc127/hexo-theme-butterfly",
@@ -447,13 +833,10 @@
    "language": "JavaScript",
    "stars": 8373,
    "forks": 1394,
-   "updated": "2026-11-30T05:01:33Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-11-30T05:01:33Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "域名、访问加速与证书",
    "full_name": "xingpingcn/enhanced-FaaS-in-China",
    "url": "https://github.com/xingpingcn/enhanced-FaaS-in-China",
@@ -462,13 +845,10 @@
    "language": "Python",
    "stars": 3163,
    "forks": 181,
-   "updated": "2026-12-30T03:01:10Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-30T03:01:10Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "域名、访问加速与证书",
    "full_name": "SpatioStu/Puff",
    "url": "https://github.com/SpatioStu/Puff",
@@ -477,13 +857,10 @@
    "language": "Go",
    "stars": 277,
    "forks": 26,
-   "updated": "2025-12-29T08:13:05Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2025-12-29T08:13:05Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "域名、访问加速与证书",
    "full_name": "certimate-go/certimate",
    "url": "https://github.com/certimate-go/certimate",
@@ -492,13 +869,10 @@
    "language": "Go",
    "stars": 9561,
    "forks": 944,
-   "updated": "2026-12-30T02:35:35Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-30T02:35:35Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "网站检测与数据提取",
    "full_name": "lissy93/web-check",
    "url": "https://github.com/lissy93/web-check",
@@ -507,13 +881,10 @@
    "language": "TypeScript",
    "stars": 35959,
    "forks": 3017,
-   "updated": "2026-12-28T00:05:03Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-28T00:05:03Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "网站检测与数据提取",
    "full_name": "jason5ng32/MyIP",
    "url": "https://github.com/jason5ng32/MyIP",
@@ -522,13 +893,10 @@
    "language": "JavaScript",
    "stars": 12660,
    "forks": 1319,
-   "updated": "2026-12-30T01:47:42Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-30T01:47:42Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "网站检测与数据提取",
    "full_name": "getmaxun/maxun",
    "url": "https://github.com/getmaxun/maxun",
@@ -537,13 +905,10 @@
    "language": "TypeScript",
    "stars": 18701,
    "forks": 1621,
-   "updated": "2026-12-29T03:11:03Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-29T03:11:03Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "服务器运维与 SSH",
    "full_name": "lollipopkit/ServerBox",
    "url": "https://github.com/lollipopkit/ServerBox",
@@ -552,13 +917,10 @@
    "language": "Dart",
    "stars": 9494,
    "forks": 630,
-   "updated": "2026-12-29T17:13:02Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-29T17:13:02Z"
   },
   {
-   "list": "Web应用",
+   "category": "Web应用",
    "subcategory": "服务器运维与 SSH",
    "full_name": "TooonyChen/finallyshell",
    "url": "https://github.com/TooonyChen/finallyshell",
@@ -567,13 +929,10 @@
    "language": "Go",
    "stars": 929,
    "forks": 144,
-   "updated": "2026-12-28T15:26:26Z",
-   "lists": [
-    "Web应用"
-   ]
+   "updated": "2026-12-28T15:26:26Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "hellzerg/optimizer",
    "url": "https://github.com/hellzerg/optimizer",
@@ -582,13 +941,10 @@
    "language": "C#",
    "stars": 19146,
    "forks": 1260,
-   "updated": "2026-12-29T19:19:35Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T19:19:35Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "henrypp/memreduct",
    "url": "https://github.com/henrypp/memreduct",
@@ -597,13 +953,10 @@
    "language": "C",
    "stars": 11986,
    "forks": 672,
-   "updated": "2026-12-28T18:23:16Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-28T18:23:16Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "qarmin/czkawka",
    "url": "https://github.com/qarmin/czkawka",
@@ -612,13 +965,10 @@
    "language": "Rust",
    "stars": 36835,
    "forks": 1346,
-   "updated": "2026-12-29T22:44:38Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T22:44:38Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "BCUninstaller/Bulk-Crap-Uninstaller",
    "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller",
@@ -627,13 +977,10 @@
    "language": "C#",
    "stars": 23791,
    "forks": 1033,
-   "updated": "2026-09-07T23:26:21Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-09-07T23:26:21Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "cccyd2003-qwq/pinkbin",
    "url": "https://github.com/cccyd2003-qwq/pinkbin",
@@ -642,13 +989,10 @@
    "language": "TypeScript",
    "stars": 1445,
    "forks": 66,
-   "updated": "2026-07-14T15:34:49Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-07-14T15:34:49Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "Chuyu-Team/Dism-Multi-language",
    "url": "https://github.com/Chuyu-Team/Dism-Multi-language",
@@ -657,13 +1001,10 @@
    "language": "HTML",
    "stars": 21016,
    "forks": 1253,
-   "updated": "2026-10-09T08:19:25Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-10-09T08:19:25Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "系统优化与清理",
    "full_name": "Devolutions/UniGetUI",
    "url": "https://github.com/Devolutions/UniGetUI",
@@ -672,13 +1013,10 @@
    "language": "C#",
    "stars": 28228,
    "forks": 1052,
-   "updated": "2026-12-22T11:46:26Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-22T11:46:26Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "激活、补丁与 Office 工具",
    "full_name": "TGSAN/CMWTAT_Digital_Edition",
    "url": "https://github.com/TGSAN/CMWTAT_Digital_Edition",
@@ -687,13 +1025,10 @@
    "language": "C#",
    "stars": 19903,
    "forks": 2213,
-   "updated": "2026-09-20T09:33:36Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-09-20T09:33:36Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "激活、补丁与 Office 工具",
    "full_name": "OdysseusYuan/LKY_OfficeTools",
    "url": "https://github.com/OdysseusYuan/LKY_OfficeTools",
@@ -702,13 +1037,10 @@
    "language": "C#",
    "stars": 13191,
    "forks": 1261,
-   "updated": "2024-02-22T20:49:45Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2024-02-22T20:49:45Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "激活、补丁与 Office 工具",
    "full_name": "bitcookies/winrar-keygen",
    "url": "https://github.com/bitcookies/winrar-keygen",
@@ -717,13 +1049,10 @@
    "language": "C++",
    "stars": 2532,
    "forks": 3184,
-   "updated": "2026-12-03T02:58:08Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-03T02:58:08Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "激活、补丁与 Office 工具",
    "full_name": "angusdevgo/IDM_Pro_Tool",
    "url": "https://github.com/angusdevgo/IDM_Pro_Tool",
@@ -732,13 +1061,10 @@
    "language": "C#",
    "stars": 2845,
    "forks": 628,
-   "updated": "2026-12-22T14:04:54Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-22T14:04:54Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "激活、补丁与 Office 工具",
    "full_name": "huiyadanli/RevokeMsgPatcher",
    "url": "https://github.com/huiyadanli/RevokeMsgPatcher",
@@ -747,13 +1073,10 @@
    "language": "C#",
    "stars": 39832,
    "forks": 4149,
-   "updated": "2026-11-17T06:18:04Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-11-17T06:18:04Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "kingToolbox/WindTerm",
    "url": "https://github.com/kingToolbox/WindTerm",
@@ -762,13 +1085,10 @@
    "language": "C",
    "stars": 32956,
    "forks": 2532,
-   "updated": "2025-03-11T19:12:09Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-03-11T19:12:09Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "rustdesk/rustdesk",
    "url": "https://github.com/rustdesk/rustdesk",
@@ -777,13 +1097,10 @@
    "language": "Rust",
    "stars": 138475,
    "forks": 22907,
-   "updated": "2026-12-29T15:54:13Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T15:54:13Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "tailscale/tailscale",
    "url": "https://github.com/tailscale/tailscale",
@@ -792,13 +1109,10 @@
    "language": "Go",
    "stars": 42019,
    "forks": 3797,
-   "updated": "2026-12-28T15:01:59Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-28T15:01:59Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "quasar/Quasar",
    "url": "https://github.com/quasar/Quasar",
@@ -807,13 +1121,10 @@
    "language": "C#",
    "stars": 9913,
    "forks": 2660,
-   "updated": "2024-02-29T06:37:37Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2024-02-29T06:37:37Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "RayrenSX/iPhoneMirror",
    "url": "https://github.com/RayrenSX/iPhoneMirror",
@@ -822,13 +1133,10 @@
    "language": "C#",
    "stars": 2927,
    "forks": 229,
-   "updated": "2026-12-29T15:05:48Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T15:05:48Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "YukiCoco/ToMoon",
    "url": "https://github.com/YukiCoco/ToMoon",
@@ -837,13 +1145,10 @@
    "language": "Rust",
    "stars": 1392,
    "forks": 57,
-   "updated": "2025-03-17T13:53:43Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-03-17T13:53:43Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "远程控制、终端与网络",
    "full_name": "pdone/FreeControl",
    "url": "https://github.com/pdone/FreeControl",
@@ -852,13 +1157,10 @@
    "language": "Rust",
    "stars": 2802,
    "forks": 300,
-   "updated": "2026-12-23T01:25:14Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-23T01:25:14Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文件、剪贴板与传输",
    "full_name": "localsend/localsend",
    "url": "https://github.com/localsend/localsend",
@@ -867,13 +1169,10 @@
    "language": "Dart",
    "stars": 107245,
    "forks": 6326,
-   "updated": "2026-12-25T20:56:49Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-25T20:56:49Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文件、剪贴板与传输",
    "full_name": "YanxinTang/clipboard-online",
    "url": "https://github.com/YanxinTang/clipboard-online",
@@ -882,13 +1181,10 @@
    "language": "Go",
    "stars": 789,
    "forks": 86,
-   "updated": "2022-09-06T03:13:39Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2022-09-06T03:13:39Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文件、剪贴板与传输",
    "full_name": "llaoj/gcopy",
    "url": "https://github.com/llaoj/gcopy",
@@ -897,13 +1193,10 @@
    "language": "TypeScript",
    "stars": 740,
    "forks": 49,
-   "updated": "2026-12-15T04:23:36Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-15T04:23:36Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文件、剪贴板与传输",
    "full_name": "M2Team/NanaZip",
    "url": "https://github.com/M2Team/NanaZip",
@@ -912,13 +1205,10 @@
    "language": "C++",
    "stars": 17213,
    "forks": 461,
-   "updated": "2026-12-19T12:13:46Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-19T12:13:46Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文件、剪贴板与传输",
    "full_name": "Koimsurai/Arke",
    "url": "https://github.com/Koimsurai/Arke",
@@ -927,13 +1217,10 @@
    "language": "Rust",
    "stars": 31541,
    "forks": 1215,
-   "updated": "2026-12-29T14:45:33Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T14:45:33Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "microsoft/PowerToys",
    "url": "https://github.com/microsoft/PowerToys",
@@ -942,13 +1229,10 @@
    "language": "C",
    "stars": 143239,
    "forks": 8811,
-   "updated": "2026-12-30T02:16:58Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-30T02:16:58Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "fanchenio/DawnLauncher",
    "url": "https://github.com/fanchenio/DawnLauncher",
@@ -957,13 +1241,10 @@
    "language": "TypeScript",
    "stars": 907,
    "forks": 60,
-   "updated": "2026-03-08T02:31:56Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-03-08T02:31:56Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "amnweb/yasb",
    "url": "https://github.com/amnweb/yasb",
@@ -972,13 +1253,10 @@
    "language": "Python",
    "stars": 5998,
    "forks": 263,
-   "updated": "2026-12-29T12:38:03Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T12:38:03Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "ANYNC/TaskbarLyrics",
    "url": "https://github.com/ANYNC/TaskbarLyrics",
@@ -987,13 +1265,10 @@
    "language": "C#",
    "stars": 900,
    "forks": 35,
-   "updated": "2026-12-29T09:54:36Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T09:54:36Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "HloongDev/Lumedesktop",
    "url": "https://github.com/HloongDev/Lumedesktop",
@@ -1002,13 +1277,10 @@
    "language": "C++",
    "stars": 3120,
    "forks": 229,
-   "updated": "2026-12-29T07:34:38Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T07:34:38Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "Mark-shuai/lume-dock-windows",
    "url": "https://github.com/Mark-shuai/lume-dock-windows",
@@ -1017,13 +1289,10 @@
    "language": "JavaScript",
    "stars": 54,
    "forks": 3,
-   "updated": "2026-12-29T11:42:54Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T11:42:54Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "jedzqer/Tilefold",
    "url": "https://github.com/jedzqer/Tilefold",
@@ -1032,13 +1301,10 @@
    "language": "C++",
    "stars": 9,
    "forks": "",
-   "updated": "2026-12-29T08:56:26Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T08:56:26Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "WUY165/monlight",
    "url": "https://github.com/WUY165/monlight",
@@ -1047,13 +1313,10 @@
    "language": "TypeScript",
    "stars": 9,
    "forks": "",
-   "updated": "2026-12-08T05:50:04Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-08T05:50:04Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "7wdn/7paws",
    "url": "https://github.com/7wdn/7paws",
@@ -1062,13 +1325,10 @@
    "language": "Rust",
    "stars": 314,
    "forks": 48,
-   "updated": "2026-12-18T04:41:26Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-18T04:41:26Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "Class-Widgets/Class-Widgets",
    "url": "https://github.com/Class-Widgets/Class-Widgets",
@@ -1077,13 +1337,10 @@
    "language": "Python",
    "stars": 759,
    "forks": 84,
-   "updated": "2026-03-23T13:30:34Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-03-23T13:30:34Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "mulaRahul/keyviz",
    "url": "https://github.com/mulaRahul/keyviz",
@@ -1092,13 +1349,10 @@
    "language": "TypeScript",
    "stars": 9877,
    "forks": 393,
-   "updated": "2026-12-04T11:27:30Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-04T11:27:30Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "univrsal/input-overlay",
    "url": "https://github.com/univrsal/input-overlay",
@@ -1107,13 +1361,10 @@
    "language": "C++",
    "stars": 4382,
    "forks": 326,
-   "updated": "2026-12-21T11:51:24Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-21T11:51:24Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "桌面美化与效率工具",
    "full_name": "mgth/LittleBigMouse",
    "url": "https://github.com/mgth/LittleBigMouse",
@@ -1122,13 +1373,10 @@
    "language": "C#",
    "stars": 6839,
    "forks": 298,
-   "updated": "2026-12-28T20:14:06Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-28T20:14:06Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "MustardChef/WSABuilds",
    "url": "https://github.com/MustardChef/WSABuilds",
@@ -1137,13 +1385,10 @@
    "language": "Python",
    "stars": 19485,
    "forks": 2523,
-   "updated": "2026-09-15T11:08:14Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-09-15T11:08:14Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "alesimula/wsa_pacman",
    "url": "https://github.com/alesimula/wsa_pacman",
@@ -1152,13 +1397,10 @@
    "language": "Dart",
    "stars": 4210,
    "forks": 858,
-   "updated": "2026-10-28T18:04:22Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-10-28T18:04:22Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "LSPosed/MagiskOnWSALocal",
    "url": "https://github.com/LSPosed/MagiskOnWSALocal",
@@ -1167,13 +1409,10 @@
    "language": "Shell",
    "stars": 10622,
    "forks": 25154,
-   "updated": "2025-09-20T14:21:41Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-09-20T14:21:41Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "RoutineMiku/apkstart",
    "url": "https://github.com/RoutineMiku/apkstart",
@@ -1182,13 +1421,10 @@
    "language": "JavaScript",
    "stars": 14043,
    "forks": 1284,
-   "updated": "2026-12-15T13:58:48Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-15T13:58:48Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "Nwflower/Reims-Go",
    "url": "https://github.com/Nwflower/Reims-Go",
@@ -1197,13 +1433,10 @@
    "language": "Go",
    "stars": 5921,
    "forks": 476,
-   "updated": "2026-12-26T19:57:24Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-26T19:57:24Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "安卓子系统与 macOS 虚拟机",
    "full_name": "steelbrain/reims-vgpu",
    "url": "https://github.com/steelbrain/reims-vgpu",
@@ -1212,13 +1445,10 @@
    "language": "Rust",
    "stars": 1481,
    "forks": 211,
-   "updated": "2026-12-30T03:04:52Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-30T03:04:52Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "Sanster/IOPaint",
    "url": "https://github.com/Sanster/IOPaint",
@@ -1227,13 +1457,10 @@
    "language": "Python",
    "stars": 23271,
    "forks": 2592,
-   "updated": "2025-04-29T02:13:17Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-04-29T02:13:17Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "HandBrake/HandBrake",
    "url": "https://github.com/HandBrake/HandBrake",
@@ -1242,13 +1469,10 @@
    "language": "C",
    "stars": 25652,
    "forks": 1814,
-   "updated": "2026-12-29T23:56:17Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T23:56:17Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "whotto/Video_note_generator",
    "url": "https://github.com/whotto/Video_note_generator",
@@ -1257,13 +1481,10 @@
    "language": "Python",
    "stars": 1852,
    "forks": 226,
-   "updated": "2025-10-30T04:21:09Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-10-30T04:21:09Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "Mararsh/MyBox",
    "url": "https://github.com/Mararsh/MyBox",
@@ -1272,13 +1493,10 @@
    "language": "Java",
    "stars": 147,
    "forks": 25,
-   "updated": "2026-12-08T04:03:57Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-08T04:03:57Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "KnifeLemon/Filee",
    "url": "https://github.com/KnifeLemon/Filee",
@@ -1287,13 +1505,10 @@
    "language": "C#",
    "stars": 40900,
    "forks": 2321,
-   "updated": "2026-12-29T23:02:36Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T23:02:36Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "Zeal-L/BiliBili-Manga-Downloader",
    "url": "https://github.com/Zeal-L/BiliBili-Manga-Downloader",
@@ -1302,13 +1517,10 @@
    "language": "Python",
    "stars": 1231,
    "forks": 50,
-   "updated": "2025-07-23T16:06:05Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2025-07-23T16:06:05Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "文档、媒体与 AI 工具",
    "full_name": "ZihangDong/toolknit-desktop",
    "url": "https://github.com/ZihangDong/toolknit-desktop",
@@ -1317,13 +1529,10 @@
    "language": "JavaScript",
    "stars": 3204,
    "forks": 257,
-   "updated": "2026-12-23T16:47:19Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-23T16:47:19Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "自动化与其他实用工具",
    "full_name": "kee-org/keepassrpc",
    "url": "https://github.com/kee-org/keepassrpc",
@@ -1332,13 +1541,10 @@
    "language": "C#",
    "stars": 697,
    "forks": 48,
-   "updated": "2026-12-17T21:48:10Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-17T21:48:10Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "自动化与其他实用工具",
    "full_name": "NaiboWang/EasySpider",
    "url": "https://github.com/NaiboWang/EasySpider",
@@ -1347,13 +1553,10 @@
    "language": "JavaScript",
    "stars": 44873,
    "forks": 5389,
-   "updated": "2026-12-21T16:43:57Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-21T16:43:57Z"
   },
   {
-   "list": "Win系统",
+   "category": "Win系统",
    "subcategory": "自动化与其他实用工具",
    "full_name": "tw93/Pake",
    "url": "https://github.com/tw93/Pake",
@@ -1362,13 +1565,10 @@
    "language": "Rust",
    "stars": 64865,
    "forks": 13199,
-   "updated": "2026-12-29T21:04:02Z",
-   "lists": [
-    "Win系统"
-   ]
+   "updated": "2026-12-29T21:04:02Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "电子书阅读器",
    "full_name": "gedoor/legado",
    "url": "https://github.com/gedoor/legado",
@@ -1377,13 +1577,10 @@
    "language": "Kotlin",
    "stars": 47477,
    "forks": 5650,
-   "updated": "2026-05-27T08:41:54Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-05-27T08:41:54Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "电子书阅读器",
    "full_name": "shiyi-0x7f/OlibTauri",
    "url": "https://github.com/shiyi-0x7f/OlibTauri",
@@ -1392,13 +1589,10 @@
    "language": "TypeScript",
    "stars": 3954,
    "forks": 303,
-   "updated": "2026-11-25T13:35:13Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-11-25T13:35:13Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "电子书阅读器",
    "full_name": "koodo-reader/koodo-reader",
    "url": "https://github.com/koodo-reader/koodo-reader",
@@ -1407,13 +1601,10 @@
    "language": "JavaScript",
    "stars": 29331,
    "forks": 2194,
-   "updated": "2026-12-30T02:44:55Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-30T02:44:55Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "书源与电子书资源",
    "full_name": "deweizhu/bookget",
    "url": "https://github.com/deweizhu/bookget",
@@ -1422,13 +1613,10 @@
    "language": "Go",
    "stars": 1847,
    "forks": 278,
-   "updated": "2026-11-30T07:58:00Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-11-30T07:58:00Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "书源与电子书资源",
    "full_name": "zqzess/MyWebStorage",
    "url": "https://github.com/zqzess/MyWebStorage",
@@ -1437,13 +1625,10 @@
    "language": "HTML",
    "stars": 812,
    "forks": 29,
-   "updated": "2026-12-28T05:48:19Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-28T05:48:19Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "书源与电子书资源",
    "full_name": "aoaostar/legado",
    "url": "https://github.com/aoaostar/legado",
@@ -1452,13 +1637,10 @@
    "language": "HTML",
    "stars": 8997,
    "forks": 381,
-   "updated": "2026-12-29T05:22:59Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-29T05:22:59Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "书源与电子书资源",
    "full_name": "heartleo/zlib",
    "url": "https://github.com/heartleo/zlib",
@@ -1467,13 +1649,10 @@
    "language": "Go",
    "stars": 7272,
    "forks": 635,
-   "updated": "2026-12-30T03:03:06Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-30T03:03:06Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "格式转换、文档与 OCR",
    "full_name": "ystyle/kaf-cli",
    "url": "https://github.com/ystyle/kaf-cli",
@@ -1482,13 +1661,10 @@
    "language": "Go",
    "stars": 1050,
    "forks": 75,
-   "updated": "2026-07-03T03:05:18Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-07-03T03:05:18Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "格式转换、文档与 OCR",
    "full_name": "docsifyjs/docsify",
    "url": "https://github.com/docsifyjs/docsify",
@@ -1497,13 +1673,10 @@
    "language": "JavaScript",
    "stars": 31628,
    "forks": 5773,
-   "updated": "2026-12-30T03:04:41Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-30T03:04:41Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "格式转换、文档与 OCR",
    "full_name": "wanglin2/mind-map",
    "url": "https://github.com/wanglin2/mind-map",
@@ -1512,13 +1685,10 @@
    "language": "JavaScript",
    "stars": 13348,
    "forks": 1719,
-   "updated": "2026-11-25T11:42:29Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-11-25T11:42:29Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "格式转换、文档与 OCR",
    "full_name": "datalab-to/indra",
    "url": "https://github.com/datalab-to/indra",
@@ -1527,13 +1697,10 @@
    "language": "Python",
    "stars": 2222,
    "forks": 225,
-   "updated": "2026-12-28T19:49:54Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-28T19:49:54Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "翻译与 OCR",
    "full_name": "PDFMathTranslate/PDFMathTranslate",
    "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
@@ -1542,13 +1709,10 @@
    "language": "Python",
    "stars": 39333,
    "forks": 3532,
-   "updated": "2026-12-30T01:49:44Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-30T01:49:44Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "翻译与 OCR",
    "full_name": "STranslate/STranslate",
    "url": "https://github.com/STranslate/STranslate",
@@ -1557,13 +1721,10 @@
    "language": "C#",
    "stars": 9049,
    "forks": 495,
-   "updated": "2026-12-29T08:53:04Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-29T08:53:04Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "翻译与 OCR",
    "full_name": "pot-app/pot-desktop",
    "url": "https://github.com/pot-app/pot-desktop",
@@ -1572,13 +1733,10 @@
    "language": "JavaScript",
    "stars": 19258,
    "forks": 1138,
-   "updated": "2026-07-04T11:01:27Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-07-04T11:01:27Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "翻译与 OCR",
    "full_name": "zzhlunark/bili-translate-proxy",
    "url": "https://github.com/zzhlunark/bili-translate-proxy",
@@ -1587,13 +1745,10 @@
    "language": "Rust",
    "stars": 74,
    "forks": 7,
-   "updated": "2026-12-27T13:08:36Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-27T13:08:36Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "AI 写作与开发库",
    "full_name": "huggingface/transformers.js",
    "url": "https://github.com/huggingface/transformers.js",
@@ -1602,13 +1757,10 @@
    "language": "JavaScript",
    "stars": 16543,
    "forks": 1275,
-   "updated": "2026-12-28T17:59:13Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-28T17:59:13Z"
   },
   {
-   "list": "书文译",
+   "category": "书文译",
    "subcategory": "AI 写作与开发库",
    "full_name": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
    "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
@@ -1617,13 +1769,10 @@
    "language": "TypeScript",
    "stars": 3949,
    "forks": 720,
-   "updated": "2026-12-29T18:05:10Z",
-   "lists": [
-    "书文译"
-   ]
+   "updated": "2026-12-29T18:05:10Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "对话与写作助手",
    "full_name": "yilujian/easy-writing",
    "url": "https://github.com/yilujian/easy-writing",
@@ -1632,13 +1781,10 @@
    "language": "Vue",
    "stars": 1078,
    "forks": 190,
-   "updated": "2026-12-23T08:20:23Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-23T08:20:23Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "对话与写作助手",
    "full_name": "cs-lazy-tools/ChatGPT-On-CS",
    "url": "https://github.com/cs-lazy-tools/ChatGPT-On-CS",
@@ -1647,13 +1793,10 @@
    "language": "TypeScript",
    "stars": 4748,
    "forks": 602,
-   "updated": "2026-10-10T04:17:31Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-10-10T04:17:31Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "对话与写作助手",
    "full_name": "ChatGPTNextWeb/NextChat",
    "url": "https://github.com/ChatGPTNextWeb/NextChat",
@@ -1662,13 +1805,10 @@
    "language": "TypeScript",
    "stars": 88968,
    "forks": 58053,
-   "updated": "2026-12-28T09:41:14Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-28T09:41:14Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "对话与写作助手",
    "full_name": "akl7777777/ShellGPT",
    "url": "https://github.com/akl7777777/ShellGPT",
@@ -1677,13 +1817,10 @@
    "language": "JavaScript",
    "stars": 2007,
    "forks": 233,
-   "updated": "2025-06-13T01:17:33Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2025-06-13T01:17:33Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "Hammer1/cozeworkflows",
    "url": "https://github.com/Hammer1/cozeworkflows",
@@ -1692,13 +1829,10 @@
    "language": "",
    "stars": 5548,
    "forks": 1986,
-   "updated": "2025-07-27T11:12:12Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2025-07-27T11:12:12Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "langgenius/dify",
    "url": "https://github.com/langgenius/dify",
@@ -1707,13 +1841,10 @@
    "language": "Python",
    "stars": 163960,
    "forks": 26057,
-   "updated": "2026-12-30T02:51:11Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T02:51:11Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "zhayujie/CowAgent",
    "url": "https://github.com/zhayujie/CowAgent",
@@ -1722,13 +1853,10 @@
    "language": "Python",
    "stars": 48589,
    "forks": 10526,
-   "updated": "2026-12-30T03:06:03Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T03:06:03Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "Significant-Gravitas/AutoGPT",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
@@ -1737,13 +1865,10 @@
    "language": "Python",
    "stars": 188820,
    "forks": 45754,
-   "updated": "2026-12-30T03:08:52Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T03:08:52Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "yetone/magpie",
    "url": "https://github.com/yetone/magpie",
@@ -1752,13 +1877,10 @@
    "language": "Go",
    "stars": 53427,
    "forks": 5131,
-   "updated": "2026-12-30T03:07:44Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T03:07:44Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
@@ -1767,13 +1889,10 @@
    "language": "JavaScript",
    "stars": 10014,
    "forks": 1000,
-   "updated": "2026-12-29T02:51:49Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T02:51:49Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
@@ -1782,13 +1901,10 @@
    "language": "Python",
    "stars": 277587,
    "forks": 63837,
-   "updated": "2026-12-30T03:06:24Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T03:06:24Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "Anil-matcha/open-skydive",
    "url": "https://github.com/Anil-matcha/open-skydive",
@@ -1797,13 +1913,10 @@
    "language": "Python",
    "stars": 5039,
    "forks": 801,
-   "updated": "2026-12-27T19:41:33Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-27T19:41:33Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "Agent 与工作流",
    "full_name": "hindsightai/hindsight",
    "url": "https://github.com/hindsightai/hindsight",
@@ -1812,13 +1925,10 @@
    "language": "Python",
    "stars": 77131,
    "forks": 9332,
-   "updated": "2026-12-30T01:55:32Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-30T01:55:32Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "本地推理与模型",
    "full_name": "MoonshotAI/Kimi-Audio",
    "url": "https://github.com/MoonshotAI/Kimi-Audio",
@@ -1827,13 +1937,10 @@
    "language": "Python",
    "stars": 4756,
    "forks": 381,
-   "updated": "2025-06-21T15:30:28Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2025-06-21T15:30:28Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "本地推理与模型",
    "full_name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
    "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
@@ -1842,13 +1949,10 @@
    "language": "Python",
    "stars": 39859,
    "forks": 5411,
-   "updated": "2026-12-28T04:14:57Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-28T04:14:57Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "本地推理与模型",
    "full_name": "Niko1221/Strata",
    "url": "https://github.com/Niko1221/Strata",
@@ -1857,13 +1961,10 @@
    "language": "C++",
    "stars": 71556,
    "forks": 8021,
-   "updated": "2026-12-29T20:57:27Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T20:57:27Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "本地推理与模型",
    "full_name": "magnitudedev/magnitude",
    "url": "https://github.com/magnitudedev/magnitude",
@@ -1872,13 +1973,10 @@
    "language": "Rust",
    "stars": 26121,
    "forks": 2232,
-   "updated": "2026-12-29T20:05:35Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T20:05:35Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "yawiii/ComfyUI-Prompt-Assistant",
    "url": "https://github.com/yawiii/ComfyUI-Prompt-Assistant",
@@ -1887,13 +1985,10 @@
    "language": "JavaScript",
    "stars": 2643,
    "forks": 153,
-   "updated": "2026-12-03T15:11:58Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-03T15:11:58Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "AIMixer/ComfyUI_MiniMaxH3_Director",
    "url": "https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director",
@@ -1902,13 +1997,10 @@
    "language": "JavaScript",
    "stars": 3212,
    "forks": 389,
-   "updated": "2026-12-14T07:26:43Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-14T07:26:43Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "bleedline/aimoneyhunter",
    "url": "https://github.com/bleedline/aimoneyhunter",
@@ -1917,13 +2009,10 @@
    "language": "",
    "stars": 18518,
    "forks": 1788,
-   "updated": "2025-10-20T00:24:54Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2025-10-20T00:24:54Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "togg53192-cmd/jailbreaks",
    "url": "https://github.com/togg53192-cmd/jailbreaks",
@@ -1932,13 +2021,10 @@
    "language": "",
    "stars": 31688,
    "forks": 6546,
-   "updated": "2026-12-26T10:21:38Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-26T10:21:38Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "LearnPrompt/awesome-seedance",
    "url": "https://github.com/LearnPrompt/awesome-seedance",
@@ -1947,13 +2033,10 @@
    "language": "JavaScript",
    "stars": 2959,
    "forks": 426,
-   "updated": "2026-12-29T22:08:22Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T22:08:22Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "nihui/h3-ncnn-vulkan",
    "url": "https://github.com/nihui/h3-ncnn-vulkan",
@@ -1962,13 +2045,10 @@
    "language": "C++",
    "stars": 3088,
    "forks": 350,
-   "updated": "2026-12-23T23:34:51Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-23T23:34:51Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
@@ -1977,13 +2057,10 @@
    "language": "",
    "stars": 148861,
    "forks": 15767,
-   "updated": "2026-12-21T15:13:32Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-21T15:13:32Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "thesysdev/openui",
    "url": "https://github.com/thesysdev/openui",
@@ -1992,13 +2069,10 @@
    "language": "TypeScript",
    "stars": 28498,
    "forks": 1837,
-   "updated": "2026-12-28T21:05:42Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-28T21:05:42Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "guillaumemeyer/watermarks-remover",
    "url": "https://github.com/guillaumemeyer/watermarks-remover",
@@ -2007,13 +2081,10 @@
    "language": "Python",
    "stars": 31453,
    "forks": 3467,
-   "updated": "2026-12-29T19:03:49Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T19:03:49Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "生成、提示词与技能",
    "full_name": "Oldcircle/geo-sleuth",
    "url": "https://github.com/Oldcircle/geo-sleuth",
@@ -2022,13 +2093,10 @@
    "language": "Python",
    "stars": 9195,
    "forks": 1077,
-   "updated": "2026-12-02T10:45:00Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-02T10:45:00Z"
   },
   {
-   "list": "人工智能",
+   "category": "人工智能",
    "subcategory": "其他（暂无简介）",
    "full_name": "marmottajr/habblaud",
    "url": "https://github.com/marmottajr/habblaud",
@@ -2037,13 +2105,10 @@
    "language": "TypeScript",
    "stars": 1818,
    "forks": 462,
-   "updated": "2026-12-29T09:39:40Z",
-   "lists": [
-    "人工智能"
-   ]
+   "updated": "2026-12-29T09:39:40Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "BT 与磁力",
    "full_name": "XIU2/TrackersListCollection",
    "url": "https://github.com/XIU2/TrackersListCollection",
@@ -2052,13 +2117,10 @@
    "language": "",
    "stars": 32607,
    "forks": 1781,
-   "updated": "2026-12-29T05:31:12Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T05:31:12Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "BT 与磁力",
    "full_name": "ngosang/trackerslist",
    "url": "https://github.com/ngosang/trackerslist",
@@ -2067,13 +2129,10 @@
    "language": "",
    "stars": 56154,
    "forks": 6543,
-   "updated": "2026-12-29T23:09:42Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T23:09:42Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "BT 与磁力",
    "full_name": "c0re100/qBittorrent-Enhanced-Edition",
    "url": "https://github.com/c0re100/qBittorrent-Enhanced-Edition",
@@ -2082,13 +2141,10 @@
    "language": "C++",
    "stars": 27240,
    "forks": 1442,
-   "updated": "2026-12-27T16:15:37Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-27T16:15:37Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "BT 与磁力",
    "full_name": "nulla2011/link-preview",
    "url": "https://github.com/nulla2011/link-preview",
@@ -2097,13 +2153,10 @@
    "language": "TypeScript",
    "stars": 76,
    "forks": 18,
-   "updated": "2024-09-18T13:43:24Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2024-09-18T13:43:24Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "HeiSir2014/M3U8-Downloader",
    "url": "https://github.com/HeiSir2014/M3U8-Downloader",
@@ -2112,13 +2165,10 @@
    "language": "JavaScript",
    "stars": 4220,
    "forks": 567,
-   "updated": "2025-03-19T15:28:29Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2025-03-19T15:28:29Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "putyy/res-downloader",
    "url": "https://github.com/putyy/res-downloader",
@@ -2127,13 +2177,10 @@
    "language": "Go",
    "stars": 22085,
    "forks": 2696,
-   "updated": "2026-12-29T09:04:41Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T09:04:41Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "qiye45/wechatDownload",
    "url": "https://github.com/qiye45/wechatDownload",
@@ -2142,13 +2189,10 @@
    "language": "HTML",
    "stars": 10363,
    "forks": 1168,
-   "updated": "2026-11-01T15:29:15Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-11-01T15:29:15Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "ltaoo/wx_channels_download",
    "url": "https://github.com/ltaoo/wx_channels_download",
@@ -2157,13 +2201,10 @@
    "language": "Go",
    "stars": 11507,
    "forks": 1909,
-   "updated": "2026-12-25T07:36:04Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-25T07:36:04Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "filecxx/FileCentipede",
    "url": "https://github.com/filecxx/FileCentipede",
@@ -2172,13 +2213,10 @@
    "language": "C++",
    "stars": 10949,
    "forks": 687,
-   "updated": "2026-12-29T13:23:47Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T13:23:47Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "ThembaTman0/apex-download-manager",
    "url": "https://github.com/ThembaTman0/apex-download-manager",
@@ -2187,13 +2225,10 @@
    "language": "Rust",
    "stars": 77,
    "forks": 5,
-   "updated": "2026-12-29T06:56:33Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T06:56:33Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "anefzaoui/misterdownloadmanager",
    "url": "https://github.com/anefzaoui/misterdownloadmanager",
@@ -2202,13 +2237,10 @@
    "language": "Rust",
    "stars": 28117,
    "forks": 2275,
-   "updated": "2026-12-29T07:49:36Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T07:49:36Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "通用与视频下载器",
    "full_name": "sol1560/Captae",
    "url": "https://github.com/sol1560/Captae",
@@ -2217,13 +2249,10 @@
    "language": "Rust",
    "stars": 2728,
    "forks": 309,
-   "updated": "2026-12-29T19:00:27Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T19:00:27Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "yuantuo666/baiduwp-php",
    "url": "https://github.com/yuantuo666/baiduwp-php",
@@ -2232,13 +2261,10 @@
    "language": "HTML",
    "stars": 6308,
    "forks": 1327,
-   "updated": "2024-04-11T06:19:00Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2024-04-11T06:19:00Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "chenhb23/lanzouyun-disk",
    "url": "https://github.com/chenhb23/lanzouyun-disk",
@@ -2247,13 +2273,10 @@
    "language": "TypeScript",
    "stars": 1888,
    "forks": 198,
-   "updated": "2026-05-21T13:42:55Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-05-21T13:42:55Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "goodmangll/falco-docker",
    "url": "https://github.com/goodmangll/falco-docker",
@@ -2262,13 +2285,10 @@
    "language": "",
    "stars": 158,
    "forks": 5,
-   "updated": "2024-07-24T03:04:01Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2024-07-24T03:04:01Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "liupan1890/aliyunpan",
    "url": "https://github.com/liupan1890/aliyunpan",
@@ -2277,13 +2297,10 @@
    "language": "TypeScript",
    "stars": 11725,
    "forks": 1076,
-   "updated": "2022-10-24T14:10:55Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2022-10-24T14:10:55Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "tidain/YunX-Desktop",
    "url": "https://github.com/tidain/YunX-Desktop",
@@ -2292,13 +2309,10 @@
    "language": "Kotlin",
    "stars": 10761,
    "forks": 784,
-   "updated": "2026-12-26T09:57:14Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-26T09:57:14Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "huaotem-bot/GeZi-downloader",
    "url": "https://github.com/huaotem-bot/GeZi-downloader",
@@ -2307,13 +2321,10 @@
    "language": "C#",
    "stars": 7642,
    "forks": 690,
-   "updated": "2026-12-27T15:00:39Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-27T15:00:39Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "z7786/wenxi",
    "url": "https://github.com/z7786/wenxi",
@@ -2322,13 +2333,10 @@
    "language": "Dart",
    "stars": 3138,
    "forks": 272,
-   "updated": "2026-12-08T09:50:04Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-08T09:50:04Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "NihilDigit/piko",
    "url": "https://github.com/NihilDigit/piko",
@@ -2337,13 +2345,10 @@
    "language": "Kotlin",
    "stars": 2059,
    "forks": 115,
-   "updated": "2026-12-27T12:56:18Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-27T12:56:18Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘客户端与解析",
    "full_name": "Futureppo/fuck_baidunetdisk",
    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
@@ -2352,13 +2357,10 @@
    "language": "Go",
    "stars": 1941,
    "forks": 417,
-   "updated": "2026-12-06T17:50:45Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-06T17:50:45Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘搜索、转存与分享",
    "full_name": "stonith404/pingvin-share",
    "url": "https://github.com/stonith404/pingvin-share",
@@ -2367,13 +2369,10 @@
    "language": "TypeScript",
    "stars": 4637,
    "forks": 426,
-   "updated": "2026-05-18T20:19:06Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-05-18T20:19:06Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘搜索、转存与分享",
    "full_name": "jiangrui1994/CloudSaver",
    "url": "https://github.com/jiangrui1994/CloudSaver",
@@ -2382,13 +2381,10 @@
    "language": "Vue",
    "stars": 9551,
    "forks": 796,
-   "updated": "2026-12-14T13:04:21Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-14T13:04:21Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘搜索、转存与分享",
    "full_name": "AlistGo/alist",
    "url": "https://github.com/AlistGo/alist",
@@ -2397,13 +2393,10 @@
    "language": "Go",
    "stars": 50599,
    "forks": 7842,
-   "updated": "2026-12-29T11:31:48Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T11:31:48Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘搜索、转存与分享",
    "full_name": "Xmarmalade/alisthelper",
    "url": "https://github.com/Xmarmalade/alisthelper",
@@ -2412,13 +2405,10 @@
    "language": "Dart",
    "stars": 2422,
    "forks": 164,
-   "updated": "2026-12-28T18:18:09Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-28T18:18:09Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "网盘搜索、转存与分享",
    "full_name": "Zoroaaa/Atlas",
    "url": "https://github.com/Zoroaaa/Atlas",
@@ -2427,13 +2417,10 @@
    "language": "TypeScript",
    "stars": 165,
    "forks": 32,
-   "updated": "2026-12-29T05:42:51Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-29T05:42:51Z"
   },
   {
-   "list": "传输",
+   "category": "传输",
    "subcategory": "远程与其它",
    "full_name": "TigerVNC/tigervnc",
    "url": "https://github.com/TigerVNC/tigervnc",
@@ -2442,13 +2429,10 @@
    "language": "C++",
    "stars": 7904,
    "forks": 1274,
-   "updated": "2026-12-14T09:26:23Z",
-   "lists": [
-    "传输"
-   ]
+   "updated": "2026-12-14T09:26:23Z"
   },
   {
-   "list": "其他",
+   "category": "其他",
    "subcategory": "房产与业务相关",
    "full_name": "km1001/house_spider",
    "url": "https://github.com/km1001/house_spider",
@@ -2457,13 +2441,10 @@
    "language": "Python",
    "stars": 33,
    "forks": 16,
-   "updated": "2020-07-30T01:18:13Z",
-   "lists": [
-    "其他"
-   ]
+   "updated": "2020-07-30T01:18:13Z"
   },
   {
-   "list": "其他",
+   "category": "其他",
    "subcategory": "房产与业务相关",
    "full_name": "LianjiaTech/beike-ai-platform",
    "url": "https://github.com/LianjiaTech/beike-ai-platform",
@@ -2472,13 +2453,10 @@
    "language": "Shell",
    "stars": 35,
    "forks": 5,
-   "updated": "2026-10-27T02:19:38Z",
-   "lists": [
-    "其他"
-   ]
+   "updated": "2026-10-27T02:19:38Z"
   },
   {
-   "list": "其他",
+   "category": "其他",
    "subcategory": "内容运营与矩阵采集",
    "full_name": "3441293738/creatorhub",
    "url": "https://github.com/3441293738/creatorhub",
@@ -2487,13 +2465,10 @@
    "language": "Python",
    "stars": 5748,
    "forks": 1176,
-   "updated": "2026-12-30T03:05:03Z",
-   "lists": [
-    "其他"
-   ]
+   "updated": "2026-12-30T03:05:03Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "编程与 AI 课程",
    "full_name": "jackfrued/Python-100-Days",
    "url": "https://github.com/jackfrued/Python-100-Days",
@@ -2502,13 +2477,10 @@
    "language": "Jupyter Notebook",
    "stars": 188252,
    "forks": 55524,
-   "updated": "2026-07-29T15:18:29Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-07-29T15:18:29Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "编程与 AI 课程",
    "full_name": "freeCodeCamp/freeCodeCamp",
    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
@@ -2517,13 +2489,10 @@
    "language": "TypeScript",
    "stars": 460714,
    "forks": 46897,
-   "updated": "2026-12-29T07:12:23Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-29T07:12:23Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "编程与 AI 课程",
    "full_name": "datawhalechina/llm-cookbook",
    "url": "https://github.com/datawhalechina/llm-cookbook",
@@ -2532,13 +2501,10 @@
    "language": "Jupyter Notebook",
    "stars": 25097,
    "forks": 3008,
-   "updated": "2026-12-07T05:10:14Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-07T05:10:14Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "编程与 AI 课程",
    "full_name": "microsoft/AI-For-Beginners",
    "url": "https://github.com/microsoft/AI-For-Beginners",
@@ -2547,13 +2513,10 @@
    "language": "Jupyter Notebook",
    "stars": 72333,
    "forks": 14195,
-   "updated": "2026-12-23T20:18:22Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-23T20:18:22Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "编程与 AI 课程",
    "full_name": "helixnow/deep-student",
    "url": "https://github.com/helixnow/deep-student",
@@ -2562,13 +2525,10 @@
    "language": "TypeScript",
    "stars": 541,
    "forks": 90,
-   "updated": "2026-12-30T01:01:17Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-30T01:01:17Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "教材与知识库",
    "full_name": "TapXWorld/ChinaTextbook",
    "url": "https://github.com/TapXWorld/ChinaTextbook",
@@ -2577,13 +2537,10 @@
    "language": "",
    "stars": 86335,
    "forks": 19614,
-   "updated": "2026-10-26T07:05:48Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-10-26T07:05:48Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "教材与知识库",
    "full_name": "xiaoyang111222/cn-math-taxonomy",
    "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
@@ -2592,13 +2549,10 @@
    "language": "Python",
    "stars": 11676,
    "forks": 3128,
-   "updated": "2026-12-29T08:10:08Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-29T08:10:08Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "教材与知识库",
    "full_name": "jaywcjlove/linux-command",
    "url": "https://github.com/jaywcjlove/linux-command",
@@ -2607,13 +2561,10 @@
    "language": "Markdown",
    "stars": 37456,
    "forks": 6574,
-   "updated": "2026-12-29T18:29:41Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-29T18:29:41Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "安全学习与项目资源",
    "full_name": "AabyssZG/WebShell-Bypass-Guide",
    "url": "https://github.com/AabyssZG/WebShell-Bypass-Guide",
@@ -2622,13 +2573,10 @@
    "language": "",
    "stars": 1884,
    "forks": 152,
-   "updated": "2026-12-20T14:30:23Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-12-20T14:30:23Z"
   },
   {
-   "list": "学习",
+   "category": "学习",
    "subcategory": "安全学习与项目资源",
    "full_name": "Wechat-ggGitHub/Awesome-GitHub-Repo",
    "url": "https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo",
@@ -2637,13 +2585,10 @@
    "language": "",
    "stars": 17538,
    "forks": 1884,
-   "updated": "2026-06-10T02:53:23Z",
-   "lists": [
-    "学习"
-   ]
+   "updated": "2026-06-10T02:53:23Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "短信与通知转发",
    "full_name": "pppscn/SmsForwarder",
    "url": "https://github.com/pppscn/SmsForwarder",
@@ -2652,13 +2597,10 @@
    "language": "Kotlin",
    "stars": 29894,
    "forks": 3651,
-   "updated": "2026-12-30T01:18:28Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-30T01:18:28Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "短信与通知转发",
    "full_name": "dekusms/DekuSMS-Android",
    "url": "https://github.com/dekusms/DekuSMS-Android",
@@ -2667,13 +2609,10 @@
    "language": "Kotlin",
    "stars": 610,
    "forks": 42,
-   "updated": "2026-12-11T09:07:22Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-11T09:07:22Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "短信与通知转发",
    "full_name": "jinweijie/notify-me",
    "url": "https://github.com/jinweijie/notify-me",
@@ -2682,13 +2621,10 @@
    "language": "Kotlin",
    "stars": 633,
    "forks": 55,
-   "updated": "2026-12-28T15:21:38Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-28T15:21:38Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电脑互联与投屏",
    "full_name": "InputShare/InputShare",
    "url": "https://github.com/InputShare/InputShare",
@@ -2697,13 +2633,10 @@
    "language": "Python",
    "stars": 638,
    "forks": 45,
-   "updated": "2026-12-13T15:46:24Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-13T15:46:24Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电脑互联与投屏",
    "full_name": "barry-ran/QtScrcpy",
    "url": "https://github.com/barry-ran/QtScrcpy",
@@ -2712,13 +2645,10 @@
    "language": "C++",
    "stars": 33450,
    "forks": 3956,
-   "updated": "2026-10-15T06:25:19Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-10-15T06:25:19Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电脑互联与投屏",
    "full_name": "Shrey113/Android-Dex",
    "url": "https://github.com/Shrey113/Android-Dex",
@@ -2727,13 +2657,10 @@
    "language": "HTML",
    "stars": 4371,
    "forks": 317,
-   "updated": "2026-12-25T15:36:20Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-25T15:36:20Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "玩机与开发工具",
    "full_name": "ZCShou/GoGoGo",
    "url": "https://github.com/ZCShou/GoGoGo",
@@ -2742,13 +2669,10 @@
    "language": "Java",
    "stars": 12252,
    "forks": 1398,
-   "updated": "2026-12-29T06:41:36Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-29T06:41:36Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "玩机与开发工具",
    "full_name": "helloklf/vtools",
    "url": "https://github.com/helloklf/vtools",
@@ -2757,13 +2681,10 @@
    "language": "Kotlin",
    "stars": 1608,
    "forks": 167,
-   "updated": "2023-12-25T02:05:52Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2023-12-25T02:05:52Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "玩机与开发工具",
    "full_name": "Smart-Paocai/VioletToolBox",
    "url": "https://github.com/Smart-Paocai/VioletToolBox",
@@ -2772,13 +2693,10 @@
    "language": "C#",
    "stars": 2962,
    "forks": 266,
-   "updated": "2026-11-11T08:47:46Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-11-11T08:47:46Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "玩机与开发工具",
    "full_name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
@@ -2787,13 +2705,10 @@
    "language": "C++",
    "stars": 23456,
    "forks": 2591,
-   "updated": "2026-12-30T03:06:26Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-30T03:06:26Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电视与桌面系统",
    "full_name": "pengchujin/aerial-tv",
    "url": "https://github.com/pengchujin/aerial-tv",
@@ -2802,13 +2717,10 @@
    "language": "Kotlin",
    "stars": 15684,
    "forks": 1347,
-   "updated": "2026-12-30T03:02:05Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-30T03:02:05Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电视与桌面系统",
    "full_name": "aitvbee/tvbee-sender",
    "url": "https://github.com/aitvbee/tvbee-sender",
@@ -2817,13 +2729,10 @@
    "language": "Kotlin",
    "stars": 194,
    "forks": 11,
-   "updated": "2026-12-30T02:06:30Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-30T02:06:30Z"
   },
   {
-   "list": "安卓",
+   "category": "安卓",
    "subcategory": "电视与桌面系统",
    "full_name": "mateusseiboth/android_device_pc_x86_64",
    "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
@@ -2832,13 +2741,10 @@
    "language": "C++",
    "stars": 1428,
    "forks": 121,
-   "updated": "2026-12-30T02:03:37Z",
-   "lists": [
-    "安卓"
-   ]
+   "updated": "2026-12-30T02:03:37Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "FongMi/TV",
    "url": "https://github.com/FongMi/TV",
@@ -2847,13 +2753,10 @@
    "language": "Java",
    "stars": 11305,
    "forks": 3235,
-   "updated": "2026-12-23T16:27:07Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-23T16:27:07Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "gaotianliuyun/gao",
    "url": "https://github.com/gaotianliuyun/gao",
@@ -2862,13 +2765,10 @@
    "language": "JavaScript",
    "stars": 8538,
    "forks": 2775,
-   "updated": "2024-11-17T14:05:27Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2024-11-17T14:05:27Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "xiaohucode/xiangse",
    "url": "https://github.com/xiaohucode/xiangse",
@@ -2877,13 +2777,10 @@
    "language": "",
    "stars": 1362,
    "forks": 82,
-   "updated": "2024-03-11T10:41:34Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2024-03-11T10:41:34Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "liu673cn/bug",
    "url": "https://github.com/liu673cn/bug",
@@ -2892,13 +2789,10 @@
    "language": "HTML",
    "stars": 10275,
    "forks": 1968,
-   "updated": "2023-12-19T01:04:06Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2023-12-19T01:04:06Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "yagami-hue/Win-box",
    "url": "https://github.com/yagami-hue/Win-box",
@@ -2907,13 +2801,10 @@
    "language": "TypeScript",
    "stars": 376,
    "forks": 84,
-   "updated": "2026-11-03T15:52:24Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-11-03T15:52:24Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "yagami-hue/MisaTV",
    "url": "https://github.com/yagami-hue/MisaTV",
@@ -2922,13 +2813,10 @@
    "language": "Dart",
    "stars": 391,
    "forks": 75,
-   "updated": "2026-12-30T03:05:38Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T03:05:38Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "7788dev/PandaTv",
    "url": "https://github.com/7788dev/PandaTv",
@@ -2937,13 +2825,10 @@
    "language": "TypeScript",
    "stars": 2058,
    "forks": 189,
-   "updated": "2026-12-29T08:11:03Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T08:11:03Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "Silent1566/webhtv",
    "url": "https://github.com/Silent1566/webhtv",
@@ -2952,13 +2837,10 @@
    "language": "Java",
    "stars": 915,
    "forks": 162,
-   "updated": "2026-12-29T17:17:53Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T17:17:53Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "Silent1566/OmniBox-Spider",
    "url": "https://github.com/Silent1566/OmniBox-Spider",
@@ -2967,13 +2849,10 @@
    "language": "JavaScript",
    "stars": 1403,
    "forks": 903,
-   "updated": "2026-11-17T05:43:11Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-11-17T05:43:11Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "Archmage83/tvapk",
    "url": "https://github.com/Archmage83/tvapk",
@@ -2982,13 +2861,10 @@
    "language": "Java",
    "stars": 6569,
    "forks": 600,
-   "updated": "2026-12-09T10:25:21Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-09T10:25:21Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "TVBox 与电视端播放",
    "full_name": "yuliskov/SmartTube",
    "url": "https://github.com/yuliskov/SmartTube",
@@ -2997,13 +2873,10 @@
    "language": "Java",
    "stars": 37692,
    "forks": 2473,
-   "updated": "2026-12-29T23:20:46Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T23:20:46Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "ProudMuBai/GoFilm",
    "url": "https://github.com/ProudMuBai/GoFilm",
@@ -3012,14 +2885,10 @@
    "language": "Go",
    "stars": 2534,
    "forks": 533,
-   "updated": "2026-04-23T14:42:24Z",
-   "lists": [
-    "影音",
-    "网站源码"
-   ]
+   "updated": "2026-04-23T14:42:24Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "cuiocean/ZY-Player-APP",
    "url": "https://github.com/cuiocean/ZY-Player-APP",
@@ -3028,13 +2897,10 @@
    "language": "Vue",
    "stars": 1271,
    "forks": 231,
-   "updated": "2022-08-30T12:08:32Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2022-08-30T12:08:32Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "Hiram-Wong/zyfun",
    "url": "https://github.com/Hiram-Wong/zyfun",
@@ -3043,13 +2909,10 @@
    "language": "TypeScript",
    "stars": 9265,
    "forks": 1119,
-   "updated": "2026-06-25T14:11:54Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-06-25T14:11:54Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "bggRGjQaUbCoE/PiliPlus",
    "url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
@@ -3058,13 +2921,10 @@
    "language": "Dart",
    "stars": 22927,
    "forks": 2022,
-   "updated": "2026-12-29T11:12:10Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T11:12:10Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "margbug01/MyDouyin",
    "url": "https://github.com/margbug01/MyDouyin",
@@ -3073,13 +2933,10 @@
    "language": "Go",
    "stars": 7250,
    "forks": 700,
-   "updated": "2026-12-30T02:49:48Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T02:49:48Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "never88gone/THLRedGuo",
    "url": "https://github.com/never88gone/THLRedGuo",
@@ -3088,13 +2945,10 @@
    "language": "Dart",
    "stars": 470,
    "forks": 61,
-   "updated": "2026-12-30T03:07:53Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T03:07:53Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "twobirdsfly/Hentai-Park",
    "url": "https://github.com/twobirdsfly/Hentai-Park",
@@ -3103,13 +2957,10 @@
    "language": "TypeScript",
    "stars": 26025,
    "forks": 2488,
-   "updated": "2026-12-29T12:37:28Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T12:37:28Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "raclen/cf-anheplayer",
    "url": "https://github.com/raclen/cf-anheplayer",
@@ -3118,13 +2969,10 @@
    "language": "JavaScript",
    "stars": 185,
    "forks": 20,
-   "updated": "2026-12-30T00:11:07Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T00:11:07Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "sqzw-x/amane",
    "url": "https://github.com/sqzw-x/amane",
@@ -3133,13 +2981,10 @@
    "language": "Python",
    "stars": 1879,
    "forks": 196,
-   "updated": "2026-12-25T13:44:25Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-25T13:44:25Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "peach-mitao/peach",
    "url": "https://github.com/peach-mitao/peach",
@@ -3148,13 +2993,10 @@
    "language": "Python",
    "stars": 16227,
    "forks": 1876,
-   "updated": "2026-12-28T01:46:41Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-28T01:46:41Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "桌面/手机影视与聚合客户端",
    "full_name": "huangxd-/danmu_api",
    "url": "https://github.com/huangxd-/danmu_api",
@@ -3163,13 +3005,10 @@
    "language": "JavaScript",
    "stars": 3873,
    "forks": 3549,
-   "updated": "2026-12-26T23:40:46Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-26T23:40:46Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "imDazui/Tvlist-awesome-m3u-m3u8",
    "url": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
@@ -3178,13 +3017,10 @@
    "language": "",
    "stars": 30747,
    "forks": 3497,
-   "updated": "2026-12-26T07:32:22Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-26T07:32:22Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "fanmingming/live",
    "url": "https://github.com/fanmingming/live",
@@ -3193,13 +3029,10 @@
    "language": "JavaScript",
    "stars": 29265,
    "forks": 4237,
-   "updated": "2026-12-30T02:23:46Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T02:23:46Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "s282730788/RealTool",
    "url": "https://github.com/s282730788/RealTool",
@@ -3208,13 +3041,10 @@
    "language": "Python",
    "stars": 400,
    "forks": 48,
-   "updated": "2023-05-10T14:46:59Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2023-05-10T14:46:59Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "ddgksf2013/M3U8LIST",
    "url": "https://github.com/ddgksf2013/M3U8LIST",
@@ -3223,13 +3053,10 @@
    "language": "",
    "stars": 279,
    "forks": 24,
-   "updated": "2024-06-22T05:21:05Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2024-06-22T05:21:05Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "HerbertHe/iptv-sources",
    "url": "https://github.com/HerbertHe/iptv-sources",
@@ -3238,13 +3065,10 @@
    "language": "TypeScript",
    "stars": 9126,
    "forks": 1554,
-   "updated": "2026-12-29T23:03:23Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T23:03:23Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "zhimin-dev/iptv-checker",
    "url": "https://github.com/zhimin-dev/iptv-checker",
@@ -3253,13 +3077,10 @@
    "language": "Makefile",
    "stars": 2092,
    "forks": 207,
-   "updated": "2026-11-28T16:54:21Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-11-28T16:54:21Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "yangsijian/ipv6zby",
    "url": "https://github.com/yangsijian/ipv6zby",
@@ -3268,13 +3089,10 @@
    "language": "",
    "stars": 6,
    "forks": "",
-   "updated": "2026-12-29T19:07:07Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T19:07:07Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "DangJin/awesome-iptv",
    "url": "https://github.com/DangJin/awesome-iptv",
@@ -3283,13 +3101,10 @@
    "language": "",
    "stars": 1237,
    "forks": 76,
-   "updated": "2026-04-02T07:45:00Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-04-02T07:45:00Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "IPTV 直播源与工具",
    "full_name": "Guovin/iptv-api",
    "url": "https://github.com/Guovin/iptv-api",
@@ -3298,13 +3113,10 @@
    "language": "Python",
    "stars": 26794,
    "forks": 7942,
-   "updated": "2026-10-14T01:21:43Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-10-14T01:21:43Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频下载工具",
    "full_name": "leiurayer/downkyi",
    "url": "https://github.com/leiurayer/downkyi",
@@ -3313,13 +3125,10 @@
    "language": "",
    "stars": 24276,
    "forks": 2579,
-   "updated": "2026-07-06T02:20:42Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-07-06T02:20:42Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频下载工具",
    "full_name": "suyin101/SphDownloader",
    "url": "https://github.com/suyin101/SphDownloader",
@@ -3328,13 +3137,10 @@
    "language": "Go",
    "stars": 8,
    "forks": 1,
-   "updated": "2026-12-25T02:53:32Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-25T02:53:32Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频下载工具",
    "full_name": "webtorrent/webtorrent-desktop",
    "url": "https://github.com/webtorrent/webtorrent-desktop",
@@ -3343,13 +3149,10 @@
    "language": "JavaScript",
    "stars": 10168,
    "forks": 1043,
-   "updated": "2026-12-29T17:04:45Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T17:04:45Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "team-spotube/spotube",
    "url": "https://github.com/team-spotube/spotube",
@@ -3358,13 +3161,10 @@
    "language": "Kotlin",
    "stars": 51638,
    "forks": 2494,
-   "updated": "2026-12-27T10:13:25Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-27T10:13:25Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "gokadzev/Musify",
    "url": "https://github.com/gokadzev/Musify",
@@ -3373,13 +3173,10 @@
    "language": "Dart",
    "stars": 4634,
    "forks": 465,
-   "updated": "2026-12-29T18:27:40Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T18:27:40Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "maotoumao/MusicFree",
    "url": "https://github.com/maotoumao/MusicFree",
@@ -3388,13 +3185,10 @@
    "language": "TypeScript",
    "stars": 30745,
    "forks": 2177,
-   "updated": "2026-12-26T14:21:11Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-26T14:21:11Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "algerkong/AlgerMusicPlayer",
    "url": "https://github.com/algerkong/AlgerMusicPlayer",
@@ -3403,13 +3197,10 @@
    "language": "TypeScript",
    "stars": 18571,
    "forks": 1537,
-   "updated": "2026-12-21T02:01:11Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-21T02:01:11Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "dream7180/foobox-cn",
    "url": "https://github.com/dream7180/foobox-cn",
@@ -3418,13 +3209,10 @@
    "language": "JavaScript",
    "stars": 5598,
    "forks": 281,
-   "updated": "2026-11-08T15:48:06Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-11-08T15:48:06Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "SpotX-Official/SpotX",
    "url": "https://github.com/SpotX-Official/SpotX",
@@ -3433,13 +3221,10 @@
    "language": "PowerShell",
    "stars": 24114,
    "forks": 1200,
-   "updated": "2026-12-17T16:36:24Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-17T16:36:24Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "pdone/lx-music-source",
    "url": "https://github.com/pdone/lx-music-source",
@@ -3448,13 +3233,10 @@
    "language": "JavaScript",
    "stars": 14115,
    "forks": 1094,
-   "updated": "2026-12-30T01:21:22Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T01:21:22Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "hebijunge/musicfree-plugins",
    "url": "https://github.com/hebijunge/musicfree-plugins",
@@ -3463,13 +3245,10 @@
    "language": "HTML",
    "stars": 696,
    "forks": 73,
-   "updated": "2026-12-30T00:01:24Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-30T00:01:24Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "音乐播放器与音源",
    "full_name": "guohuiyuan/go-music-dl",
    "url": "https://github.com/guohuiyuan/go-music-dl",
@@ -3478,13 +3257,10 @@
    "language": "Go",
    "stars": 7893,
    "forks": 747,
-   "updated": "2026-12-29T04:23:47Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T04:23:47Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "MeiGen-AI/InfiniteTalk",
    "url": "https://github.com/MeiGen-AI/InfiniteTalk",
@@ -3493,13 +3269,10 @@
    "language": "Python",
    "stars": 8637,
    "forks": 1488,
-   "updated": "2026-05-22T02:35:51Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-05-22T02:35:51Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "2noise/ChatTTS",
    "url": "https://github.com/2noise/ChatTTS",
@@ -3508,13 +3281,10 @@
    "language": "Python",
    "stars": 40231,
    "forks": 4255,
-   "updated": "2026-04-10T16:33:48Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-04-10T16:33:48Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "hexgrad/kokoro",
    "url": "https://github.com/hexgrad/kokoro",
@@ -3523,13 +3293,10 @@
    "language": "JavaScript",
    "stars": 11226,
    "forks": 1316,
-   "updated": "2025-08-06T22:28:53Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2025-08-06T22:28:53Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "GotAudio/AudioBookSlides",
    "url": "https://github.com/GotAudio/AudioBookSlides",
@@ -3538,13 +3305,10 @@
    "language": "Python",
    "stars": 37,
    "forks": 6,
-   "updated": "2025-05-15T03:15:08Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2025-05-15T03:15:08Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "microsoft/VibeVoice",
    "url": "https://github.com/microsoft/VibeVoice",
@@ -3553,13 +3317,10 @@
    "language": "Python",
    "stars": 57972,
    "forks": 6545,
-   "updated": "2026-10-08T05:29:29Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-10-08T05:29:29Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "jianchang512/clone-voice",
    "url": "https://github.com/jianchang512/clone-voice",
@@ -3568,13 +3329,10 @@
    "language": "Python",
    "stars": 8954,
    "forks": 988,
-   "updated": "2025-08-29T01:53:41Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2025-08-29T01:53:41Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "jianchang512/pyvideotrans",
    "url": "https://github.com/jianchang512/pyvideotrans",
@@ -3583,13 +3341,10 @@
    "language": "Python",
    "stars": 20265,
    "forks": 2580,
-   "updated": "2026-12-29T18:01:46Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T18:01:46Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "MicYou-Dev/MicYou-iOS",
    "url": "https://github.com/MicYou-Dev/MicYou-iOS",
@@ -3598,13 +3353,10 @@
    "language": "Swift",
    "stars": 89,
    "forks": 11,
-   "updated": "2026-12-25T17:21:40Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-25T17:21:40Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "语音、AI 音频与配音",
    "full_name": "mkckr0/audio-share",
    "url": "https://github.com/mkckr0/audio-share",
@@ -3613,13 +3365,10 @@
    "language": "C++",
    "stars": 2254,
    "forks": 140,
-   "updated": "2025-05-29T01:59:21Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2025-05-29T01:59:21Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频剪辑与创作",
    "full_name": "mli/autocut",
    "url": "https://github.com/mli/autocut",
@@ -3628,13 +3377,10 @@
    "language": "Python",
    "stars": 7904,
    "forks": 838,
-   "updated": "2026-12-21T05:00:30Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-21T05:00:30Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频剪辑与创作",
    "full_name": "jub0t/Concat",
    "url": "https://github.com/jub0t/Concat",
@@ -3643,13 +3389,10 @@
    "language": "Rust",
    "stars": 30457,
    "forks": 3708,
-   "updated": "2026-12-29T15:00:22Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-29T15:00:22Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "视频剪辑与创作",
    "full_name": "leancoderkavy/premiere-pro-mcp",
    "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
@@ -3658,13 +3401,10 @@
    "language": "TypeScript",
    "stars": 716,
    "forks": 118,
-   "updated": "2026-12-27T11:14:41Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-27T11:14:41Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "其他",
    "full_name": "Semporia/TikTok-Unlock",
    "url": "https://github.com/Semporia/TikTok-Unlock",
@@ -3673,13 +3413,10 @@
    "language": "JavaScript",
    "stars": 12356,
    "forks": 834,
-   "updated": "2026-07-08T11:28:45Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-07-08T11:28:45Z"
   },
   {
-   "list": "影音",
+   "category": "影音",
    "subcategory": "其他",
    "full_name": "fleung49/star",
    "url": "https://github.com/fleung49/star",
@@ -3688,13 +3425,10 @@
    "language": "",
    "stars": 88,
    "forks": 21,
-   "updated": "2026-12-28T23:11:28Z",
-   "lists": [
-    "影音"
-   ]
+   "updated": "2026-12-28T23:11:28Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "书签管理与主页",
    "full_name": "dudor/BookmarkHub",
    "url": "https://github.com/dudor/BookmarkHub",
@@ -3703,13 +3437,10 @@
    "language": "TypeScript",
    "stars": 2609,
    "forks": 245,
-   "updated": "2026-04-06T12:24:20Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-04-06T12:24:20Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "书签管理与主页",
    "full_name": "Pintree-io/pintree",
    "url": "https://github.com/Pintree-io/pintree",
@@ -3718,13 +3449,10 @@
    "language": "TypeScript",
    "stars": 2591,
    "forks": 1670,
-   "updated": "2025-01-06T16:49:28Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2025-01-06T16:49:28Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "书签管理与主页",
    "full_name": "liujuntao123/bookmarks-artist",
    "url": "https://github.com/liujuntao123/bookmarks-artist",
@@ -3733,13 +3461,10 @@
    "language": "JavaScript",
    "stars": 319,
    "forks": 16,
-   "updated": "2024-11-05T04:26:17Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2024-11-05T04:26:17Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "资源嗅探与下载",
    "full_name": "xifangczy/cat-catch",
    "url": "https://github.com/xifangczy/cat-catch",
@@ -3748,13 +3473,10 @@
    "language": "JavaScript",
    "stars": 23927,
    "forks": 2056,
-   "updated": "2026-11-20T13:43:26Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-11-20T13:43:26Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "资源嗅探与下载",
    "full_name": "027xiguapi/code-box",
    "url": "https://github.com/027xiguapi/code-box",
@@ -3763,13 +3485,10 @@
    "language": "TypeScript",
    "stars": 4170,
    "forks": 294,
-   "updated": "2026-11-18T08:57:59Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-11-18T08:57:59Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "资源嗅探与下载",
    "full_name": "ileenhow/school-ebook-downloader",
    "url": "https://github.com/ileenhow/school-ebook-downloader",
@@ -3778,13 +3497,10 @@
    "language": "TypeScript",
    "stars": 61,
    "forks": 4,
-   "updated": "2026-12-28T01:12:53Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-28T01:12:53Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "页面增强与预览",
    "full_name": "XiCheng148/SmartPreview",
    "url": "https://github.com/XiCheng148/SmartPreview",
@@ -3793,13 +3509,10 @@
    "language": "Vue",
    "stars": 193,
    "forks": 6,
-   "updated": "2024-12-22T15:40:27Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2024-12-22T15:40:27Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "页面增强与预览",
    "full_name": "jiuyang5354/bilibili-margin",
    "url": "https://github.com/jiuyang5354/bilibili-margin",
@@ -3808,13 +3521,10 @@
    "language": "TypeScript",
    "stars": 1359,
    "forks": 87,
-   "updated": "2026-12-28T12:02:27Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-28T12:02:27Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "页面增强与预览",
    "full_name": "extesy/hoverzoom",
    "url": "https://github.com/extesy/hoverzoom",
@@ -3823,13 +3533,10 @@
    "language": "JavaScript",
    "stars": 2106,
    "forks": 236,
-   "updated": "2026-12-29T23:29:23Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-29T23:29:23Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "页面增强与预览",
    "full_name": "setube/github-chinese",
    "url": "https://github.com/setube/github-chinese",
@@ -3838,13 +3545,10 @@
    "language": "TypeScript",
    "stars": 3632,
    "forks": 221,
-   "updated": "2026-12-29T05:35:10Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-29T05:35:10Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "工具、资讯与数据导出",
    "full_name": "zhaoolee/ChromeAppHeroes",
    "url": "https://github.com/zhaoolee/ChromeAppHeroes",
@@ -3853,13 +3557,10 @@
    "language": "JavaScript",
    "stars": 25989,
    "forks": 2629,
-   "updated": "2026-10-06T03:55:27Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-10-06T03:55:27Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "工具、资讯与数据导出",
    "full_name": "jaywcjlove/oscnews",
    "url": "https://github.com/jaywcjlove/oscnews",
@@ -3868,13 +3569,10 @@
    "language": "JavaScript",
    "stars": 867,
    "forks": 123,
-   "updated": "2026-04-21T11:42:46Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-04-21T11:42:46Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "工具、资讯与数据导出",
    "full_name": "moonD4rk/HackBrowserData",
    "url": "https://github.com/moonD4rk/HackBrowserData",
@@ -3883,13 +3581,10 @@
    "language": "Go",
    "stars": 15152,
    "forks": 1868,
-   "updated": "2026-12-27T10:44:31Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-27T10:44:31Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "工具、资讯与数据导出",
    "full_name": "spin311/epic-free-games-claim",
    "url": "https://github.com/spin311/epic-free-games-claim",
@@ -3898,13 +3593,10 @@
    "language": "TypeScript",
    "stars": 2666,
    "forks": 147,
-   "updated": "2026-12-29T12:08:04Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-29T12:08:04Z"
   },
   {
-   "list": "浏览器",
+   "category": "浏览器",
    "subcategory": "工具、资讯与数据导出",
    "full_name": "bpc-clone/bpc_chrome_support",
    "url": "https://github.com/bpc-clone/bpc_chrome_support",
@@ -3913,13 +3605,10 @@
    "language": "",
    "stars": 5260,
    "forks": 366,
-   "updated": "2026-12-27T12:34:43Z",
-   "lists": [
-    "浏览器"
-   ]
+   "updated": "2026-12-27T12:34:43Z"
   },
   {
-   "list": "游戏",
+   "category": "游戏",
    "subcategory": "Steam 增强",
    "full_name": "st2024/Steamtools",
    "url": "https://github.com/st2024/Steamtools",
@@ -3928,13 +3617,10 @@
    "language": "",
    "stars": 688,
    "forks": 25,
-   "updated": "2023-10-19T03:57:59Z",
-   "lists": [
-    "游戏"
-   ]
+   "updated": "2023-10-19T03:57:59Z"
   },
   {
-   "list": "游戏",
+   "category": "游戏",
    "subcategory": "游戏修改与加速",
    "full_name": "dyang886/Game-Cheats-Manager",
    "url": "https://github.com/dyang886/Game-Cheats-Manager",
@@ -3943,13 +3629,10 @@
    "language": "C++",
    "stars": 17679,
    "forks": 686,
-   "updated": "2026-12-29T20:53:30Z",
-   "lists": [
-    "游戏"
-   ]
+   "updated": "2026-12-29T20:53:30Z"
   },
   {
-   "list": "游戏",
+   "category": "游戏",
    "subcategory": "游戏修改与加速",
    "full_name": "game1024/OpenSpeedy",
    "url": "https://github.com/game1024/OpenSpeedy",
@@ -3958,13 +3641,10 @@
    "language": "TypeScript",
    "stars": 21796,
    "forks": 1561,
-   "updated": "2026-12-29T01:21:24Z",
-   "lists": [
-    "游戏"
-   ]
+   "updated": "2026-12-29T01:21:24Z"
   },
   {
-   "list": "游戏",
+   "category": "游戏",
    "subcategory": "跨平台游戏移植",
    "full_name": "LNPANDY/NX2Apple",
    "url": "https://github.com/LNPANDY/NX2Apple",
@@ -3973,13 +3653,10 @@
    "language": "Swift",
    "stars": 11204,
    "forks": 1314,
-   "updated": "2026-12-29T13:22:51Z",
-   "lists": [
-    "游戏"
-   ]
+   "updated": "2026-12-29T13:22:51Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "取名、证书、二维码等生成工具",
    "full_name": "holynova/gushi_namer",
    "url": "https://github.com/holynova/gushi_namer",
@@ -3988,13 +3665,10 @@
    "language": "TypeScript",
    "stars": 2303,
    "forks": 397,
-   "updated": "2026-12-28T16:19:28Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-12-28T16:19:28Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "取名、证书、二维码等生成工具",
    "full_name": "muzihuaner/E-Cert",
    "url": "https://github.com/muzihuaner/E-Cert",
@@ -4003,13 +3677,10 @@
    "language": "HTML",
    "stars": 231,
    "forks": 34,
-   "updated": "2021-08-28T15:15:57Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2021-08-28T15:15:57Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "取名、证书、二维码等生成工具",
    "full_name": "bndw/wifi-card",
    "url": "https://github.com/bndw/wifi-card",
@@ -4018,13 +3689,10 @@
    "language": "JavaScript",
    "stars": 7209,
    "forks": 505,
-   "updated": "2026-12-17T05:36:04Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-12-17T05:36:04Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "取名、证书、二维码等生成工具",
    "full_name": "bzsome/idcard_generator",
    "url": "https://github.com/bzsome/idcard_generator",
@@ -4033,13 +3701,10 @@
    "language": "",
    "stars": 1280,
    "forks": 478,
-   "updated": "2026-03-31T11:31:50Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-03-31T11:31:50Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "生活指南与理财",
    "full_name": "ZhuLinsen/daily_stock_analysis",
    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -4048,13 +3713,10 @@
    "language": "Python",
    "stars": 78955,
    "forks": 60478,
-   "updated": "2026-12-28T16:23:13Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-12-28T16:23:13Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "生活指南与理财",
    "full_name": "eternity4719/HowToLiveBetter",
    "url": "https://github.com/eternity4719/HowToLiveBetter",
@@ -4063,13 +3725,10 @@
    "language": "HTML",
    "stars": 80427,
    "forks": 7134,
-   "updated": "2026-12-29T12:21:27Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-12-29T12:21:27Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "生活指南与理财",
    "full_name": "weekend-project-space/top-rss-list",
    "url": "https://github.com/weekend-project-space/top-rss-list",
@@ -4078,13 +3737,10 @@
    "language": "",
    "stars": 6753,
    "forks": 267,
-   "updated": "2026-08-18T01:15:28Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-08-18T01:15:28Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "微信与头像",
    "full_name": "StrayMeteor3337/WechatRealFriends",
    "url": "https://github.com/StrayMeteor3337/WechatRealFriends",
@@ -4093,13 +3749,10 @@
    "language": "JavaScript",
    "stars": 5136,
    "forks": 356,
-   "updated": "2025-07-14T00:06:46Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2025-07-14T00:06:46Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "微信与头像",
    "full_name": "xiaoli1999/custom-avatar",
    "url": "https://github.com/xiaoli1999/custom-avatar",
@@ -4108,13 +3761,10 @@
    "language": "Vue",
    "stars": 326,
    "forks": 51,
-   "updated": "2024-09-28T16:54:05Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2024-09-28T16:54:05Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "查询与安全测试",
    "full_name": "soxoj/maigret",
    "url": "https://github.com/soxoj/maigret",
@@ -4123,13 +3773,10 @@
    "language": "Python",
    "stars": 42386,
    "forks": 3533,
-   "updated": "2026-12-29T22:02:56Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-12-29T22:02:56Z"
   },
   {
-   "list": "生活",
+   "category": "生活",
    "subcategory": "查询与安全测试",
    "full_name": "simondankelmann/Bluetooth-LE-Spam",
    "url": "https://github.com/simondankelmann/Bluetooth-LE-Spam",
@@ -4138,13 +3785,10 @@
    "language": "Kotlin",
    "stars": 5060,
    "forks": 434,
-   "updated": "2026-10-12T07:23:15Z",
-   "lists": [
-    "生活"
-   ]
+   "updated": "2026-10-12T07:23:15Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "MatsuriDayo/Matsuri",
    "url": "https://github.com/MatsuriDayo/Matsuri",
@@ -4153,13 +3797,10 @@
    "language": "Kotlin",
    "stars": 2471,
    "forks": 234,
-   "updated": "2023-06-30T09:15:30Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-06-30T09:15:30Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "Z-Siqi/Clash-for-Windows_Chinese",
    "url": "https://github.com/Z-Siqi/Clash-for-Windows_Chinese",
@@ -4168,13 +3809,10 @@
    "language": "JavaScript",
    "stars": 28712,
    "forks": 3164,
-   "updated": "2026-12-29T09:02:03Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T09:02:03Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "2dust/v2rayN",
    "url": "https://github.com/2dust/v2rayN",
@@ -4183,13 +3821,10 @@
    "language": "C#",
    "stars": 124075,
    "forks": 16599,
-   "updated": "2026-12-29T18:44:58Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T18:44:58Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "clashcross/ClashCross",
    "url": "https://github.com/clashcross/ClashCross",
@@ -4198,13 +3833,10 @@
    "language": "C",
    "stars": 198,
    "forks": 29,
-   "updated": "2023-08-04T11:28:08Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-08-04T11:28:08Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "ProtonVPN/win-app",
    "url": "https://github.com/ProtonVPN/win-app",
@@ -4213,13 +3845,10 @@
    "language": "C#",
    "stars": 2727,
    "forks": 433,
-   "updated": "2026-11-26T05:29:46Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-11-26T05:29:46Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "KaringX/karing",
    "url": "https://github.com/KaringX/karing",
@@ -4228,13 +3857,10 @@
    "language": "Dart",
    "stars": 16884,
    "forks": 1409,
-   "updated": "2026-12-25T03:17:42Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-25T03:17:42Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "zero-peak/ZeroOmega",
    "url": "https://github.com/zero-peak/ZeroOmega",
@@ -4243,13 +3869,10 @@
    "language": "CoffeeScript",
    "stars": 8249,
    "forks": 439,
-   "updated": "2026-12-26T03:07:59Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-26T03:07:59Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "zzzgydi/clash-verge",
    "url": "https://github.com/zzzgydi/clash-verge",
@@ -4258,13 +3881,10 @@
    "language": "TypeScript",
    "stars": 21784,
    "forks": 3092,
-   "updated": "2023-11-03T08:00:47Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-11-03T08:00:47Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "clash-verge-rev/clash-verge-rev",
    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
@@ -4273,13 +3893,10 @@
    "language": "Rust",
    "stars": 168807,
    "forks": 12033,
-   "updated": "2026-12-30T02:30:21Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T02:30:21Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "xinggaoya/sing-box-windows",
    "url": "https://github.com/xinggaoya/sing-box-windows",
@@ -4288,13 +3905,10 @@
    "language": "Rust",
    "stars": 925,
    "forks": 76,
-   "updated": "2026-12-23T07:19:48Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-23T07:19:48Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "mihomo-party-org/clash-party",
    "url": "https://github.com/mihomo-party-org/clash-party",
@@ -4303,13 +3917,10 @@
    "language": "TypeScript",
    "stars": 27786,
    "forks": 2190,
-   "updated": "2026-12-29T21:51:02Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T21:51:02Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "concord-net/FlClash",
    "url": "https://github.com/concord-net/FlClash",
@@ -4318,13 +3929,10 @@
    "language": "Dart",
    "stars": 74398,
    "forks": 4952,
-   "updated": "2026-12-23T07:27:31Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-23T07:27:31Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理客户端与 VPN",
    "full_name": "2dust/v2rayNG",
    "url": "https://github.com/2dust/v2rayNG",
@@ -4333,13 +3941,10 @@
    "language": "Kotlin",
    "stars": 68795,
    "forks": 9027,
-   "updated": "2026-12-25T02:24:05Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-25T02:24:05Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "vaxilu/x-ui",
    "url": "https://github.com/vaxilu/x-ui",
@@ -4348,13 +3953,10 @@
    "language": "TypeScript",
    "stars": 19093,
    "forks": 7108,
-   "updated": "2026-12-30T02:06:48Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T02:06:48Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "v2board/v2board",
    "url": "https://github.com/v2board/v2board",
@@ -4363,13 +3965,10 @@
    "language": "PHP",
    "stars": 5057,
    "forks": 1824,
-   "updated": "2024-03-19T03:02:35Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-03-19T03:02:35Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "SoftEtherVPN/SoftEtherVPN",
    "url": "https://github.com/SoftEtherVPN/SoftEtherVPN",
@@ -4378,13 +3977,10 @@
    "language": "C",
    "stars": 13954,
    "forks": 2843,
-   "updated": "2026-12-09T17:53:35Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-09T17:53:35Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "TelegramMessenger/MTProxy",
    "url": "https://github.com/TelegramMessenger/MTProxy",
@@ -4393,13 +3989,10 @@
    "language": "C",
    "stars": 6970,
    "forks": 1144,
-   "updated": "2026-11-26T21:41:49Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-11-26T21:41:49Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "ginuerzh/gost",
    "url": "https://github.com/ginuerzh/gost",
@@ -4408,13 +4001,10 @@
    "language": "Go",
    "stars": 18290,
    "forks": 2608,
-   "updated": "2026-08-30T10:02:45Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-08-30T10:02:45Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "KEJIXIAOLU/Trojan",
    "url": "https://github.com/KEJIXIAOLU/Trojan",
@@ -4423,13 +4013,10 @@
    "language": "",
    "stars": 161,
    "forks": 62,
-   "updated": "2023-02-24T09:50:05Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-02-24T09:50:05Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "go-gost/gost",
    "url": "https://github.com/go-gost/gost",
@@ -4438,13 +4025,10 @@
    "language": "Go",
    "stars": 8132,
    "forks": 878,
-   "updated": "2026-12-19T15:02:38Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-19T15:02:38Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "Nyr/openvpn-install",
    "url": "https://github.com/Nyr/openvpn-install",
@@ -4453,13 +4037,10 @@
    "language": "Shell",
    "stars": 20691,
    "forks": 5030,
-   "updated": "2026-09-22T15:10:28Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-09-22T15:10:28Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "yonggekkk/Replit-Xray",
    "url": "https://github.com/yonggekkk/Replit-Xray",
@@ -4468,13 +4049,10 @@
    "language": "",
    "stars": 884,
    "forks": 1249,
-   "updated": "2024-05-08T06:13:53Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-05-08T06:13:53Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "Project-PMPanel/PMPanel",
    "url": "https://github.com/Project-PMPanel/PMPanel",
@@ -4483,13 +4061,10 @@
    "language": "Java",
    "stars": 135,
    "forks": 39,
-   "updated": "2022-05-07T10:45:00Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2022-05-07T10:45:00Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "ProxyPanel/ProxyPanel",
    "url": "https://github.com/ProxyPanel/ProxyPanel",
@@ -4498,13 +4073,10 @@
    "language": "PHP",
    "stars": 544,
    "forks": 170,
-   "updated": "2026-11-23T04:25:02Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-11-23T04:25:02Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "MHSanaei/3x-ui",
    "url": "https://github.com/MHSanaei/3x-ui",
@@ -4513,13 +4085,10 @@
    "language": "Go",
    "stars": 52388,
    "forks": 13217,
-   "updated": "2026-12-29T23:33:20Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T23:33:20Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "代理面板与服务端",
    "full_name": "ToiCF/CF-Workers-TGProxy",
    "url": "https://github.com/ToiCF/CF-Workers-TGProxy",
@@ -4528,13 +4097,10 @@
    "language": "",
    "stars": 1499,
    "forks": 548,
-   "updated": "2026-10-11T05:21:14Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-10-11T05:21:14Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "订阅管理、转换与检测",
    "full_name": "sub-store-org/Sub-Store",
    "url": "https://github.com/sub-store-org/Sub-Store",
@@ -4543,13 +4109,10 @@
    "language": "JavaScript",
    "stars": 11173,
    "forks": 1479,
-   "updated": "2026-12-30T00:27:29Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T00:27:29Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "订阅管理、转换与检测",
    "full_name": "tindy2013/subconverter",
    "url": "https://github.com/tindy2013/subconverter",
@@ -4558,13 +4121,10 @@
    "language": "C++",
    "stars": 17126,
    "forks": 3819,
-   "updated": "2026-07-09T15:40:27Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-07-09T15:40:27Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "订阅管理、转换与检测",
    "full_name": "Script-Hub-Org/Script-Hub",
    "url": "https://github.com/Script-Hub-Org/Script-Hub",
@@ -4573,13 +4133,10 @@
    "language": "JavaScript",
    "stars": 3936,
    "forks": 175,
-   "updated": "2026-12-17T15:15:19Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-17T15:15:19Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "订阅管理、转换与检测",
    "full_name": "cmliu/SubsCheck-Win-GUI",
    "url": "https://github.com/cmliu/SubsCheck-Win-GUI",
@@ -4588,13 +4145,10 @@
    "language": "C#",
    "stars": 4581,
    "forks": 998,
-   "updated": "2025-04-24T07:38:17Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2025-04-24T07:38:17Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "deezertidal/shadowrocket-rules",
    "url": "https://github.com/deezertidal/shadowrocket-rules",
@@ -4603,13 +4157,10 @@
    "language": "JavaScript",
    "stars": 6902,
    "forks": 352,
-   "updated": "2026-12-30T02:33:08Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T02:33:08Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
    "url": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
@@ -4618,13 +4169,10 @@
    "language": "",
    "stars": 33329,
    "forks": 2190,
-   "updated": "2026-12-29T23:02:52Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T23:02:52Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "LOWERTOP/Shadowrocket-First",
    "url": "https://github.com/LOWERTOP/Shadowrocket-First",
@@ -4633,13 +4181,10 @@
    "language": "",
    "stars": 5945,
    "forks": 354,
-   "updated": "2026-12-28T15:57:45Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-28T15:57:45Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "xinggsf/Adblock-Plus-Rule",
    "url": "https://github.com/xinggsf/Adblock-Plus-Rule",
@@ -4648,13 +4193,10 @@
    "language": "Batchfile",
    "stars": 2415,
    "forks": 287,
-   "updated": "2026-12-29T14:22:49Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T14:22:49Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "TG-Twilight/AWAvenue-Ads-Rule",
    "url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
@@ -4663,13 +4205,10 @@
    "language": "Adblock Filter List",
    "stars": 7689,
    "forks": 208,
-   "updated": "2026-12-29T15:02:42Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T15:02:42Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "8680/GOODBYEADS",
    "url": "https://github.com/8680/GOODBYEADS",
@@ -4678,13 +4217,10 @@
    "language": "Python",
    "stars": 1985,
    "forks": 70,
-   "updated": "2026-10-24T04:01:37Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-10-24T04:01:37Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "cjx82630/cjxlist",
    "url": "https://github.com/cjx82630/cjxlist",
@@ -4693,13 +4229,10 @@
    "language": "Adblock Filter List",
    "stars": 2265,
    "forks": 157,
-   "updated": "2026-12-07T13:09:24Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-07T13:09:24Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "blackmatrix7/ios_rule_script",
    "url": "https://github.com/blackmatrix7/ios_rule_script",
@@ -4708,13 +4241,10 @@
    "language": "JavaScript",
    "stars": 28770,
    "forks": 4193,
-   "updated": "2026-10-27T21:45:44Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-10-27T21:45:44Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "app2smile/rules",
    "url": "https://github.com/app2smile/rules",
@@ -4723,13 +4253,10 @@
    "language": "JavaScript",
    "stars": 4198,
    "forks": 247,
-   "updated": "2026-03-04T09:07:36Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-03-04T09:07:36Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "zwf234/rules",
    "url": "https://github.com/zwf234/rules",
@@ -4738,13 +4265,10 @@
    "language": "JavaScript",
    "stars": 789,
    "forks": 148,
-   "updated": "2024-06-08T06:06:35Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-06-08T06:06:35Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "NobyDa/ND-AD",
    "url": "https://github.com/NobyDa/ND-AD",
@@ -4753,13 +4277,10 @@
    "language": "",
    "stars": 562,
    "forks": 117,
-   "updated": "2024-05-15T07:46:04Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-05-15T07:46:04Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "分流规则与去广告",
    "full_name": "fmz200/wool_scripts",
    "url": "https://github.com/fmz200/wool_scripts",
@@ -4768,13 +4289,10 @@
    "language": "Vim Snippet",
    "stars": 6274,
    "forks": 358,
-   "updated": "2026-12-27T09:11:39Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-27T09:11:39Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "crossutility/Quantumult-X",
    "url": "https://github.com/crossutility/Quantumult-X",
@@ -4783,13 +4301,10 @@
    "language": "JavaScript",
    "stars": 3223,
    "forks": 304,
-   "updated": "2026-12-25T02:31:21Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-25T02:31:21Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "NobyDa/Script",
    "url": "https://github.com/NobyDa/Script",
@@ -4798,13 +4313,10 @@
    "language": "JavaScript",
    "stars": 8433,
    "forks": 2948,
-   "updated": "2026-08-12T18:06:49Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-08-12T18:06:49Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "Tartarus2014/QuantumultX-Script",
    "url": "https://github.com/Tartarus2014/QuantumultX-Script",
@@ -4813,13 +4325,10 @@
    "language": "",
    "stars": 835,
    "forks": 155,
-   "updated": "2025-09-16T14:13:25Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2025-09-16T14:13:25Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "ddgksf2013/ddgksf2013",
    "url": "https://github.com/ddgksf2013/ddgksf2013",
@@ -4828,13 +4337,10 @@
    "language": "",
    "stars": 14181,
    "forks": 604,
-   "updated": "2026-10-31T12:21:33Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-10-31T12:21:33Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "I-am-R-E/Functional-Store-Hub",
    "url": "https://github.com/I-am-R-E/Functional-Store-Hub",
@@ -4843,13 +4349,10 @@
    "language": "Vim Snippet",
    "stars": 1013,
    "forks": 63,
-   "updated": "2022-11-28T13:15:37Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2022-11-28T13:15:37Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "limbopro/Adblock4limbo",
    "url": "https://github.com/limbopro/Adblock4limbo",
@@ -4858,13 +4361,10 @@
    "language": "JavaScript",
    "stars": 4615,
    "forks": 240,
-   "updated": "2026-11-30T16:00:25Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-11-30T16:00:25Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "Sliverkiss/QuantumultX",
    "url": "https://github.com/Sliverkiss/QuantumultX",
@@ -4873,13 +4373,10 @@
    "language": "JavaScript",
    "stars": 715,
    "forks": 26,
-   "updated": "2026-03-08T13:32:24Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-03-08T13:32:24Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "NobyDa/Profiles",
    "url": "https://github.com/NobyDa/Profiles",
@@ -4888,13 +4385,10 @@
    "language": "JavaScript",
    "stars": 95,
    "forks": 21,
-   "updated": "2020-05-14T13:09:36Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2020-05-14T13:09:36Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "limbopro/Profiles4limbo",
    "url": "https://github.com/limbopro/Profiles4limbo",
@@ -4903,13 +4397,10 @@
    "language": "JavaScript",
    "stars": 3600,
    "forks": 242,
-   "updated": "2026-12-26T17:05:00Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-26T17:05:00Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "yqc007/QuantumultX",
    "url": "https://github.com/yqc007/QuantumultX",
@@ -4918,13 +4409,10 @@
    "language": "JavaScript",
    "stars": 971,
    "forks": 87,
-   "updated": "2024-05-08T09:33:32Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-05-08T09:33:32Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "I-am-R-E/QuantumultX",
    "url": "https://github.com/I-am-R-E/QuantumultX",
@@ -4933,13 +4421,10 @@
    "language": "",
    "stars": 355,
    "forks": 16,
-   "updated": "2022-10-17T03:15:32Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2022-10-17T03:15:32Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "510004015/Quantumult_X",
    "url": "https://github.com/510004015/Quantumult_X",
@@ -4948,13 +4433,10 @@
    "language": "JavaScript",
    "stars": 59,
    "forks": 2,
-   "updated": "2026-02-06T19:37:36Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-02-06T19:37:36Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "Orz-3/QuantumultX",
    "url": "https://github.com/Orz-3/QuantumultX",
@@ -4963,13 +4445,10 @@
    "language": "JavaScript",
    "stars": 4493,
    "forks": 614,
-   "updated": "2026-10-20T07:19:57Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-10-20T07:19:57Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "89996462/Quantumult-X",
    "url": "https://github.com/89996462/Quantumult-X",
@@ -4978,13 +4457,10 @@
    "language": "JavaScript",
    "stars": 943,
    "forks": 177,
-   "updated": "2026-11-01T02:31:59Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-11-01T02:31:59Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "leompsy/nzw9314",
    "url": "https://github.com/leompsy/nzw9314",
@@ -4993,13 +4469,10 @@
    "language": "JavaScript",
    "stars": 332,
    "forks": 63,
-   "updated": "2020-03-15T16:34:46Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2020-03-15T16:34:46Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "chavyleung/scripts",
    "url": "https://github.com/chavyleung/scripts",
@@ -5008,13 +4481,10 @@
    "language": "JavaScript",
    "stars": 5533,
    "forks": 1124,
-   "updated": "2026-12-21T19:01:51Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-21T19:01:51Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "fyjsy/KOP-XIAO",
    "url": "https://github.com/fyjsy/KOP-XIAO",
@@ -5023,13 +4493,10 @@
    "language": "JavaScript",
    "stars": 73,
    "forks": 11,
-   "updated": "2023-02-16T12:30:10Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-02-16T12:30:10Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "qwerzl/rename.js",
    "url": "https://github.com/qwerzl/rename.js",
@@ -5038,13 +4505,10 @@
    "language": "",
    "stars": 82,
    "forks": 8,
-   "updated": "2023-04-03T09:03:33Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-04-03T09:03:33Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "WeiGiegie/vpm",
    "url": "https://github.com/WeiGiegie/vpm",
@@ -5053,13 +4517,10 @@
    "language": "Vim Snippet",
    "stars": 53,
    "forks": 8,
-   "updated": "2026-12-29T10:00:06Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T10:00:06Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "QX/小火箭脚本与配置",
    "full_name": "xiaomaoJT/QxScript",
    "url": "https://github.com/xiaomaoJT/QxScript",
@@ -5068,13 +4529,10 @@
    "language": "JavaScript",
    "stars": 463,
    "forks": 28,
-   "updated": "2026-12-24T02:12:04Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-24T02:12:04Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "vxiaov/free_proxy_ss",
    "url": "https://github.com/vxiaov/free_proxy_ss",
@@ -5083,13 +4541,10 @@
    "language": "",
    "stars": 2430,
    "forks": 428,
-   "updated": "2024-04-03T06:47:36Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-04-03T06:47:36Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "iinine/proxypool-1",
    "url": "https://github.com/iinine/proxypool-1",
@@ -5098,13 +4553,10 @@
    "language": "Go",
    "stars": 17,
    "forks": 5,
-   "updated": "2020-12-09T07:42:23Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2020-12-09T07:42:23Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "ermaozi/get_subscribe",
    "url": "https://github.com/ermaozi/get_subscribe",
@@ -5113,13 +4565,10 @@
    "language": "Python",
    "stars": 9850,
    "forks": 688,
-   "updated": "2026-12-30T00:23:27Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T00:23:27Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "JieErJingFu/FreeNodesTrojanVmessSSRSS",
    "url": "https://github.com/JieErJingFu/FreeNodesTrojanVmessSSRSS",
@@ -5128,13 +4577,10 @@
    "language": "",
    "stars": 199,
    "forks": 47,
-   "updated": "2021-06-30T06:47:49Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2021-06-30T06:47:49Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "freefq/free",
    "url": "https://github.com/freefq/free",
@@ -5143,13 +4589,10 @@
    "language": "",
    "stars": 44469,
    "forks": 5626,
-   "updated": "2024-08-20T09:43:55Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-08-20T09:43:55Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "免费节点与订阅获取",
    "full_name": "wanvfx/ProxyNodeHub",
    "url": "https://github.com/wanvfx/ProxyNodeHub",
@@ -5158,13 +4601,10 @@
    "language": "C#",
    "stars": 855,
    "forks": 125,
-   "updated": "2026-12-23T10:33:36Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-23T10:33:36Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "Cloudflare IP 优选与加速",
    "full_name": "XIU2/CloudflareSpeedTest",
    "url": "https://github.com/XIU2/CloudflareSpeedTest",
@@ -5173,13 +4613,10 @@
    "language": "Go",
    "stars": 30808,
    "forks": 5637,
-   "updated": "2026-09-15T05:40:30Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-09-15T05:40:30Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "Cloudflare IP 优选与加速",
    "full_name": "ip-scanner/cloudflare",
    "url": "https://github.com/ip-scanner/cloudflare",
@@ -5188,13 +4625,10 @@
    "language": "",
    "stars": 3716,
    "forks": 993,
-   "updated": "2025-06-06T18:09:46Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2025-06-06T18:09:46Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "Cloudflare IP 优选与加速",
    "full_name": "Leon406/jsdelivr",
    "url": "https://github.com/Leon406/jsdelivr",
@@ -5203,13 +4637,10 @@
    "language": "JavaScript",
    "stars": 25,
    "forks": 9,
-   "updated": "2026-02-06T11:19:07Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-02-06T11:19:07Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "Cloudflare IP 优选与加速",
    "full_name": "ddgth/cf2dns",
    "url": "https://github.com/ddgth/cf2dns",
@@ -5218,13 +4649,10 @@
    "language": "Python",
    "stars": 5215,
    "forks": 1866,
-   "updated": "2025-01-06T06:16:13Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2025-01-06T06:16:13Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "Cloudflare IP 优选与加速",
    "full_name": "ZhiXuanWang/cf-speed-dns",
    "url": "https://github.com/ZhiXuanWang/cf-speed-dns",
@@ -5233,13 +4661,10 @@
    "language": "Python",
    "stars": 1631,
    "forks": 497,
-   "updated": "2026-12-30T02:14:17Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T02:14:17Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "hq450/fancyss_history_package",
    "url": "https://github.com/hq450/fancyss_history_package",
@@ -5248,13 +4673,10 @@
    "language": "",
    "stars": 11039,
    "forks": 3551,
-   "updated": "2026-12-18T04:45:32Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-18T04:45:32Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "shengqiangzhang/Drcom-GDUT-HC5661A-OpenWrt",
    "url": "https://github.com/shengqiangzhang/Drcom-GDUT-HC5661A-OpenWrt",
@@ -5263,13 +4685,10 @@
    "language": "Shell",
    "stars": 522,
    "forks": 59,
-   "updated": "2022-03-19T17:24:47Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2022-03-19T17:24:47Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "immortalwrt/immortalwrt",
    "url": "https://github.com/immortalwrt/immortalwrt",
@@ -5278,13 +4697,10 @@
    "language": "C",
    "stars": 12221,
    "forks": 4234,
-   "updated": "2026-12-30T02:26:30Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-30T02:26:30Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "coolsnowwolf/lede",
    "url": "https://github.com/coolsnowwolf/lede",
@@ -5293,13 +4709,10 @@
    "language": "C",
    "stars": 31634,
    "forks": 18882,
-   "updated": "2026-12-29T18:48:37Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T18:48:37Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "ivanhao/pvetools",
    "url": "https://github.com/ivanhao/pvetools",
@@ -5308,13 +4721,10 @@
    "language": "Shell",
    "stars": 5222,
    "forks": 590,
-   "updated": "2024-09-23T12:55:45Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2024-09-23T12:55:45Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "openwrt/openwrt",
    "url": "https://github.com/openwrt/openwrt",
@@ -5323,13 +4733,10 @@
    "language": "C",
    "stars": 29962,
    "forks": 13857,
-   "updated": "2026-12-29T22:17:24Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-29T22:17:24Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "AUK9527/Are-u-ok",
    "url": "https://github.com/AUK9527/Are-u-ok",
@@ -5338,13 +4745,10 @@
    "language": "",
    "stars": 14493,
    "forks": 3225,
-   "updated": "2026-09-16T10:06:12Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-09-16T10:06:12Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "软路由、OpenWrt 与 HomeLab",
    "full_name": "soffchen/NanoPi-R2S",
    "url": "https://github.com/soffchen/NanoPi-R2S",
@@ -5353,13 +4757,10 @@
    "language": "",
    "stars": 583,
    "forks": 430,
-   "updated": "2023-11-17T15:12:14Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2023-11-17T15:12:14Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "教程、图标与其他",
    "full_name": "bulianglin/demo",
    "url": "https://github.com/bulianglin/demo",
@@ -5368,13 +4769,10 @@
    "language": "Shell",
    "stars": 2116,
    "forks": 590,
-   "updated": "2026-05-19T07:53:57Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-05-19T07:53:57Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "教程、图标与其他",
    "full_name": "Orz-3/mini",
    "url": "https://github.com/Orz-3/mini",
@@ -5383,13 +4781,10 @@
    "language": "",
    "stars": 2212,
    "forks": 305,
-   "updated": "2025-10-10T02:11:38Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2025-10-10T02:11:38Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "教程、图标与其他",
    "full_name": "bannedbook/fanqiang",
    "url": "https://github.com/bannedbook/fanqiang",
@@ -5398,13 +4793,10 @@
    "language": "Kotlin",
    "stars": 59636,
    "forks": 8912,
-   "updated": "2026-12-01T06:56:06Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-01T06:56:06Z"
   },
   {
-   "list": "科学上网",
+   "category": "科学上网",
    "subcategory": "教程、图标与其他",
    "full_name": "hoochanlon/fq-book",
    "url": "https://github.com/hoochanlon/fq-book",
@@ -5413,13 +4805,10 @@
    "language": "Shell",
    "stars": 9979,
    "forks": 1930,
-   "updated": "2026-12-19T04:48:52Z",
-   "lists": [
-    "科学上网"
-   ]
+   "updated": "2026-12-19T04:48:52Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "网址导航",
    "full_name": "Mereithhh/van-nav",
    "url": "https://github.com/Mereithhh/van-nav",
@@ -5428,13 +4817,10 @@
    "language": "TypeScript",
    "stars": 1295,
    "forks": 230,
-   "updated": "2026-12-19T03:57:15Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-12-19T03:57:15Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "网址导航",
    "full_name": "shenweiyan/WebStack-Hugo",
    "url": "https://github.com/shenweiyan/WebStack-Hugo",
@@ -5443,13 +4829,10 @@
    "language": "Go",
    "stars": 1478,
    "forks": 509,
-   "updated": "2026-03-23T02:33:06Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-03-23T02:33:06Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "网址导航",
    "full_name": "tuituidan/team-nav",
    "url": "https://github.com/tuituidan/team-nav",
@@ -5458,13 +4841,10 @@
    "language": "Java",
    "stars": 561,
    "forks": 102,
-   "updated": "2025-07-11T12:57:39Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2025-07-11T12:57:39Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "博客与个人主页",
    "full_name": "cotes2020/jekyll-theme-chirpy",
    "url": "https://github.com/cotes2020/jekyll-theme-chirpy",
@@ -5473,13 +4853,10 @@
    "language": "HTML",
    "stars": 10353,
    "forks": 7033,
-   "updated": "2026-09-10T19:35:17Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-09-10T19:35:17Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "博客与个人主页",
    "full_name": "qlAD/gkBlog",
    "url": "https://github.com/qlAD/gkBlog",
@@ -5488,13 +4865,10 @@
    "language": "MDX",
    "stars": 88,
    "forks": 15,
-   "updated": "2026-12-19T02:40:55Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-12-19T02:40:55Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "博客与个人主页",
    "full_name": "imsyy/home",
    "url": "https://github.com/imsyy/home",
@@ -5503,13 +4877,10 @@
    "language": "Vue",
    "stars": 4524,
    "forks": 2956,
-   "updated": "2025-05-29T09:39:04Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2025-05-29T09:39:04Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "文件管理与分享",
    "full_name": "cloudreve/cloudreve",
    "url": "https://github.com/cloudreve/cloudreve",
@@ -5518,13 +4889,10 @@
    "language": "Go",
    "stars": 29129,
    "forks": 3949,
-   "updated": "2026-12-11T02:49:41Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-12-11T02:49:41Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "问答、问卷与商城系统",
    "full_name": "apache/answer",
    "url": "https://github.com/apache/answer",
@@ -5533,13 +4901,10 @@
    "language": "Go",
    "stars": 15740,
    "forks": 1422,
-   "updated": "2026-12-30T02:33:44Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-12-30T02:33:44Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "问答、问卷与商城系统",
    "full_name": "wkeyuan/DWSurvey",
    "url": "https://github.com/wkeyuan/DWSurvey",
@@ -5548,13 +4913,10 @@
    "language": "Java",
    "stars": 2974,
    "forks": 782,
-   "updated": "2025-03-19T12:25:40Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2025-03-19T12:25:40Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "问答、问卷与商城系统",
    "full_name": "assimon/dujiaoka",
    "url": "https://github.com/assimon/dujiaoka",
@@ -5563,13 +4925,10 @@
    "language": "",
    "stars": 12091,
    "forks": 2774,
-   "updated": "2026-10-22T09:10:37Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-10-22T09:10:37Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "影视与 AI 开发",
    "full_name": "ProudMuBai/GoFilm",
    "url": "https://github.com/ProudMuBai/GoFilm",
@@ -5578,14 +4937,10 @@
    "language": "Go",
    "stars": 2534,
    "forks": 533,
-   "updated": "2026-04-23T14:42:24Z",
-   "lists": [
-    "影音",
-    "网站源码"
-   ]
+   "updated": "2026-04-23T14:42:24Z"
   },
   {
-   "list": "网站源码",
+   "category": "网站源码",
    "subcategory": "影视与 AI 开发",
    "full_name": "abi/screenshot-to-code",
    "url": "https://github.com/abi/screenshot-to-code",
@@ -5594,13 +4949,10 @@
    "language": "Python",
    "stars": 81966,
    "forks": 10006,
-   "updated": "2026-11-15T15:07:36Z",
-   "lists": [
-    "网站源码"
-   ]
+   "updated": "2026-11-15T15:07:36Z"
   },
   {
-   "list": "网络安全",
+   "category": "网络安全",
    "subcategory": "安全资源与综合工具",
    "full_name": "public-apis/public-apis",
    "url": "https://github.com/public-apis/public-apis",
@@ -5609,13 +4961,10 @@
    "language": "Python",
    "stars": 507173,
    "forks": 58028,
-   "updated": "2026-12-27T07:32:06Z",
-   "lists": [
-    "网络安全"
-   ]
+   "updated": "2026-12-27T07:32:06Z"
   },
   {
-   "list": "网络安全",
+   "category": "网络安全",
    "subcategory": "安全资源与综合工具",
    "full_name": "WWILLV/GodOfHacker",
    "url": "https://github.com/WWILLV/GodOfHacker",
@@ -5624,13 +4973,10 @@
    "language": "C#",
    "stars": 1362,
    "forks": 266,
-   "updated": "2019-01-12T12:50:24Z",
-   "lists": [
-    "网络安全"
-   ]
+   "updated": "2019-01-12T12:50:24Z"
   },
   {
-   "list": "网络安全",
+   "category": "网络安全",
    "subcategory": "测试与攻击工具",
    "full_name": "juzeon/fast-mail-bomber",
    "url": "https://github.com/juzeon/fast-mail-bomber",
@@ -5639,13 +4985,10 @@
    "language": "PHP",
    "stars": 711,
    "forks": 143,
-   "updated": "2024-02-25T06:24:39Z",
-   "lists": [
-    "网络安全"
-   ]
+   "updated": "2024-02-25T06:24:39Z"
   },
   {
-   "list": "网络安全",
+   "category": "网络安全",
    "subcategory": "测试与攻击工具",
    "full_name": "baihengaead/wlan-sec-test-tool",
    "url": "https://github.com/baihengaead/wlan-sec-test-tool",
@@ -5654,13 +4997,10 @@
    "language": "Python",
    "stars": 4375,
    "forks": 551,
-   "updated": "2026-06-03T03:48:07Z",
-   "lists": [
-    "网络安全"
-   ]
+   "updated": "2026-06-03T03:48:07Z"
   },
   {
-   "list": "网络安全",
+   "category": "网络安全",
    "subcategory": "解密与编码工具",
    "full_name": "bee-san/Ciphey",
    "url": "https://github.com/bee-san/Ciphey",
@@ -5669,13 +5009,10 @@
    "language": "Rust",
    "stars": 21867,
    "forks": 1464,
-   "updated": "2026-12-29T22:10:46Z",
-   "lists": [
-    "网络安全"
-   ]
+   "updated": "2026-12-29T22:10:46Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "青龙面板与加速",
    "full_name": "whyour/qinglong",
    "url": "https://github.com/whyour/qinglong",
@@ -5684,13 +5021,10 @@
    "language": "JavaScript",
    "stars": 20224,
    "forks": 3232,
-   "updated": "2026-12-30T02:51:56Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2026-12-30T02:51:56Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "青龙面板与加速",
    "full_name": "hunshcn/gh-proxy",
    "url": "https://github.com/hunshcn/gh-proxy",
@@ -5699,13 +5033,10 @@
    "language": "Python",
    "stars": 9161,
    "forks": 2417,
-   "updated": "2025-10-09T04:56:34Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2025-10-09T04:56:34Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "京东脚本",
    "full_name": "shufflewzc/faker2",
    "url": "https://github.com/shufflewzc/faker2",
@@ -5714,13 +5045,10 @@
    "language": "JavaScript",
    "stars": 2924,
    "forks": 558,
-   "updated": "2026-11-12T09:44:12Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2026-11-12T09:44:12Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "京东脚本",
    "full_name": "zero205/JD_tencent_scf",
    "url": "https://github.com/zero205/JD_tencent_scf",
@@ -5729,13 +5057,10 @@
    "language": "TypeScript",
    "stars": 631,
    "forks": 237,
-   "updated": "2024-06-20T14:12:35Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2024-06-20T14:12:35Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "网盘签到与转存",
    "full_name": "libuke/aliyundrive-checkin",
    "url": "https://github.com/libuke/aliyundrive-checkin",
@@ -5744,13 +5069,10 @@
    "language": "Python",
    "stars": 204,
    "forks": 464,
-   "updated": "2024-08-06T16:24:22Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2024-08-06T16:24:22Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "网盘签到与转存",
    "full_name": "mrabit/aliyundriveDailyCheck",
    "url": "https://github.com/mrabit/aliyundriveDailyCheck",
@@ -5759,13 +5081,10 @@
    "language": "JavaScript",
    "stars": 2354,
    "forks": 352,
-   "updated": "2024-05-22T10:55:24Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2024-05-22T10:55:24Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "网盘签到与转存",
    "full_name": "Cp0204/quark-auto-save",
    "url": "https://github.com/Cp0204/quark-auto-save",
@@ -5774,13 +5093,10 @@
    "language": "Python",
    "stars": 3165,
    "forks": 435,
-   "updated": "2026-07-09T11:44:49Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2026-07-09T11:44:49Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "电信与茅台签到预约",
    "full_name": "insoxin/China-Telecom-Helper",
    "url": "https://github.com/insoxin/China-Telecom-Helper",
@@ -5789,13 +5105,10 @@
    "language": "",
    "stars": 1343,
    "forks": 287,
-   "updated": "2025-06-09T23:55:15Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2025-06-09T23:55:15Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "电信与茅台签到预约",
    "full_name": "oddfar/campus-imaotai",
    "url": "https://github.com/oddfar/campus-imaotai",
@@ -5804,13 +5117,10 @@
    "language": "Java",
    "stars": 4113,
    "forks": 1305,
-   "updated": "2025-04-16T09:09:43Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2025-04-16T09:09:43Z"
   },
   {
-   "list": "青龙面板",
+   "category": "青龙面板",
    "subcategory": "电信与茅台签到预约",
    "full_name": "lisongkun/HyggeImaotai",
    "url": "https://github.com/lisongkun/HyggeImaotai",
@@ -5819,13 +5129,10 @@
    "language": "C#",
    "stars": 733,
    "forks": 155,
-   "updated": "2025-11-21T15:27:33Z",
-   "lists": [
-    "青龙面板"
-   ]
+   "updated": "2025-11-21T15:27:33Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "系统与桌面工具",
    "full_name": "NORMAL-EX/LetRecovery",
    "url": "https://github.com/NORMAL-EX/LetRecovery",
@@ -5834,11 +5141,10 @@
    "language": "",
    "stars": 4626,
    "forks": 459,
-   "updated": "2026-12-29T03:45:29Z",
-   "lists": []
+   "updated": "2026-12-29T03:45:29Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "系统与桌面工具",
    "full_name": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
@@ -5847,11 +5153,10 @@
    "language": "",
    "stars": 8916,
    "forks": 594,
-   "updated": "2026-12-26T22:10:25Z",
-   "lists": []
+   "updated": "2026-12-26T22:10:25Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "下载与图像工具",
    "full_name": "GopeedLab/gopeed",
    "url": "https://github.com/GopeedLab/gopeed",
@@ -5860,11 +5165,10 @@
    "language": "",
    "stars": 30661,
    "forks": 2009,
-   "updated": "2026-12-29T15:23:32Z",
-   "lists": []
+   "updated": "2026-12-29T15:23:32Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "下载与图像工具",
    "full_name": "EutropicAI/Final2x",
    "url": "https://github.com/EutropicAI/Final2x",
@@ -5873,11 +5177,10 @@
    "language": "",
    "stars": 7429,
    "forks": 531,
-   "updated": "2026-12-23T05:10:44Z",
-   "lists": []
+   "updated": "2026-12-23T05:10:44Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "网站、博客与证书",
    "full_name": "httpsok/httpsok",
    "url": "https://github.com/httpsok/httpsok",
@@ -5886,11 +5189,10 @@
    "language": "",
    "stars": 1300,
    "forks": 74,
-   "updated": "2026-12-10T08:07:39Z",
-   "lists": []
+   "updated": "2026-12-10T08:07:39Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "网站、博客与证书",
    "full_name": "hexojs/hexo",
    "url": "https://github.com/hexojs/hexo",
@@ -5899,11 +5201,10 @@
    "language": "",
    "stars": 41799,
    "forks": 76,
-   "updated": "2026-12-29T16:41:20Z",
-   "lists": []
+   "updated": "2026-12-29T16:41:20Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "网站、博客与证书",
    "full_name": "liaocp666/Jasmine",
    "url": "https://github.com/liaocp666/Jasmine",
@@ -5912,11 +5213,10 @@
    "language": "",
    "stars": 820,
    "forks": 64,
-   "updated": "2026-04-11T06:02:49Z",
-   "lists": []
+   "updated": "2026-04-11T06:02:49Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "网站、博客与证书",
    "full_name": "aliplus/bestgirl",
    "url": "https://github.com/aliplus/bestgirl",
@@ -5925,11 +5225,10 @@
    "language": "",
    "stars": 49,
    "forks": 13,
-   "updated": "2022-03-10T09:46:35Z",
-   "lists": []
+   "updated": "2022-03-10T09:46:35Z"
   },
   {
-   "list": "未分类",
+   "category": "未分类",
    "subcategory": "学习教程",
    "full_name": "microsoft/Web-Dev-For-Beginners",
    "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
@@ -5938,8 +5237,7 @@
    "language": "",
    "stars": 97374,
    "forks": 16289,
-   "updated": "2026-12-23T11:09:53Z",
-   "lists": []
+   "updated": "2026-12-23T11:09:53Z"
   }
  ]
 }
