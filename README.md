@@ -53,5 +53,5 @@ github-stars/
 
 ## 原始页面
 
-- 星标页：https://github.com/Abbott1991?tab=stars
-- Lists 页：https://github.com/stars/Abbott1991/lists
+- 星标页（含 Lists 分类入口）：https://github.com/Abbott1991?tab=stars
+- 单个 Lists 页面格式：https://github.com/stars/Abbott1991/lists/<列表slug>（例如 https://github.com/stars/Abbott1991/lists/ios-mac）
