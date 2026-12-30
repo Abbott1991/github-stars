@@ -1,35 +1,34 @@
 # GitHub 星标收藏
 
-> 整理自 GitHub 账号 **Abbott1991** 的公开星标；数据抓取时间：2026-12-30 12:39:42；链接访问检查时间：2026-12-30 12:51 (UTC+8)。
+> 整理自 GitHub 账号 **Abbott1991** 的公开星标；数据抓取时间：2026-12-30 14:14:21；链接访问检查时间：2026-12-30 12:51 (UTC+8)。
 
 - 当前星标项目：**396** 个（全部按下方分类直接展示）
-- 分类：**18 个用途分类** + **未分类（1）**
+- 分类：**18 个用途分类**（当前 396 个星标已全部归类，无未分类）
 - 每个项目包含：项目名称（链接）、描述（GitHub 原简介）、用途、语言、Stars、更新时间
 - 链接清理：当前 396 个星标项目全部可正常打开（HTTP 200）；此前「待核查」的 13 个失效链接已清理（11 个 404 仓库已不存在、2 个 451 已取消星标），不再列入分类。
 
 ## 分类总览
 
-| 序号 | 分类 | 数量 | 二级分类 |
+| 序号 | 分类 | 数量 | 二级分类（数量） |
 | ---: | --- | ---: | --- |
-| 1 | [IOS/MAC](#ios-mac) | 17 | 系统与虚拟机、侧载与 IPA 工具、阅读与影音、软件合集与 TestFlight、账号、通知与创作 |
-| 2 | [skills](#skills) | 12 | 技能库与技能蒸馏、短剧与视频创作技能、平台 MCP 与自动化、模型接入与提示词 |
-| 3 | [Web应用](#web-apps) | 9 | 博客主题、域名、访问加速与证书、网站检测与数据提取、服务器运维与 SSH |
-| 4 | [Win系统](#windows) | 55 | 系统优化与清理、系统重装、激活与补丁、远程控制、终端与网络、文件、剪贴板与传输、桌面美化与效率工具、子系统与 macOS 虚拟机、文档、媒体与 AI 工具、自动化与其他实用工具 |
-| 5 | [书文译](#books-docs) | 17 | 电子书阅读器、书源与电子书资源、格式转换、文档与 OCR、翻译与 OCR、AI 写作与开发库 |
-| 6 | [人工智能](#ai) | 28 | 对话与写作助手、Agent 与工作流、本地推理与模型、生成、提示词与技能、其他（暂无简介） |
-| 7 | [传输](#transfer) | 28 | BT 与磁力、通用与视频下载器、网盘客户端与解析、网盘搜索、转存与分享、远程与其它 |
-| 8 | [其他](#others) | 3 | 房产与业务相关、内容运营与矩阵采集 |
-| 9 | [学习](#learning) | 10 | 编程与 AI 课程、教材与知识库、安全学习与项目资源 |
-| 10 | [安卓](#android) | 13 | 短信与通知转发、电脑互联与投屏、玩机与开发工具、电视与桌面系统 |
-| 11 | [影音](#media) | 57 | TVBox 与电视端播放、桌面/手机影视与聚合客户端、IPTV 直播源与工具、视频下载工具、音乐播放器与音源、语音、AI 音频与配音、视频剪辑与创作、其他 |
-| 12 | [浏览器](#browser) | 15 | 书签管理与主页、资源嗅探与下载、页面增强与预览、工具、资讯与数据导出 |
-| 13 | [游戏](#games) | 4 | Steam 增强、游戏修改与加速、跨平台游戏移植 |
-| 14 | [生活](#life) | 11 | 取名、证书、二维码等生成工具、生活指南与理财、微信与头像、查询与安全测试 |
-| 15 | [科学上网](#proxy) | 85 | 代理客户端与 VPN、代理面板与服务端、订阅管理、转换与检测、分流规则与去广告、QX/小火箭脚本与配置、免费节点与订阅获取、Cloudflare IP 优选与加速、软路由、OpenWrt 与 HomeLab、教程、图标与其他 |
-| 16 | [网站源码](#web-source) | 17 | 网址导航、博客与个人主页、证书与域名、学习与前端开发、文件管理与分享、问答、问卷与商城系统、影视与 AI 开发 |
-| 17 | [网络安全](#security) | 5 | 安全资源与综合工具、测试与攻击工具、解密与编码工具 |
-| 18 | [青龙面板](#qinglong) | 10 | 青龙面板与加速、京东脚本、网盘签到与转存、电信与茅台签到预约 |
-| 19 | [未分类](#unlisted) | 1 | 图像工具 |
+| 1 | [IOS/MAC](#ios-mac) | 17 | 系统与虚拟机（4）、侧载与 IPA 工具（5）、阅读与影音（3）、软件合集与 TestFlight（2）、账号、通知与创作（3） |
+| 2 | [skills](#skills) | 12 | 技能库与技能蒸馏（4）、短剧与视频创作技能（4）、平台 MCP 与自动化（2）、模型接入与提示词（2） |
+| 3 | [Web应用](#web-apps) | 9 | 博客主题（1）、域名、访问加速与证书（3）、网站检测与数据提取（3）、服务器运维与 SSH（2） |
+| 4 | [Win系统](#windows) | 55 | 系统优化与清理（7）、系统重装、激活与补丁（6）、远程控制、终端与网络（7）、文件、剪贴板与传输（5）、桌面美化与效率工具（13）、子系统与 macOS 虚拟机（7）、文档、媒体与 AI 工具（7）、自动化与其他实用工具（3） |
+| 5 | [书文译](#books-docs) | 17 | 电子书阅读器（3）、书源与电子书资源（4）、格式转换、文档与 OCR（4）、翻译与 OCR（4）、AI 写作与开发库（2） |
+| 6 | [人工智能](#ai) | 28 | 对话与写作助手（4）、Agent 与工作流（9）、本地推理与模型（4）、生成、提示词与技能（10）、其他（暂无简介）（1） |
+| 7 | [传输](#transfer) | 28 | BT 与磁力（4）、通用与视频下载器（9）、网盘客户端与解析（9）、网盘搜索、转存与分享（5）、远程与其它（1） |
+| 8 | [其他](#others) | 3 | 房产与业务相关（2）、内容运营与矩阵采集（1） |
+| 9 | [学习](#learning) | 10 | 编程与 AI 课程（5）、教材与知识库（3）、安全学习与项目资源（2） |
+| 10 | [安卓](#android) | 13 | 短信与通知转发（3）、电脑互联与投屏（3）、玩机与开发工具（4）、电视与桌面系统（3） |
+| 11 | [影音](#media) | 58 | TVBox 与电视端播放（11）、桌面/手机影视与聚合客户端（11）、IPTV 直播源与工具（9）、视频下载工具（3）、音乐播放器与音源（9）、语音、AI 音频与配音（9）、视频剪辑与创作（3）、图像处理（1）、其他（2） |
+| 12 | [浏览器](#browser) | 15 | 书签管理与主页（3）、资源嗅探与下载（3）、页面增强与预览（4）、工具、资讯与数据导出（5） |
+| 13 | [游戏](#games) | 4 | Steam 增强（1）、游戏修改与加速（2）、跨平台游戏移植（1） |
+| 14 | [生活](#life) | 11 | 取名、证书、二维码等生成工具（4）、生活指南与理财（3）、微信与头像（2）、查询与安全测试（2） |
+| 15 | [科学上网](#proxy) | 85 | 代理客户端与 VPN（13）、代理面板与服务端（13）、订阅管理、转换与检测（4）、分流规则与去广告（12）、QX/小火箭脚本与配置（20）、免费节点与订阅获取（6）、Cloudflare IP 优选与加速（5）、软路由、OpenWrt 与 HomeLab（8）、教程、图标与其他（4） |
+| 16 | [网站源码](#web-source) | 17 | 网址导航（3）、博客与个人主页（6）、证书与域名（1）、学习与前端开发（1）、文件管理与分享（1）、问答、问卷与商城系统（3）、影视与 AI 开发（2） |
+| 17 | [网络安全](#security) | 5 | 安全资源与综合工具（2）、测试与攻击工具（2）、解密与编码工具（1） |
+| 18 | [青龙面板](#qinglong) | 10 | 青龙面板与加速（2）、京东脚本（2）、网盘签到与转存（3）、电信与茅台签到预约（3） |
 
 > 说明：`ProudMuBai/GoFilm` 同时归在「影音」和「网站源码」两个分类，因此各分类展示条数相加为 397 条、去重后为 396 个当前星标项目。
 
@@ -49,11 +48,11 @@
 
 - **[utmapp/UTM](https://github.com/utmapp/UTM)**
   - 描述：Virtual machines for iOS and macOS
-  - 用途：系统与虚拟机 ｜ 语言：Swift ｜ ⭐ 37,688 ｜ 更新：2026-11-18
+  - 用途：系统与虚拟机 ｜ 语言：Swift ｜ ⭐ 37,687 ｜ 更新：2026-11-18
 
 - **[Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)**
   - 描述：Run a virtual iPhone on an Apple Silicon Mac.
-  - 用途：系统与虚拟机 ｜ 语言：Swift ｜ ⭐ 17,784 ｜ 更新：2026-12-30
+  - 用途：系统与虚拟机 ｜ 语言：Swift ｜ ⭐ 17,785 ｜ 更新：2026-12-30
 
 - **[luoxuhai/Alock](https://github.com/luoxuhai/Alock)**
   - 描述：📱 Alock 是一款免费用于隐藏指定 App 的应用。使用 Alock 可以彻底地从 iPhone/iPad 上隐藏指定的 App，隐藏后的 App 在主屏幕、App资料库、搜索、系统设置中均不可见。最大程度保护您的隐私。
@@ -67,15 +66,15 @@
 
 - **[noneedtobesad7-sketch/Livebox](https://github.com/noneedtobesad7-sketch/Livebox)**
   - 描述：在 LiveContainer 中管理侧载 App：GitHub 仓库搜索与绑定、商店源、外链收藏，下载 / 更新 / 安装（LiveContainer 或文件级）、归档与快照备份。iOS 17.6+ · arm64 · 未签名 IPA
-  - 用途：侧载与 IPA 工具 ｜ 语言：Swift ｜ ⭐ 27 ｜ 更新：2026-12-19
+  - 用途：侧载与 IPA 工具 ｜ 语言：Swift ｜ ⭐ 26 ｜ 更新：2026-12-19
 
 - **[githubdulong/LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)**
   - 描述：LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物，SideStore+LiveContainer 备份）
-  - 用途：侧载与 IPA 工具 ｜ 语言：Objective-C ｜ ⭐ 179 ｜ 更新：2026-12-30
+  - 用途：侧载与 IPA 工具 ｜ 语言：Objective-C ｜ ⭐ 180 ｜ 更新：2026-12-30
 
 - **[sngxpro3/Getipa](https://github.com/sngxpro3/Getipa)**
   - 描述：Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro
-  - 用途：侧载与 IPA 工具 ｜ 语言：Swift ｜ ⭐ 77 ｜ 更新：2026-12-24
+  - 用途：侧载与 IPA 工具 ｜ 语言：Swift ｜ ⭐ 78 ｜ 更新：2026-12-24
 
 - **[Re13orn/IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt)**
   - 描述：Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.
@@ -85,7 +84,7 @@
 
 - **[Aidoku/Aidoku](https://github.com/Aidoku/Aidoku)**
   - 描述：Manga reading app for iOS, iPadOS, and macOS
-  - 用途：阅读与影音 ｜ 语言：Swift ｜ ⭐ 4,979 ｜ 更新：2026-12-19
+  - 用途：阅读与影音 ｜ 语言：Swift ｜ ⭐ 4,980 ｜ 更新：2026-12-19
 
 - **[Aminark/legado-ios](https://github.com/Aminark/legado-ios)**
   - 描述：小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legad…
@@ -103,7 +102,7 @@
 
 - **[jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)**
   - 描述： This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-  - 用途：软件合集与 TestFlight ｜ 语言：Swift ｜ ⭐ 122,065 ｜ 更新：2026-12-29
+  - 用途：软件合集与 TestFlight ｜ 语言：Swift ｜ ⭐ 122,066 ｜ 更新：2026-12-29
 
 #### 1.5 账号、通知与创作（3）
 
@@ -117,7 +116,7 @@
 
 - **[robbietilton/Compositor](https://github.com/robbietilton/Compositor)**
   - 描述：The Photoshop alternative for Mac
-  - 用途：账号、通知与创作 ｜ 语言：Swift ｜ ⭐ 19,521 ｜ 更新：2026-12-30
+  - 用途：账号、通知与创作 ｜ 语言：Swift ｜ ⭐ 19,522 ｜ 更新：2026-12-30
 
 <a id="skills"></a>
 
@@ -129,11 +128,11 @@
 
 - **[alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)**
   - 描述：你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
-  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 41,610 ｜ 更新：2026-12-28
+  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 41,613 ｜ 更新：2026-12-28
 
 - **[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)**
   - 描述：Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
-  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 41,282 ｜ 更新：2026-12-28
+  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 41,289 ｜ 更新：2026-12-28
 
 - **[chennchaoo/cangjie-skill](https://github.com/chennchaoo/cangjie-skill)**
   - 描述：把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）
@@ -141,7 +140,7 @@
 
 - **[anbeime/skill](https://github.com/anbeime/skill)**
   - 描述：收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring cur…
-  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 10,869 ｜ 更新：2026-12-30
+  - 用途：技能库与技能蒸馏 ｜ 语言：Python ｜ ⭐ 10,870 ｜ 更新：2026-12-30
 
 #### 2.2 短剧与视频创作技能（4）
 
@@ -151,31 +150,31 @@
 
 - **[eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)**
   - 描述：AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.
-  - 用途：短剧与视频创作技能 ｜ 语言：JavaScript ｜ ⭐ 8,126 ｜ 更新：2026-12-29
+  - 用途：短剧与视频创作技能 ｜ 语言：JavaScript ｜ ⭐ 8,127 ｜ 更新：2026-12-29
 
 - **[yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)**
   - 描述：A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
-  - 用途：短剧与视频创作技能 ｜ 语言：— ｜ ⭐ 18,289 ｜ 更新：2026-12-28
+  - 用途：短剧与视频创作技能 ｜ 语言：— ｜ ⭐ 18,291 ｜ 更新：2026-12-28
 
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)**
   - 描述：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube …
-  - 用途：短剧与视频创作技能 ｜ 语言：Python ｜ ⭐ 25,670 ｜ 更新：2026-12-30
+  - 用途：短剧与视频创作技能 ｜ 语言：Python ｜ ⭐ 25,674 ｜ 更新：2026-12-30
 
 #### 2.3 平台 MCP 与自动化（2）
 
 - **[xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp)**
   - 描述：MCP for xiaohongshu.com
-  - 用途：平台 MCP 与自动化 ｜ 语言：Go ｜ ⭐ 18,121 ｜ 更新：2026-12-28
+  - 用途：平台 MCP 与自动化 ｜ 语言：Go ｜ ⭐ 18,125 ｜ 更新：2026-12-28
 
 - **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)**
   - 描述：MCP Server for Computer Use in Windows
-  - 用途：平台 MCP 与自动化 ｜ 语言：Python ｜ ⭐ 13,339 ｜ 更新：2026-12-29
+  - 用途：平台 MCP 与自动化 ｜ 语言：Python ｜ ⭐ 13,343 ｜ 更新：2026-12-29
 
 #### 2.4 模型接入与提示词（2）
 
 - **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)**
   - 描述：无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上…
-  - 用途：模型接入与提示词 ｜ 语言：JavaScript ｜ ⭐ 103,102 ｜ 更新：2026-12-30
+  - 用途：模型接入与提示词 ｜ 语言：JavaScript ｜ ⭐ 103,142 ｜ 更新：2026-12-30
 
 - **[Amery2010/midjourney-prompt-generator](https://github.com/Amery2010/midjourney-prompt-generator)**
   - 描述：Midjourney prompt generator
@@ -211,21 +210,21 @@
 
 - **[lissy93/web-check](https://github.com/lissy93/web-check)**
   - 描述：🕵️‍♂️ All-in-one OSINT tool for analysing any website
-  - 用途：网站检测与数据提取 ｜ 语言：TypeScript ｜ ⭐ 35,960 ｜ 更新：2026-12-28
+  - 用途：网站检测与数据提取 ｜ 语言：TypeScript ｜ ⭐ 35,963 ｜ 更新：2026-12-28
 
 - **[jason5ng32/MyIP](https://github.com/jason5ng32/MyIP)**
   - 描述：The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, gl…
-  - 用途：网站检测与数据提取 ｜ 语言：JavaScript ｜ ⭐ 12,661 ｜ 更新：2026-12-30
+  - 用途：网站检测与数据提取 ｜ 语言：JavaScript ｜ ⭐ 12,663 ｜ 更新：2026-12-30
 
 - **[getmaxun/maxun](https://github.com/getmaxun/maxun)**
   - 描述：Turn any website into a structured API. Extract, automate, search and monitor the web.
-  - 用途：网站检测与数据提取 ｜ 语言：TypeScript ｜ ⭐ 18,702 ｜ 更新：2026-12-29
+  - 用途：网站检测与数据提取 ｜ 语言：TypeScript ｜ ⭐ 18,701 ｜ 更新：2026-12-29
 
 #### 3.4 服务器运维与 SSH（2）
 
 - **[lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox)**
   - 描述：💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.
-  - 用途：服务器运维与 SSH ｜ 语言：Dart ｜ ⭐ 9,495 ｜ 更新：2026-12-29
+  - 用途：服务器运维与 SSH ｜ 语言：Dart ｜ ⭐ 9,498 ｜ 更新：2026-12-30
 
 - **[TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell)**
   - 描述：类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and mygo UI
@@ -241,19 +240,19 @@
 
 - **[hellzerg/optimizer](https://github.com/hellzerg/optimizer)**
   - 描述：The finest Windows Optimizer
-  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 19,146 ｜ 更新：2026-12-29
+  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 19,145 ｜ 更新：2026-12-29
 
 - **[henrypp/memreduct](https://github.com/henrypp/memreduct)**
   - 描述：Lightweight real-time memory management application to monitor and clean system memory on your computer.
-  - 用途：系统优化与清理 ｜ 语言：C ｜ ⭐ 11,988 ｜ 更新：2026-12-28
+  - 用途：系统优化与清理 ｜ 语言：C ｜ ⭐ 11,989 ｜ 更新：2026-12-28
 
 - **[qarmin/czkawka](https://github.com/qarmin/czkawka)**
   - 描述：Multi functional app to find duplicates, empty folders, similar images etc.
-  - 用途：系统优化与清理 ｜ 语言：Rust ｜ ⭐ 36,839 ｜ 更新：2026-12-29
+  - 用途：系统优化与清理 ｜ 语言：Rust ｜ ⭐ 36,842 ｜ 更新：2026-12-29
 
 - **[BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller)**
   - 描述：Remove large amounts of unwanted applications quickly.
-  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 23,793 ｜ 更新：2026-09-07
+  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 23,796 ｜ 更新：2026-09-07
 
 - **[cccyd2003-qwq/pinkbin](https://github.com/cccyd2003-qwq/pinkbin)**
   - 描述：扫盘 · 看懂 · 删除。磁盘扫描+清理Agent（Tauri 2 + React + Rust）
@@ -265,17 +264,17 @@
 
 - **[Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)**
   - 描述：UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
-  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 28,231 ｜ 更新：2026-12-22
+  - 用途：系统优化与清理 ｜ 语言：C# ｜ ⭐ 28,234 ｜ 更新：2026-12-22
 
 #### 4.2 系统重装、激活与补丁（6）
 
 - **[NORMAL-EX/LetRecovery](https://github.com/NORMAL-EX/LetRecovery)**
   - 描述：一款免费开源的 Windows 系统重装工具
-  - 用途：系统重装、激活与补丁 ｜ 语言：Rust ｜ ⭐ 4,628 ｜ 更新：2026-12-29
+  - 用途：系统重装、激活与补丁 ｜ 语言：Rust ｜ ⭐ 4,632 ｜ 更新：2026-12-29
 
 - **[TGSAN/CMWTAT_Digital_Edition](https://github.com/TGSAN/CMWTAT_Digital_Edition)**
   - 描述：CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！
-  - 用途：系统重装、激活与补丁 ｜ 语言：C# ｜ ⭐ 19,904 ｜ 更新：2026-09-20
+  - 用途：系统重装、激活与补丁 ｜ 语言：C# ｜ ⭐ 19,903 ｜ 更新：2026-09-20
 
 - **[OdysseusYuan/LKY_OfficeTools](https://github.com/OdysseusYuan/LKY_OfficeTools)**
   - 描述：一键自动化 下载、安装、激活 Office 的利器。
@@ -291,7 +290,7 @@
 
 - **[huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher)**
   - 描述：A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）
-  - 用途：系统重装、激活与补丁 ｜ 语言：C# ｜ ⭐ 39,833 ｜ 更新：2026-11-17
+  - 用途：系统重装、激活与补丁 ｜ 语言：C# ｜ ⭐ 39,831 ｜ 更新：2026-11-17
 
 #### 4.3 远程控制、终端与网络（7）
 
@@ -301,11 +300,11 @@
 
 - **[rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)**
   - 描述：An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
-  - 用途：远程控制、终端与网络 ｜ 语言：Rust ｜ ⭐ 138,493 ｜ 更新：2026-12-29
+  - 用途：远程控制、终端与网络 ｜ 语言：Rust ｜ ⭐ 138,503 ｜ 更新：2026-12-29
 
 - **[tailscale/tailscale](https://github.com/tailscale/tailscale)**
   - 描述：The easiest, most secure way to use WireGuard and 2FA.
-  - 用途：远程控制、终端与网络 ｜ 语言：Go ｜ ⭐ 42,022 ｜ 更新：2026-12-28
+  - 用途：远程控制、终端与网络 ｜ 语言：Go ｜ ⭐ 42,031 ｜ 更新：2026-12-28
 
 - **[quasar/Quasar](https://github.com/quasar/Quasar)**
   - 描述：Remote Administration Tool for Windows
@@ -313,7 +312,7 @@
 
 - **[RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror)**
   - 描述：Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.
-  - 用途：远程控制、终端与网络 ｜ 语言：C# ｜ ⭐ 2,931 ｜ 更新：2026-12-29
+  - 用途：远程控制、终端与网络 ｜ 语言：C# ｜ ⭐ 2,934 ｜ 更新：2026-12-29
 
 - **[YukiCoco/ToMoon](https://github.com/YukiCoco/ToMoon)**
   - 描述：基于 SteamOS 定制的网络工具，自动配置 TUN 模式加速游戏，网络代理。
@@ -327,7 +326,7 @@
 
 - **[localsend/localsend](https://github.com/localsend/localsend)**
   - 描述：An open-source cross-platform alternative to AirDrop
-  - 用途：文件、剪贴板与传输 ｜ 语言：Dart ｜ ⭐ 107,260 ｜ 更新：2026-12-25
+  - 用途：文件、剪贴板与传输 ｜ 语言：Dart ｜ ⭐ 107,286 ｜ 更新：2026-12-25
 
 - **[YanxinTang/clipboard-online](https://github.com/YanxinTang/clipboard-online)**
   - 描述：Share content between 💻Windows and 📱iOS
@@ -339,21 +338,21 @@
 
 - **[M2Team/NanaZip](https://github.com/M2Team/NanaZip)**
   - 描述：The 7-Zip derivative intended for the modern Windows experience
-  - 用途：文件、剪贴板与传输 ｜ 语言：C++ ｜ ⭐ 17,214 ｜ 更新：2026-12-19
+  - 用途：文件、剪贴板与传输 ｜ 语言：C++ ｜ ⭐ 17,215 ｜ 更新：2026-12-19
 
 - **[Koimsurai/Arke](https://github.com/Koimsurai/Arke)**
   - 描述：A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
-  - 用途：文件、剪贴板与传输 ｜ 语言：Rust ｜ ⭐ 31,670 ｜ 更新：2026-12-29
+  - 用途：文件、剪贴板与传输 ｜ 语言：Rust ｜ ⭐ 31,782 ｜ 更新：2026-12-29
 
 #### 4.5 桌面美化与效率工具（13）
 
 - **[microsoft/PowerToys](https://github.com/microsoft/PowerToys)**
   - 描述：Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
-  - 用途：桌面美化与效率工具 ｜ 语言：C ｜ ⭐ 143,242 ｜ 更新：2026-12-30
+  - 用途：桌面美化与效率工具 ｜ 语言：C ｜ ⭐ 143,243 ｜ 更新：2026-12-30
 
 - **[fanchenio/DawnLauncher](https://github.com/fanchenio/DawnLauncher)**
   - 描述：Windows快捷启动工具，帮助您整理杂乱无章的桌面，分门别类管理您的桌面快捷方式，让您的桌面保持干净整洁。
-  - 用途：桌面美化与效率工具 ｜ 语言：TypeScript ｜ ⭐ 907 ｜ 更新：2026-03-08
+  - 用途：桌面美化与效率工具 ｜ 语言：TypeScript ｜ ⭐ 906 ｜ 更新：2026-03-08
 
 - **[amnweb/yasb](https://github.com/amnweb/yasb)**
   - 描述：A highly configurable Windows status bar written in Python.
@@ -361,11 +360,11 @@
 
 - **[ANYNC/TaskbarLyrics](https://github.com/ANYNC/TaskbarLyrics)**
   - 描述：Windows 任务栏歌词工具
-  - 用途：桌面美化与效率工具 ｜ 语言：C# ｜ ⭐ 900 ｜ 更新：2026-12-30
+  - 用途：桌面美化与效率工具 ｜ 语言：C# ｜ ⭐ 901 ｜ 更新：2026-12-30
 
 - **[HloongDev/Lumedesktop](https://github.com/HloongDev/Lumedesktop)**
   - 描述：Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。
-  - 用途：桌面美化与效率工具 ｜ 语言：C++ ｜ ⭐ 3,127 ｜ 更新：2026-12-29
+  - 用途：桌面美化与效率工具 ｜ 语言：C++ ｜ ⭐ 3,135 ｜ 更新：2026-12-29
 
 - **[Mark-shuai/lume-dock-windows](https://github.com/Mark-shuai/lume-dock-windows)**
   - 描述：Windows 11 的桌面程序坞：整理快捷方式、搜索应用，并提供可调节外观与自动隐藏。Electron 项目，当前版本 0.12.12。
@@ -403,7 +402,7 @@
 
 - **[MustardChef/WSABuilds](https://github.com/MustardChef/WSABuilds)**
   - 描述：Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with Google Play Store (MindTheGapps) and/or Magisk or KernelSU (root solutions) built in.
-  - 用途：子系统与 macOS 虚拟机 ｜ 语言：Python ｜ ⭐ 19,486 ｜ 更新：2026-09-15
+  - 用途：子系统与 macOS 虚拟机 ｜ 语言：Python ｜ ⭐ 19,487 ｜ 更新：2026-09-15
 
 - **[alesimula/wsa_pacman](https://github.com/alesimula/wsa_pacman)**
   - 描述：A GUI package manager and package installer for Windows Subsystem for Android (WSA)
@@ -415,11 +414,11 @@
 
 - **[RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart)**
   - 描述：Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
-  - 用途：子系统与 macOS 虚拟机 ｜ 语言：JavaScript ｜ ⭐ 14,048 ｜ 更新：2026-12-15
+  - 用途：子系统与 macOS 虚拟机 ｜ 语言：JavaScript ｜ ⭐ 14,056 ｜ 更新：2026-12-15
 
 - **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)**
   - 描述：Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-  - 用途：子系统与 macOS 虚拟机 ｜ 语言：Go ｜ ⭐ 5,928 ｜ 更新：2026-12-26
+  - 用途：子系统与 macOS 虚拟机 ｜ 语言：Go ｜ ⭐ 5,934 ｜ 更新：2026-12-26
 
 - **[steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)**
   - 描述：reims-vgpu is a virtual GPU for macOS guests
@@ -427,17 +426,17 @@
 
 - **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)**
   - 描述：Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https:…
-  - 用途：子系统与 macOS 虚拟机 ｜ 语言：C++ ｜ ⭐ 8,920 ｜ 更新：2026-12-26
+  - 用途：子系统与 macOS 虚拟机 ｜ 语言：C++ ｜ ⭐ 8,925 ｜ 更新：2026-12-26
 
 #### 4.7 文档、媒体与 AI 工具（7）
 
 - **[Sanster/IOPaint](https://github.com/Sanster/IOPaint)**
   - 描述：Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.
-  - 用途：文档、媒体与 AI 工具 ｜ 语言：Python ｜ ⭐ 23,271 ｜ 更新：2025-04-29
+  - 用途：文档、媒体与 AI 工具 ｜ 语言：Python ｜ ⭐ 23,270 ｜ 更新：2025-04-29
 
 - **[HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)**
   - 描述：HandBrake's development repository
-  - 用途：文档、媒体与 AI 工具 ｜ 语言：C ｜ ⭐ 25,654 ｜ 更新：2026-12-29
+  - 用途：文档、媒体与 AI 工具 ｜ 语言：C ｜ ⭐ 25,653 ｜ 更新：2026-12-29
 
 - **[whotto/Video_note_generator](https://github.com/whotto/Video_note_generator)**
   - 描述：一键将视频转换为优质小红书笔记，自动优化内容和配图
@@ -449,7 +448,7 @@
 
 - **[KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)**
   - 描述：Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
-  - 用途：文档、媒体与 AI 工具 ｜ 语言：C# ｜ ⭐ 40,915 ｜ 更新：2026-12-29
+  - 用途：文档、媒体与 AI 工具 ｜ 语言：C# ｜ ⭐ 40,930 ｜ 更新：2026-12-29
 
 - **[Zeal-L/BiliBili-Manga-Downloader](https://github.com/Zeal-L/BiliBili-Manga-Downloader)**
   - 描述：一个好用的哔哩哔哩漫画下载器，拥有图形界面，支持关键词搜索漫画和二维码登入，黑科技下载未解锁章节，多线程下载，多种保存格式，本地漫画管理，一键检查更新！
@@ -457,7 +456,7 @@
 
 - **[ZihangDong/toolknit-desktop](https://github.com/ZihangDong/toolknit-desktop)**
   - 描述：多功能工具箱 · 桌面端开源版 | 音视频/图片/PDF/AI 一站式处理
-  - 用途：文档、媒体与 AI 工具 ｜ 语言：JavaScript ｜ ⭐ 3,205 ｜ 更新：2026-12-23
+  - 用途：文档、媒体与 AI 工具 ｜ 语言：JavaScript ｜ ⭐ 3,209 ｜ 更新：2026-12-23
 
 #### 4.8 自动化与其他实用工具（3）
 
@@ -467,11 +466,11 @@
 
 - **[NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider)**
   - 描述：A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。
-  - 用途：自动化与其他实用工具 ｜ 语言：JavaScript ｜ ⭐ 44,873 ｜ 更新：2026-12-21
+  - 用途：自动化与其他实用工具 ｜ 语言：JavaScript ｜ ⭐ 44,872 ｜ 更新：2026-12-21
 
 - **[tw93/Pake](https://github.com/tw93/Pake)**
   - 描述：Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
-  - 用途：自动化与其他实用工具 ｜ 语言：Rust ｜ ⭐ 64,869 ｜ 更新：2026-12-29
+  - 用途：自动化与其他实用工具 ｜ 语言：Rust ｜ ⭐ 64,873 ｜ 更新：2026-12-29
 
 <a id="books-docs"></a>
 
@@ -487,11 +486,11 @@
 
 - **[shiyi-0x7f/OlibTauri](https://github.com/shiyi-0x7f/OlibTauri)**
   - 描述：O-lib is a free and open-source software application for PC
-  - 用途：电子书阅读器 ｜ 语言：TypeScript ｜ ⭐ 3,956 ｜ 更新：2026-11-25
+  - 用途：电子书阅读器 ｜ 语言：TypeScript ｜ ⭐ 3,957 ｜ 更新：2026-11-25
 
 - **[koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader)**
   - 描述：A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web
-  - 用途：电子书阅读器 ｜ 语言：JavaScript ｜ ⭐ 29,332 ｜ 更新：2026-12-30
+  - 用途：电子书阅读器 ｜ 语言：JavaScript ｜ ⭐ 29,333 ｜ 更新：2026-12-30
 
 #### 5.2 书源与电子书资源（4）
 
@@ -505,11 +504,11 @@
 
 - **[aoaostar/legado](https://github.com/aoaostar/legado)**
   - 描述：阅读APP书源
-  - 用途：书源与电子书资源 ｜ 语言：HTML ｜ ⭐ 8,999 ｜ 更新：2026-12-30
+  - 用途：书源与电子书资源 ｜ 语言：HTML ｜ ⭐ 9,000 ｜ 更新：2026-12-30
 
 - **[heartleo/zlib](https://github.com/heartleo/zlib)**
   - 描述：A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.
-  - 用途：书源与电子书资源 ｜ 语言：Go ｜ ⭐ 7,277 ｜ 更新：2026-12-30
+  - 用途：书源与电子书资源 ｜ 语言：Go ｜ ⭐ 7,279 ｜ 更新：2026-12-30
 
 #### 5.3 格式转换、文档与 OCR（4）
 
@@ -523,11 +522,11 @@
 
 - **[wanglin2/mind-map](https://github.com/wanglin2/mind-map)**
   - 描述：SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.
-  - 用途：格式转换、文档与 OCR ｜ 语言：JavaScript ｜ ⭐ 13,348 ｜ 更新：2026-11-25
+  - 用途：格式转换、文档与 OCR ｜ 语言：JavaScript ｜ ⭐ 13,350 ｜ 更新：2026-11-25
 
 - **[datalab-to/indra](https://github.com/datalab-to/indra)**
   - 描述：1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy
-  - 用途：格式转换、文档与 OCR ｜ 语言：Python ｜ ⭐ 2,223 ｜ 更新：2026-12-28
+  - 用途：格式转换、文档与 OCR ｜ 语言：Python ｜ ⭐ 2,224 ｜ 更新：2026-12-28
 
 #### 5.4 翻译与 OCR（4）
 
@@ -541,11 +540,11 @@
 
 - **[pot-app/pot-desktop](https://github.com/pot-app/pot-desktop)**
   - 描述：🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recognition.
-  - 用途：翻译与 OCR ｜ 语言：JavaScript ｜ ⭐ 19,258 ｜ 更新：2026-07-04
+  - 用途：翻译与 OCR ｜ 语言：JavaScript ｜ ⭐ 19,257 ｜ 更新：2026-07-04
 
 - **[zzhlunark/bili-translate-proxy](https://github.com/zzhlunark/bili-translate-proxy)**
   - 描述：零依赖本地代理，把B站Index-Translate免费翻译API包装成OpenAI兼容接口
-  - 用途：翻译与 OCR ｜ 语言：Rust ｜ ⭐ 75 ｜ 更新：2026-12-27
+  - 用途：翻译与 OCR ｜ 语言：Rust ｜ ⭐ 76 ｜ 更新：2026-12-27
 
 #### 5.5 AI 写作与开发库（2）
 
@@ -555,7 +554,7 @@
 
 - **[ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant)**
   - 描述：面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured p…
-  - 用途：AI 写作与开发库 ｜ 语言：TypeScript ｜ ⭐ 3,949 ｜ 更新：2026-12-29
+  - 用途：AI 写作与开发库 ｜ 语言：TypeScript ｜ ⭐ 3,949 ｜ 更新：2026-12-30
 
 <a id="ai"></a>
 
@@ -575,7 +574,7 @@
 
 - **[ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat)**
   - 描述：✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, ma…
-  - 用途：对话与写作助手 ｜ 语言：TypeScript ｜ ⭐ 88,968 ｜ 更新：2026-12-28
+  - 用途：对话与写作助手 ｜ 语言：TypeScript ｜ ⭐ 88,967 ｜ 更新：2026-12-30
 
 - **[akl7777777/ShellGPT](https://github.com/akl7777777/ShellGPT)**
   - 描述：**ShellGPT is a free chatgpt client, now Supported online search.no need for a key, no need to log in.Multi-node automatic speed measurement switch,Long text translation with no word limit, AI grap…
@@ -589,27 +588,27 @@
 
 - **[langgenius/dify](https://github.com/langgenius/dify)**
   - 描述：Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without …
-  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 163,965 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 163,964 ｜ 更新：2026-12-30
 
 - **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)**
   - 描述：Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-…
-  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 48,590 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 48,594 ｜ 更新：2026-12-30
 
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**
   - 描述：AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 188,821 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 188,824 ｜ 更新：2026-12-30
 
 - **[yetone/magpie](https://github.com/yetone/magpie)**
   - 描述：Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-  - 用途：Agent 与工作流 ｜ 语言：Go ｜ ⭐ 53,449 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Go ｜ ⭐ 53,472 ｜ 更新：2026-12-30
 
 - **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)**
   - 描述：Game-Anything: Play Games. Learn Anything
-  - 用途：Agent 与工作流 ｜ 语言：JavaScript ｜ ⭐ 10,020 ｜ 更新：2026-12-29
+  - 用途：Agent 与工作流 ｜ 语言：JavaScript ｜ ⭐ 10,028 ｜ 更新：2026-12-29
 
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)**
   - 描述：The agent that grows with you
-  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 277,637 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 277,692 ｜ 更新：2026-12-30
 
 - **[Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)**
   - 描述：Open-source voice-and-screen agent. Say it, your Mac does it.
@@ -617,7 +616,7 @@
 
 - **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)**
   - 描述：Hindsight: Agent Memory That Learns
-  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 77,138 ｜ 更新：2026-12-30
+  - 用途：Agent 与工作流 ｜ 语言：Python ｜ ⭐ 77,146 ｜ 更新：2026-12-30
 
 #### 6.3 本地推理与模型（4）
 
@@ -627,15 +626,15 @@
 
 - **[RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI)**
   - 描述：Easily train a good VC model with voice data <= 10 mins!
-  - 用途：本地推理与模型 ｜ 语言：Python ｜ ⭐ 39,863 ｜ 更新：2026-12-28
+  - 用途：本地推理与模型 ｜ 语言：Python ｜ ⭐ 39,862 ｜ 更新：2026-12-28
 
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)**
   - 描述：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-  - 用途：本地推理与模型 ｜ 语言：C++ ｜ ⭐ 71,588 ｜ 更新：2026-12-29
+  - 用途：本地推理与模型 ｜ 语言：C++ ｜ ⭐ 71,629 ｜ 更新：2026-12-29
 
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)**
   - 描述：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-  - 用途：本地推理与模型 ｜ 语言：Rust ｜ ⭐ 26,130 ｜ 更新：2026-12-29
+  - 用途：本地推理与模型 ｜ 语言：Rust ｜ ⭐ 26,149 ｜ 更新：2026-12-29
 
 #### 6.4 生成、提示词与技能（10）
 
@@ -653,11 +652,11 @@
 
 - **[togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)**
   - 描述：LIST OF ALL MY JAILBREAKS
-  - 用途：生成、提示词与技能 ｜ 语言：— ｜ ⭐ 31,767 ｜ 更新：2026-12-26
+  - 用途：生成、提示词与技能 ｜ 语言：— ｜ ⭐ 31,866 ｜ 更新：2026-12-26
 
 - **[LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)**
   - 描述：🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goo…
-  - 用途：生成、提示词与技能 ｜ 语言：JavaScript ｜ ⭐ 2,960 ｜ 更新：2026-12-29
+  - 用途：生成、提示词与技能 ｜ 语言：JavaScript ｜ ⭐ 2,964 ｜ 更新：2026-12-29
 
 - **[nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)**
   - 描述：ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references
@@ -665,19 +664,19 @@
 
 - **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)**
   - 描述：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-  - 用途：生成、提示词与技能 ｜ 语言：— ｜ ⭐ 148,910 ｜ 更新：2026-12-21
+  - 用途：生成、提示词与技能 ｜ 语言：— ｜ ⭐ 148,960 ｜ 更新：2026-12-21
 
 - **[thesysdev/openui](https://github.com/thesysdev/openui)**
   - 描述：The Open Standard for Generative UI
-  - 用途：生成、提示词与技能 ｜ 语言：TypeScript ｜ ⭐ 28,524 ｜ 更新：2026-12-28
+  - 用途：生成、提示词与技能 ｜ 语言：TypeScript ｜ ⭐ 28,549 ｜ 更新：2026-12-28
 
 - **[guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)**
   - 描述：A privacy-first app that strips AI watermarks from content you own.
-  - 用途：生成、提示词与技能 ｜ 语言：Python ｜ ⭐ 31,455 ｜ 更新：2026-12-29
+  - 用途：生成、提示词与技能 ｜ 语言：Python ｜ ⭐ 31,456 ｜ 更新：2026-12-29
 
 - **[Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth)**
   - 描述：An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini…
-  - 用途：生成、提示词与技能 ｜ 语言：Python ｜ ⭐ 9,197 ｜ 更新：2026-12-02
+  - 用途：生成、提示词与技能 ｜ 语言：Python ｜ ⭐ 9,199 ｜ 更新：2026-12-02
 
 #### 6.5 其他（暂无简介）（1）
 
@@ -699,11 +698,11 @@
 
 - **[ngosang/trackerslist](https://github.com/ngosang/trackerslist)**
   - 描述：Updated list of public BitTorrent trackers
-  - 用途：BT 与磁力 ｜ 语言：— ｜ ⭐ 56,154 ｜ 更新：2026-12-29
+  - 用途：BT 与磁力 ｜ 语言：— ｜ ⭐ 56,153 ｜ 更新：2026-12-29
 
 - **[c0re100/qBittorrent-Enhanced-Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition)**
   - 描述：[Unofficial] qBittorrent Enhanced, based on qBittorrent
-  - 用途：BT 与磁力 ｜ 语言：C++ ｜ ⭐ 27,241 ｜ 更新：2026-12-27
+  - 用途：BT 与磁力 ｜ 语言：C++ ｜ ⭐ 27,242 ｜ 更新：2026-12-27
 
 - **[nulla2011/link-preview](https://github.com/nulla2011/link-preview)**
   - 描述：Preview Torrent/Magnet/Ed2k links
@@ -713,7 +712,7 @@
 
 - **[GopeedLab/gopeed](https://github.com/GopeedLab/gopeed)**
   - 描述：A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
-  - 用途：通用与视频下载器 ｜ 语言：Go ｜ ⭐ 30,664 ｜ 更新：2026-12-30
+  - 用途：通用与视频下载器 ｜ 语言：Go ｜ ⭐ 30,666 ｜ 更新：2026-12-30
 
 - **[HeiSir2014/M3U8-Downloader](https://github.com/HeiSir2014/M3U8-Downloader)**
   - 描述：M3U8-Downloader 支持多线程、断点续传、加密视频下载缓存。
@@ -729,7 +728,7 @@
 
 - **[ltaoo/wx_channels_download](https://github.com/ltaoo/wx_channels_download)**
   - 描述：微信视频号下载器
-  - 用途：通用与视频下载器 ｜ 语言：Go ｜ ⭐ 11,509 ｜ 更新：2026-12-25
+  - 用途：通用与视频下载器 ｜ 语言：Go ｜ ⭐ 11,511 ｜ 更新：2026-12-25
 
 - **[filecxx/FileCentipede](https://github.com/filecxx/FileCentipede)**
   - 描述：Cross-platform internet upload/download manager for HTTP(S), FTP(S), SSH, magnet-link, BitTorrent, m3u8, mpd, ed2k, and online videos. WebDAV client, FTP client, SSH client.
@@ -741,17 +740,17 @@
 
 - **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)**
   - 描述：misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
-  - 用途：通用与视频下载器 ｜ 语言：Rust ｜ ⭐ 28,137 ｜ 更新：2026-12-29
+  - 用途：通用与视频下载器 ｜ 语言：Rust ｜ ⭐ 28,153 ｜ 更新：2026-12-29
 
 - **[sol1560/Captae](https://github.com/sol1560/Captae)**
   - 描述：Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
-  - 用途：通用与视频下载器 ｜ 语言：Rust ｜ ⭐ 2,730 ｜ 更新：2026-12-29
+  - 用途：通用与视频下载器 ｜ 语言：Rust ｜ ⭐ 2,732 ｜ 更新：2026-12-30
 
 #### 7.3 网盘客户端与解析（9）
 
 - **[yuantuo666/baiduwp-php](https://github.com/yuantuo666/baiduwp-php)**
   - 描述：A tool to get the download link of the Baidu netdisk / 一个获取百度网盘分享链接下载地址的工具
-  - 用途：网盘客户端与解析 ｜ 语言：HTML ｜ ⭐ 6,308 ｜ 更新：2024-04-11
+  - 用途：网盘客户端与解析 ｜ 语言：HTML ｜ ⭐ 6,307 ｜ 更新：2024-04-11
 
 - **[chenhb23/lanzouyun-disk](https://github.com/chenhb23/lanzouyun-disk)**
   - 描述：蓝奏云网盘、客户端，实现了蓝奏云大部分功能并添加了许多增强型功能，可作为网盘的日常管理工具使用。项目用 electron 构建，支持 macos 和 windows。
@@ -767,15 +766,15 @@
 
 - **[tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop)**
   - 描述：YunX（云析）的官方 windows 桌面端
-  - 用途：网盘客户端与解析 ｜ 语言：Kotlin ｜ ⭐ 10,773 ｜ 更新：2026-12-26
+  - 用途：网盘客户端与解析 ｜ 语言：Kotlin ｜ ⭐ 10,783 ｜ 更新：2026-12-26
 
 - **[huaotem-bot/GeZi-downloader](https://github.com/huaotem-bot/GeZi-downloader)**
   - 描述：鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。
-  - 用途：网盘客户端与解析 ｜ 语言：C# ｜ ⭐ 7,665 ｜ 更新：2026-12-27
+  - 用途：网盘客户端与解析 ｜ 语言：C# ｜ ⭐ 7,675 ｜ 更新：2026-12-27
 
 - **[z7786/wenxi](https://github.com/z7786/wenxi)**
   - 描述：文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端
-  - 用途：网盘客户端与解析 ｜ 语言：Dart ｜ ⭐ 3,138 ｜ 更新：2026-12-08
+  - 用途：网盘客户端与解析 ｜ 语言：Dart ｜ ⭐ 3,139 ｜ 更新：2026-12-08
 
 - **[NihilDigit/piko](https://github.com/NihilDigit/piko)**
   - 描述：优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client
@@ -783,7 +782,7 @@
 
 - **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)**
   - 描述：去你妈的限速，百度网盘不限速下载！
-  - 用途：网盘客户端与解析 ｜ 语言：Go ｜ ⭐ 1,941 ｜ 更新：2026-12-06
+  - 用途：网盘客户端与解析 ｜ 语言：Go ｜ ⭐ 1,942 ｜ 更新：2026-12-06
 
 #### 7.4 网盘搜索、转存与分享（5）
 
@@ -797,7 +796,7 @@
 
 - **[AlistGo/alist](https://github.com/AlistGo/alist)**
   - 描述：🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。
-  - 用途：网盘搜索、转存与分享 ｜ 语言：Go ｜ ⭐ 50,599 ｜ 更新：2026-12-29
+  - 用途：网盘搜索、转存与分享 ｜ 语言：Go ｜ ⭐ 50,600 ｜ 更新：2026-12-29
 
 - **[Xmarmalade/alisthelper](https://github.com/Xmarmalade/alisthelper)**
   - 描述：Alist Helper is an application developed using Flutter, designed to simplify the use of the desktop version of alist. It can manage alist, allowing you to easily start and stop the alist program.
@@ -833,7 +832,7 @@
 
 - **[3441293738/creatorhub](https://github.com/3441293738/creatorhub)**
   - 描述：本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monit…
-  - 用途：内容运营与矩阵采集 ｜ 语言：Python ｜ ⭐ 5,752 ｜ 更新：2026-12-30
+  - 用途：内容运营与矩阵采集 ｜ 语言：Python ｜ ⭐ 5,756 ｜ 更新：2026-12-30
 
 <a id="learning"></a>
 
@@ -845,7 +844,7 @@
 
 - **[jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days)**
   - 描述：Python - 100天从新手到大师
-  - 用途：编程与 AI 课程 ｜ 语言：Jupyter Notebook ｜ ⭐ 188,255 ｜ 更新：2026-07-29
+  - 用途：编程与 AI 课程 ｜ 语言：Jupyter Notebook ｜ ⭐ 188,254 ｜ 更新：2026-07-29
 
 - **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)**
   - 描述：freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
@@ -857,7 +856,7 @@
 
 - **[microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)**
   - 描述：12 Weeks, 24 Lessons, AI for All!
-  - 用途：编程与 AI 课程 ｜ 语言：Jupyter Notebook ｜ ⭐ 72,333 ｜ 更新：2026-12-23
+  - 用途：编程与 AI 课程 ｜ 语言：Jupyter Notebook ｜ ⭐ 72,332 ｜ 更新：2026-12-23
 
 - **[helixnow/deep-student](https://github.com/helixnow/deep-student)**
   - 描述：An open-source, local-first AI learning workbench
@@ -867,15 +866,15 @@
 
 - **[TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)**
   - 描述：所有小初高、大学PDF教材。
-  - 用途：教材与知识库 ｜ 语言：— ｜ ⭐ 86,337 ｜ 更新：2026-10-26
+  - 用途：教材与知识库 ｜ 语言：— ｜ ⭐ 86,339 ｜ 更新：2026-10-26
 
 - **[xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy)**
   - 描述：中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。
-  - 用途：教材与知识库 ｜ 语言：Python ｜ ⭐ 11,684 ｜ 更新：2026-12-29
+  - 用途：教材与知识库 ｜ 语言：Python ｜ ⭐ 11,688 ｜ 更新：2026-12-29
 
 - **[jaywcjlove/linux-command](https://github.com/jaywcjlove/linux-command)**
   - 描述：Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux
-  - 用途：教材与知识库 ｜ 语言：Markdown ｜ ⭐ 37,456 ｜ 更新：2026-12-29
+  - 用途：教材与知识库 ｜ 语言：Markdown ｜ ⭐ 37,455 ｜ 更新：2026-12-29
 
 #### 9.3 安全学习与项目资源（2）
 
@@ -905,7 +904,7 @@
 
 - **[jinweijie/notify-me](https://github.com/jinweijie/notify-me)**
   - 描述：An Android application that forwards Bark, Email, Webhook notifications upon receiving SMS messages or phone calls.
-  - 用途：短信与通知转发 ｜ 语言：Kotlin ｜ ⭐ 633 ｜ 更新：2026-12-28
+  - 用途：短信与通知转发 ｜ 语言：Kotlin ｜ ⭐ 632 ｜ 更新：2026-12-28
 
 #### 10.2 电脑互联与投屏（3）
 
@@ -915,17 +914,17 @@
 
 - **[barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy)**
   - 描述：Android real-time display control software
-  - 用途：电脑互联与投屏 ｜ 语言：C++ ｜ ⭐ 33,449 ｜ 更新：2026-10-15
+  - 用途：电脑互联与投屏 ｜ 语言：C++ ｜ ⭐ 33,451 ｜ 更新：2026-10-15
 
 - **[Shrey113/Android-Dex](https://github.com/Shrey113/Android-Dex)**
   - 描述：Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.
-  - 用途：电脑互联与投屏 ｜ 语言：HTML ｜ ⭐ 4,371 ｜ 更新：2026-12-25
+  - 用途：电脑互联与投屏 ｜ 语言：HTML ｜ ⭐ 4,372 ｜ 更新：2026-12-25
 
 #### 10.3 玩机与开发工具（4）
 
 - **[ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo)**
   - 描述：一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆
-  - 用途：玩机与开发工具 ｜ 语言：Java ｜ ⭐ 12,253 ｜ 更新：2026-12-29
+  - 用途：玩机与开发工具 ｜ 语言：Java ｜ ⭐ 12,254 ｜ 更新：2026-12-29
 
 - **[helloklf/vtools](https://github.com/helloklf/vtools)**
   - 描述：一个集高级重启、应用安装自动点击、CPU调频等多项功能于一体的工具箱。
@@ -933,29 +932,29 @@
 
 - **[Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox)**
   - 描述：一款面向安卓开发的多功能玩机工具箱
-  - 用途：玩机与开发工具 ｜ 语言：C# ｜ ⭐ 2,966 ｜ 更新：2026-11-11
+  - 用途：玩机与开发工具 ｜ 语言：C# ｜ ⭐ 2,973 ｜ 更新：2026-11-11
 
 - **[tiann/iDroid](https://github.com/tiann/iDroid)**
   - 描述：Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-  - 用途：玩机与开发工具 ｜ 语言：C++ ｜ ⭐ 23,508 ｜ 更新：2026-12-30
+  - 用途：玩机与开发工具 ｜ 语言：C++ ｜ ⭐ 23,563 ｜ 更新：2026-12-30
 
 #### 10.4 电视与桌面系统（3）
 
 - **[pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)**
   - 描述：给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
-  - 用途：电视与桌面系统 ｜ 语言：Kotlin ｜ ⭐ 15,694 ｜ 更新：2026-12-30
+  - 用途：电视与桌面系统 ｜ 语言：Kotlin ｜ ⭐ 15,701 ｜ 更新：2026-12-30
 
 - **[aitvbee/tvbee-sender](https://github.com/aitvbee/tvbee-sender)**
   - 描述：TVBee 助手 — 纯原生 1.4 MB 极轻 Android TV 装机与远程推送客户端（4 位口令装机 · 6 位码远程推送 · Android 4.4–15+）
-  - 用途：电视与桌面系统 ｜ 语言：Kotlin ｜ ⭐ 195 ｜ 更新：2026-12-30
+  - 用途：电视与桌面系统 ｜ 语言：Kotlin ｜ ⭐ 199 ｜ 更新：2026-12-30
 
 - **[mateusseiboth/android_device_pc_x86_64](https://github.com/mateusseiboth/android_device_pc_x86_64)**
   - 描述：Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)
-  - 用途：电视与桌面系统 ｜ 语言：C++ ｜ ⭐ 1,428 ｜ 更新：2026-12-30
+  - 用途：电视与桌面系统 ｜ 语言：C++ ｜ ⭐ 1,432 ｜ 更新：2026-12-30
 
 <a id="media"></a>
 
-### 11. 影音（57）
+### 11. 影音（58）
 
 > 说明：影视，音乐，视频创作，直播，TVBOX
 
@@ -983,11 +982,11 @@
 
 - **[yagami-hue/MisaTV](https://github.com/yagami-hue/MisaTV)**
   - 描述：轻量、本地优先的 TVBox 客户端（Flutter 重写自 Win-box）：支持 jar / js / py 三类蜘蛛、网盘取流、磁力 BT、弹幕、外挂字幕、直播 EPG 与 DLNA 投屏
-  - 用途：TVBox 与电视端播放 ｜ 语言：Dart ｜ ⭐ 392 ｜ 更新：2026-12-30
+  - 用途：TVBox 与电视端播放 ｜ 语言：Dart ｜ ⭐ 393 ｜ 更新：2026-12-30
 
 - **[7788dev/PandaTv](https://github.com/7788dev/PandaTv)**
   - 描述：江湖路漫漫 随缘更新
-  - 用途：TVBox 与电视端播放 ｜ 语言：TypeScript ｜ ⭐ 2,061 ｜ 更新：2026-12-29
+  - 用途：TVBox 与电视端播放 ｜ 语言：TypeScript ｜ ⭐ 2,063 ｜ 更新：2026-12-29
 
 - **[Silent1566/webhtv](https://github.com/Silent1566/webhtv)**
   - 描述：基于鱼佬的WebHomeTV二次开发，调整了部分交互方式，支持Python和JavaScript源的TMDB海报。
@@ -1003,7 +1002,7 @@
 
 - **[yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)**
   - 描述：Browse media content with your own rules on Android TV
-  - 用途：TVBox 与电视端播放 ｜ 语言：Java ｜ ⭐ 37,694 ｜ 更新：2026-12-29
+  - 用途：TVBox 与电视端播放 ｜ 语言：Java ｜ ⭐ 37,697 ｜ 更新：2026-12-29
 
 #### 11.2 桌面/手机影视与聚合客户端（11）
 
@@ -1017,15 +1016,15 @@
 
 - **[Hiram-Wong/zyfun](https://github.com/Hiram-Wong/zyfun)**
   - 描述：跨平台桌面端视频资源播放器,免费高颜值.
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：TypeScript ｜ ⭐ 9,266 ｜ 更新：2026-06-25
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：TypeScript ｜ ⭐ 9,268 ｜ 更新：2026-06-25
 
 - **[bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)**
   - 描述：PiliPlus
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Dart ｜ ⭐ 22,930 ｜ 更新：2026-12-29
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Dart ｜ ⭐ 22,930 ｜ 更新：2026-12-30
 
 - **[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)**
   - 描述：开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Go ｜ ⭐ 7,268 ｜ 更新：2026-12-30
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Go ｜ ⭐ 7,286 ｜ 更新：2026-12-30
 
 - **[never88gone/THLRedGuo](https://github.com/never88gone/THLRedGuo)**
   - 描述：iOS,android,macos,windows,tvOS,鸿蒙,红果,短剧,全平台,无自建服务器
@@ -1033,11 +1032,11 @@
 
 - **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)**
   - 描述：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, …
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：TypeScript ｜ ⭐ 26,045 ｜ 更新：2026-12-29
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：TypeScript ｜ ⭐ 26,065 ｜ 更新：2026-12-29
 
 - **[raclen/cf-anheplayer](https://github.com/raclen/cf-anheplayer)**
   - 描述：AnhePlayer 官方宣传下载页
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：JavaScript ｜ ⭐ 185 ｜ 更新：2026-12-30
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：JavaScript ｜ ⭐ 184 ｜ 更新：2026-12-30
 
 - **[sqzw-x/amane](https://github.com/sqzw-x/amane)**
   - 描述：AI 时代的私人影库
@@ -1045,7 +1044,7 @@
 
 - **[peach-mitao/peach](https://github.com/peach-mitao/peach)**
   - 描述：Peach: Local-first video metadata scraper and media manager.
-  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Python ｜ ⭐ 16,227 ｜ 更新：2026-12-28
+  - 用途：桌面/手机影视与聚合客户端 ｜ 语言：Python ｜ ⭐ 16,226 ｜ 更新：2026-12-28
 
 - **[huangxd-/danmu_api](https://github.com/huangxd-/danmu_api)**
   - 描述：一个人人都能部署的基于 js 的弹幕 API 服务器，支持爱优腾芒哔咪人韩巴狐乐西埋帆红弹幕直接获取，兼容弹弹play的搜索、详情查询和弹幕获取接口规范，并提供日志记录，支持vercel/netlify/edgeone/cloudflare/docker/hf等部署方式，不用提前下载弹幕，没有nas或小鸡也能一键部署。
@@ -1071,7 +1070,7 @@
 
 - **[HerbertHe/iptv-sources](https://github.com/HerbertHe/iptv-sources)**
   - 描述：Autoupdate iptv sources
-  - 用途：IPTV 直播源与工具 ｜ 语言：TypeScript ｜ ⭐ 9,126 ｜ 更新：2026-12-30
+  - 用途：IPTV 直播源与工具 ｜ 语言：TypeScript ｜ ⭐ 9,125 ｜ 更新：2026-12-30
 
 - **[zhimin-dev/iptv-checker](https://github.com/zhimin-dev/iptv-checker)**
   - 描述：IPTV checker tool for Docker && CMD, check your playlist is available
@@ -1111,15 +1110,15 @@
 
 - **[gokadzev/Musify](https://github.com/gokadzev/Musify)**
   - 描述：Unlock the full potential of music: Stream effortlessly with one app!
-  - 用途：音乐播放器与音源 ｜ 语言：Dart ｜ ⭐ 4,634 ｜ 更新：2026-12-29
+  - 用途：音乐播放器与音源 ｜ 语言：Dart ｜ ⭐ 4,635 ｜ 更新：2026-12-29
 
 - **[maotoumao/MusicFree](https://github.com/maotoumao/MusicFree)**
   - 描述：插件化、定制化、无广告的免费音乐播放器
-  - 用途：音乐播放器与音源 ｜ 语言：TypeScript ｜ ⭐ 30,750 ｜ 更新：2026-12-26
+  - 用途：音乐播放器与音源 ｜ 语言：TypeScript ｜ ⭐ 30,756 ｜ 更新：2026-12-26
 
 - **[algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer)**
   - 描述：一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制
-  - 用途：音乐播放器与音源 ｜ 语言：TypeScript ｜ ⭐ 18,573 ｜ 更新：2026-12-21
+  - 用途：音乐播放器与音源 ｜ 语言：TypeScript ｜ ⭐ 18,575 ｜ 更新：2026-12-21
 
 - **[dream7180/foobox-cn](https://github.com/dream7180/foobox-cn)**
   - 描述：DUI 配置 for foobar2000
@@ -1131,15 +1130,15 @@
 
 - **[pdone/lx-music-source](https://github.com/pdone/lx-music-source)**
   - 描述：洛雪音乐源
-  - 用途：音乐播放器与音源 ｜ 语言：JavaScript ｜ ⭐ 14,123 ｜ 更新：2026-12-30
+  - 用途：音乐播放器与音源 ｜ 语言：JavaScript ｜ ⭐ 14,126 ｜ 更新：2026-12-30
 
 - **[hebijunge/musicfree-plugins](https://github.com/hebijunge/musicfree-plugins)**
   - 描述：MusicFree（Music Free）插件订阅站 / 洛雪 LX 音源 / 澜音 CeruMusic 插件 / Baka V2 Provider 分发站：58 个 MusicFree 插件、55 组澜音双版本插件、58 个 Baka Provider 与洛雪六源合一（官方五源 + 改版汽水源 qs），提供订阅清单、离线包与接入说明。Music Free plugin subscripti…
-  - 用途：音乐播放器与音源 ｜ 语言：HTML ｜ ⭐ 700 ｜ 更新：2026-12-30
+  - 用途：音乐播放器与音源 ｜ 语言：HTML ｜ ⭐ 703 ｜ 更新：2026-12-30
 
 - **[guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl)**
   - 描述：一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443
-  - 用途：音乐播放器与音源 ｜ 语言：Go ｜ ⭐ 7,894 ｜ 更新：2026-12-29
+  - 用途：音乐播放器与音源 ｜ 语言：Go ｜ ⭐ 7,893 ｜ 更新：2026-12-29
 
 #### 11.6 语音、AI 音频与配音（9）
 
@@ -1149,11 +1148,11 @@
 
 - **[2noise/ChatTTS](https://github.com/2noise/ChatTTS)**
   - 描述：A generative speech model for daily dialogue.
-  - 用途：语音、AI 音频与配音 ｜ 语言：Python ｜ ⭐ 40,232 ｜ 更新：2026-04-10
+  - 用途：语音、AI 音频与配音 ｜ 语言：Python ｜ ⭐ 40,231 ｜ 更新：2026-04-10
 
 - **[hexgrad/kokoro](https://github.com/hexgrad/kokoro)**
   - 描述：https://hf.co/hexgrad/Kokoro-82M
-  - 用途：语音、AI 音频与配音 ｜ 语言：JavaScript ｜ ⭐ 11,232 ｜ 更新：2025-08-06
+  - 用途：语音、AI 音频与配音 ｜ 语言：JavaScript ｜ ⭐ 11,238 ｜ 更新：2025-08-06
 
 - **[GotAudio/AudioBookSlides](https://github.com/GotAudio/AudioBookSlides)**
   - 描述：Create an AI generated video slideshow from an audiobook. Audio Book Slides
@@ -1169,7 +1168,7 @@
 
 - **[jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans)**
   - 描述：Translate the video from one language to another and embed dubbing & subtitles.
-  - 用途：语音、AI 音频与配音 ｜ 语言：Python ｜ ⭐ 20,266 ｜ 更新：2026-12-29
+  - 用途：语音、AI 音频与配音 ｜ 语言：Python ｜ ⭐ 20,269 ｜ 更新：2026-12-30
 
 - **[MicYou-Dev/MicYou-iOS](https://github.com/MicYou-Dev/MicYou-iOS)**
   - 描述：Native iOS client for MicYou: use your iPhone or iPad as a microphone for your PC.
@@ -1187,13 +1186,19 @@
 
 - **[jub0t/Concat](https://github.com/jub0t/Concat)**
   - 描述：The open-source CapCut alternative (with MCP).
-  - 用途：视频剪辑与创作 ｜ 语言：Rust ｜ ⭐ 30,485 ｜ 更新：2026-12-29
+  - 用途：视频剪辑与创作 ｜ 语言：Rust ｜ ⭐ 30,510 ｜ 更新：2026-12-30
 
 - **[leancoderkavy/premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp)**
   - 描述：Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.
   - 用途：视频剪辑与创作 ｜ 语言：TypeScript ｜ ⭐ 716 ｜ 更新：2026-12-27
 
-#### 11.8 其他（2）
+#### 11.8 图像处理（1）
+
+- **[EutropicAI/Final2x](https://github.com/EutropicAI/Final2x)**
+  - 描述：a cross-platform image super-resolution tool
+  - 用途：图像处理 ｜ 语言：TypeScript ｜ ⭐ 7,429 ｜ 更新：2026-12-23
+
+#### 11.9 其他（2）
 
 - **[Semporia/TikTok-Unlock](https://github.com/Semporia/TikTok-Unlock)**
   - 描述：TikTok 無需拔卡解鎖最新支援 iPhone &iPad 、TikTok&TikTok TestFlight，地區切換 、視頻發佈 、 live 直播 、點贊 評論、私信聊天等！
@@ -1227,7 +1232,7 @@
 
 - **[xifangczy/cat-catch](https://github.com/xifangczy/cat-catch)**
   - 描述：猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension
-  - 用途：资源嗅探与下载 ｜ 语言：JavaScript ｜ ⭐ 23,928 ｜ 更新：2026-11-20
+  - 用途：资源嗅探与下载 ｜ 语言：JavaScript ｜ ⭐ 23,929 ｜ 更新：2026-11-20
 
 - **[027xiguapi/code-box](https://github.com/027xiguapi/code-box)**
   - 描述：本插件可以用于CSDN/知乎/脚本之家/博客园/掘金等网站,一键下载文章html或markdown文件;实现无需登录一键复制代码;支持选中代码;或者代码右上角按钮的一键复制;解除关注博主即可阅读全文提示;去除登录弹窗;去除跳转APP弹窗.
@@ -1253,7 +1258,7 @@
 
 - **[setube/github-chinese](https://github.com/setube/github-chinese)**
   - 描述：把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色、中英对照、存储库分组（Chrome、Edge、Firefox、Safari）
-  - 用途：页面增强与预览 ｜ 语言：TypeScript ｜ ⭐ 3,634 ｜ 更新：2026-12-29
+  - 用途：页面增强与预览 ｜ 语言：TypeScript ｜ ⭐ 3,640 ｜ 更新：2026-12-29
 
 #### 12.4 工具、资讯与数据导出（5）
 
@@ -1267,11 +1272,11 @@
 
 - **[moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData)**
   - 描述：Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.
-  - 用途：工具、资讯与数据导出 ｜ 语言：Go ｜ ⭐ 15,152 ｜ 更新：2026-12-27
+  - 用途：工具、资讯与数据导出 ｜ 语言：Go ｜ ⭐ 15,153 ｜ 更新：2026-12-27
 
 - **[spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)**
   - 描述：Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL…
-  - 用途：工具、资讯与数据导出 ｜ 语言：TypeScript ｜ ⭐ 2,668 ｜ 更新：2026-12-29
+  - 用途：工具、资讯与数据导出 ｜ 语言：TypeScript ｜ ⭐ 2,670 ｜ 更新：2026-12-29
 
 - **[bpc-clone/bpc_chrome_support](https://github.com/bpc-clone/bpc_chrome_support)**
   - 描述：（原仓库未填写简介）
@@ -1293,7 +1298,7 @@
 
 - **[dyang886/Game-Cheats-Manager](https://github.com/dyang886/Game-Cheats-Manager)**
   - 描述：Easily download and manage single-player game cheats for your convenience
-  - 用途：游戏修改与加速 ｜ 语言：C++ ｜ ⭐ 17,680 ｜ 更新：2026-12-29
+  - 用途：游戏修改与加速 ｜ 语言：C++ ｜ ⭐ 17,681 ｜ 更新：2026-12-29
 
 - **[game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy)**
   - 描述：🎮 An open-source game speed modifier.
@@ -1303,7 +1308,7 @@
 
 - **[LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple)**
   - 描述：Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.
-  - 用途：跨平台游戏移植 ｜ 语言：Swift ｜ ⭐ 11,204 ｜ 更新：2026-12-29
+  - 用途：跨平台游戏移植 ｜ 语言：Swift ｜ ⭐ 11,207 ｜ 更新：2026-12-29
 
 <a id="life"></a>
 
@@ -1333,11 +1338,11 @@
 
 - **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)**
   - 描述：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost…
-  - 用途：生活指南与理财 ｜ 语言：Python ｜ ⭐ 78,956 ｜ 更新：2026-12-28
+  - 用途：生活指南与理财 ｜ 语言：Python ｜ ⭐ 78,959 ｜ 更新：2026-12-28
 
 - **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)**
   - 描述：高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
-  - 用途：生活指南与理财 ｜ 语言：HTML ｜ ⭐ 80,437 ｜ 更新：2026-12-30
+  - 用途：生活指南与理财 ｜ 语言：HTML ｜ ⭐ 80,443 ｜ 更新：2026-12-30
 
 - **[weekend-project-space/top-rss-list](https://github.com/weekend-project-space/top-rss-list)**
   - 描述：订阅人数最多的rss源，中文优质rss源
@@ -1357,7 +1362,7 @@
 
 - **[soxoj/maigret](https://github.com/soxoj/maigret)**
   - 描述：🕵️‍♂️ Collect a dossier on a person by username from 6K websites
-  - 用途：查询与安全测试 ｜ 语言：Python ｜ ⭐ 42,393 ｜ 更新：2026-12-30
+  - 用途：查询与安全测试 ｜ 语言：Python ｜ ⭐ 42,398 ｜ 更新：2026-12-30
 
 - **[simondankelmann/Bluetooth-LE-Spam](https://github.com/simondankelmann/Bluetooth-LE-Spam)**
   - 描述：（原仓库未填写简介）
@@ -1381,7 +1386,7 @@
 
 - **[2dust/v2rayN](https://github.com/2dust/v2rayN)**
   - 描述：A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-  - 用途：代理客户端与 VPN ｜ 语言：C# ｜ ⭐ 124,081 ｜ 更新：2026-12-29
+  - 用途：代理客户端与 VPN ｜ 语言：C# ｜ ⭐ 124,090 ｜ 更新：2026-12-29
 
 - **[clashcross/ClashCross](https://github.com/clashcross/ClashCross)**
   - 描述：ClashCross is a cross-platform proxy debugging application built on the Clash core, supporting Android, Windows, macOS, and Linux.ClashCross是基于Clash核心构建的跨平台代理调试应用，支持android、windows、macos、linux
@@ -1393,7 +1398,7 @@
 
 - **[KaringX/karing](https://github.com/KaringX/karing)**
   - 描述：Simple & Powerful proxy utility, Support routing rules for clash/sing-box
-  - 用途：代理客户端与 VPN ｜ 语言：Dart ｜ ⭐ 16,884 ｜ 更新：2026-12-25
+  - 用途：代理客户端与 VPN ｜ 语言：Dart ｜ ⭐ 16,887 ｜ 更新：2026-12-25
 
 - **[zero-peak/ZeroOmega](https://github.com/zero-peak/ZeroOmega)**
   - 描述：Manage and switch between multiple proxies quickly & easily.
@@ -1405,11 +1410,11 @@
 
 - **[clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)**
   - 描述：A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
-  - 用途：代理客户端与 VPN ｜ 语言：Rust ｜ ⭐ 168,841 ｜ 更新：2026-12-30
+  - 用途：代理客户端与 VPN ｜ 语言：Rust ｜ ⭐ 168,866 ｜ 更新：2026-12-30
 
 - **[xinggaoya/sing-box-windows](https://github.com/xinggaoya/sing-box-windows)**
   - 描述：🚀 现代化 sing-box 跨平台桌面客户端｜订阅导入・代理模式切换・运行态监控・托盘自动启动｜基于 Tauri 2 + Vue 3 + Rust｜🪟 Windows / 🐧 Linux / 🍎 macOS。A modern cross-platform sing-box GUI client built with Tauri 2 + Vue 3 + Rust, with TUN/syst…
-  - 用途：代理客户端与 VPN ｜ 语言：Rust ｜ ⭐ 925 ｜ 更新：2026-12-23
+  - 用途：代理客户端与 VPN ｜ 语言：Rust ｜ ⭐ 926 ｜ 更新：2026-12-23
 
 - **[mihomo-party-org/clash-party](https://github.com/mihomo-party-org/clash-party)**
   - 描述：Another Mihomo GUI.
@@ -1417,11 +1422,11 @@
 
 - **[concord-net/FlClash](https://github.com/concord-net/FlClash)**
   - 描述：A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
-  - 用途：代理客户端与 VPN ｜ 语言：Dart ｜ ⭐ 74,426 ｜ 更新：2026-12-23
+  - 用途：代理客户端与 VPN ｜ 语言：Dart ｜ ⭐ 74,450 ｜ 更新：2026-12-23
 
 - **[2dust/v2rayNG](https://github.com/2dust/v2rayNG)**
   - 描述：A V2Ray client for Android, support Xray core and v2fly core
-  - 用途：代理客户端与 VPN ｜ 语言：Kotlin ｜ ⭐ 68,799 ｜ 更新：2026-12-25
+  - 用途：代理客户端与 VPN ｜ 语言：Kotlin ｜ ⭐ 68,807 ｜ 更新：2026-12-25
 
 #### 15.2 代理面板与服务端（13）
 
@@ -1431,7 +1436,7 @@
 
 - **[v2board/v2board](https://github.com/v2board/v2board)**
   - 描述：🚀A multiple proxy protocol manage panel application interface
-  - 用途：代理面板与服务端 ｜ 语言：PHP ｜ ⭐ 5,057 ｜ 更新：2024-03-19
+  - 用途：代理面板与服务端 ｜ 语言：PHP ｜ ⭐ 5,058 ｜ 更新：2024-03-19
 
 - **[SoftEtherVPN/SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN)**
   - 描述：Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable.
@@ -1439,7 +1444,7 @@
 
 - **[TelegramMessenger/MTProxy](https://github.com/TelegramMessenger/MTProxy)**
   - 描述：（原仓库未填写简介）
-  - 用途：代理面板与服务端 ｜ 语言：C ｜ ⭐ 6,970 ｜ 更新：2026-11-26
+  - 用途：代理面板与服务端 ｜ 语言：C ｜ ⭐ 6,971 ｜ 更新：2026-11-26
 
 - **[ginuerzh/gost](https://github.com/ginuerzh/gost)**
   - 描述：GO Simple Tunnel - a simple tunnel written in golang
@@ -1451,11 +1456,11 @@
 
 - **[go-gost/gost](https://github.com/go-gost/gost)**
   - 描述：GO Simple Tunnel - a simple tunnel written in golang
-  - 用途：代理面板与服务端 ｜ 语言：Go ｜ ⭐ 8,132 ｜ 更新：2026-12-19
+  - 用途：代理面板与服务端 ｜ 语言：Go ｜ ⭐ 8,133 ｜ 更新：2026-12-19
 
 - **[Nyr/openvpn-install](https://github.com/Nyr/openvpn-install)**
   - 描述：OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora
-  - 用途：代理面板与服务端 ｜ 语言：Shell ｜ ⭐ 20,691 ｜ 更新：2026-09-22
+  - 用途：代理面板与服务端 ｜ 语言：Shell ｜ ⭐ 20,692 ｜ 更新：2026-09-22
 
 - **[yonggekkk/Replit-Xray](https://github.com/yonggekkk/Replit-Xray)**
   - 描述：Replit容器部署xray代理，支持argo固定隧道与临时隧道，自定义伪装网页，一键五协议共存，支持搭建vless、vmess、trojan、shadowsocks、socks5
@@ -1471,7 +1476,7 @@
 
 - **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)**
   - 描述：Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
-  - 用途：代理面板与服务端 ｜ 语言：Go ｜ ⭐ 52,393 ｜ 更新：2026-12-29
+  - 用途：代理面板与服务端 ｜ 语言：Go ｜ ⭐ 52,398 ｜ 更新：2026-12-30
 
 - **[ToiCF/CF-Workers-TGProxy](https://github.com/ToiCF/CF-Workers-TGProxy)**
   - 描述：基于 Cloudflare Workers 的 Telegram Web/MTProto WebSocket 代理中继，支持 bridge 鉴权、bootstrap/session 令牌、多 lane WS 复用、AES-CTR 加密、自定义帧、流控与严格 CSP。
@@ -1503,7 +1508,7 @@
 
 - **[Johnshall/Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever)**
   - 描述：提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。
-  - 用途：分流规则与去广告 ｜ 语言：— ｜ ⭐ 33,332 ｜ 更新：2026-12-29
+  - 用途：分流规则与去广告 ｜ 语言：— ｜ ⭐ 33,334 ｜ 更新：2026-12-29
 
 - **[LOWERTOP/Shadowrocket-First](https://github.com/LOWERTOP/Shadowrocket-First)**
   - 描述：小火箭配色与配置
@@ -1515,7 +1520,7 @@
 
 - **[TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)**
   - 描述：众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。
-  - 用途：分流规则与去广告 ｜ 语言：Adblock Filter List ｜ ⭐ 7,691 ｜ 更新：2026-12-29
+  - 用途：分流规则与去广告 ｜ 语言：Adblock Filter List ｜ ⭐ 7,690 ｜ 更新：2026-12-29
 
 - **[8680/GOODBYEADS](https://github.com/8680/GOODBYEADS)**
   - 描述：适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。
@@ -1553,7 +1558,7 @@
 
 - **[NobyDa/Script](https://github.com/NobyDa/Script)**
   - 描述：This project is based on the scripting capabilities of several excellent iOS proxy tools (e.g. Surge, Quantumult X)
-  - 用途：QX/小火箭脚本与配置 ｜ 语言：JavaScript ｜ ⭐ 8,433 ｜ 更新：2026-08-12
+  - 用途：QX/小火箭脚本与配置 ｜ 语言：JavaScript ｜ ⭐ 8,434 ｜ 更新：2026-08-12
 
 - **[Tartarus2014/QuantumultX-Script](https://github.com/Tartarus2014/QuantumultX-Script)**
   - 描述：QuantumultX脚本收集
@@ -1561,7 +1566,7 @@
 
 - **[ddgksf2013/ddgksf2013](https://github.com/ddgksf2013/ddgksf2013)**
   - 描述：墨鱼去广告计划 | QuantumultX 去广告 | 去开屏广告 | 应用净化 | 会员解锁 | 墨鱼配置 | 应用增强 | 网页优化 | 网盘资源 | 模块去广告 | 圈 X 配置 | Shadowrocket配置 | 墨鱼规则 | Clash配置 | 小火箭去广告 | 资源库 | AdBlock | 网页广告 | 不完全指北
-  - 用途：QX/小火箭脚本与配置 ｜ 语言：— ｜ ⭐ 14,183 ｜ 更新：2026-10-31
+  - 用途：QX/小火箭脚本与配置 ｜ 语言：— ｜ ⭐ 14,182 ｜ 更新：2026-10-31
 
 - **[I-am-R-E/Functional-Store-Hub](https://github.com/I-am-R-E/Functional-Store-Hub)**
   - 描述：Functional scripts, agent node, configurations for Surge, QuantumultX, Loon, Stash ,Egern , ShadowRocket and HTTPCatcher.
@@ -1639,7 +1644,7 @@
 
 - **[ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe)**
   - 描述：✈️ 白嫖免费机场 / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙
-  - 用途：免费节点与订阅获取 ｜ 语言：Python ｜ ⭐ 9,855 ｜ 更新：2026-12-30
+  - 用途：免费节点与订阅获取 ｜ 语言：Python ｜ ⭐ 9,858 ｜ 更新：2026-12-30
 
 - **[JieErJingFu/FreeNodesTrojanVmessSSRSS](https://github.com/JieErJingFu/FreeNodesTrojanVmessSSRSS)**
   - 描述：订阅YouTuBe频道，每周多次发布!!
@@ -1647,7 +1652,7 @@
 
 - **[freefq/free](https://github.com/freefq/free)**
   - 描述：翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子
-  - 用途：免费节点与订阅获取 ｜ 语言：— ｜ ⭐ 44,465 ｜ 更新：2024-08-20
+  - 用途：免费节点与订阅获取 ｜ 语言：— ｜ ⭐ 44,467 ｜ 更新：2024-08-20
 
 - **[wanvfx/ProxyNodeHub](https://github.com/wanvfx/ProxyNodeHub)**
   - 描述：ProxyNodeHub 用于发现 GitHub 上活跃的免费节点仓库：分析活跃度、去重分散的节点、直接给出可用的订阅链接。点一次「搜索并分析」，剩下的梳理工作全部由它完成。
@@ -1657,7 +1662,7 @@
 
 - **[XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)**
   - 描述：🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~
-  - 用途：Cloudflare IP 优选与加速 ｜ 语言：Go ｜ ⭐ 30,808 ｜ 更新：2026-09-15
+  - 用途：Cloudflare IP 优选与加速 ｜ 语言：Go ｜ ⭐ 30,809 ｜ 更新：2026-09-15
 
 - **[ip-scanner/cloudflare](https://github.com/ip-scanner/cloudflare)**
   - 描述：（原仓库未填写简介）
@@ -1721,7 +1726,7 @@
 
 - **[bannedbook/fanqiang](https://github.com/bannedbook/fanqiang)**
   - 描述：翻墙-科学上网
-  - 用途：教程、图标与其他 ｜ 语言：Kotlin ｜ ⭐ 59,638 ｜ 更新：2026-12-01
+  - 用途：教程、图标与其他 ｜ 语言：Kotlin ｜ ⭐ 59,643 ｜ 更新：2026-12-01
 
 - **[hoochanlon/fq-book](https://github.com/hoochanlon/fq-book)**
   - 描述：📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明
@@ -1751,7 +1756,7 @@
 
 - **[hexojs/hexo](https://github.com/hexojs/hexo)**
   - 描述：A fast, simple & powerful blog framework, powered by Node.js.
-  - 用途：博客与个人主页 ｜ 语言：TypeScript ｜ ⭐ 41,800 ｜ 更新：2026-12-29
+  - 用途：博客与个人主页 ｜ 语言：TypeScript ｜ ⭐ 41,801 ｜ 更新：2026-12-29
 
 - **[cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)**
   - 描述：A minimal, responsive, and feature-rich Jekyll theme for technical writing.
@@ -1813,7 +1818,7 @@
 
 - **[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)**
   - 描述：Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
-  - 用途：影视与 AI 开发 ｜ 语言：Python ｜ ⭐ 81,967 ｜ 更新：2026-11-15
+  - 用途：影视与 AI 开发 ｜ 语言：Python ｜ ⭐ 81,966 ｜ 更新：2026-11-15
 
 <a id="security"></a>
 
@@ -1825,7 +1830,7 @@
 
 - **[public-apis/public-apis](https://github.com/public-apis/public-apis)**
   - 描述：A collective list of free APIs
-  - 用途：安全资源与综合工具 ｜ 语言：Python ｜ ⭐ 507,185 ｜ 更新：2026-12-27
+  - 用途：安全资源与综合工具 ｜ 语言：Python ｜ ⭐ 507,204 ｜ 更新：2026-12-27
 
 - **[WWILLV/GodOfHacker](https://github.com/WWILLV/GodOfHacker)**
   - 描述：黑客神器
@@ -1845,7 +1850,7 @@
 
 - **[bee-san/Ciphey](https://github.com/bee-san/Ciphey)**
   - 描述：⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡
-  - 用途：解密与编码工具 ｜ 语言：Rust ｜ ⭐ 21,867 ｜ 更新：2026-12-29
+  - 用途：解密与编码工具 ｜ 语言：Rust ｜ ⭐ 21,868 ｜ 更新：2026-12-29
 
 <a id="qinglong"></a>
 
@@ -1901,19 +1906,9 @@
   - 描述：i茅台app接口自动化csharp wpf实现,挂机windows服务器每日自动预约, (╯°□°）╯︵ ┻━┻ 预约启动！
   - 用途：电信与茅台签到预约 ｜ 语言：C# ｜ ⭐ 733 ｜ 更新：2025-11-21
 
-<a id="unlisted"></a>
-
-### 19. 未分类（1）
-
-#### 19.1 图像工具（1）
-
-- **[EutropicAI/Final2x](https://github.com/EutropicAI/Final2x)**
-  - 描述：a cross-platform image super-resolution tool
-  - 用途：图像工具 ｜ 语言：— ｜ ⭐ 7,429 ｜ 更新：2026-12-23
-
 ## 数据说明
 
-- **分类**：18 个一级分类沿用你原来的分类名称（顺序不变），每个分类下按用途细分二级分类；「未分类」只剩 1 个尚未归类的星标项目 `EutropicAI/Final2x`。
+- **分类**：18 个一级分类沿用你原来的分类名称（顺序不变），每个分类下按用途细分二级分类；原来未分类的 `EutropicAI/Final2x` 已归入「影音 → 图像处理」，当前没有未分类项目。
 - **描述**取自 GitHub 仓库简介原文（可能为中文或英文），未做翻译；没有简介的标为「原仓库未填写简介」。
 - **用途**显示的是该项目所在的二级分类；**语言 / Stars / 更新时间**为抓取时的 GitHub 页面数据。
 - 完整结构化数据见 [`data/stars.json`](data/stars.json)，表格版见 [`data/stars.csv`](data/stars.csv)。

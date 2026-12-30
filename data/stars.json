@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30 12:39:42",
+ "fetched_at": "2026-12-30 14:14:21",
  "checked_at": "2026-12-30 12:51 (UTC+8)",
  "total_unique": 396,
  "total_rows": 397,
@@ -246,7 +246,7 @@
   },
   {
    "name": "影音",
-   "count": 57,
+   "count": 58,
    "subcategories": [
     {
      "name": "TVBox 与电视端播放",
@@ -275,6 +275,10 @@
     {
      "name": "视频剪辑与创作",
      "count": 3
+    },
+    {
+     "name": "图像处理",
+     "count": 1
     },
     {
      "name": "其他",
@@ -459,16 +463,6 @@
      "count": 3
     }
    ]
-  },
-  {
-   "name": "未分类",
-   "count": 1,
-   "subcategories": [
-    {
-     "name": "图像工具",
-     "count": 1
-    }
-   ]
   }
  ],
  "items": [
@@ -492,7 +486,7 @@
    "description": "Virtual machines for iOS and macOS",
    "purpose": "系统与虚拟机",
    "language": "Swift",
-   "stars": 37688,
+   "stars": 37687,
    "forks": 1963,
    "updated": "2026-11-18T09:02:56Z"
   },
@@ -504,9 +498,9 @@
    "description": "Run a virtual iPhone on an Apple Silicon Mac.",
    "purpose": "系统与虚拟机",
    "language": "Swift",
-   "stars": 17784,
-   "forks": 2081,
-   "updated": "2026-12-30T03:17:53Z"
+   "stars": 17785,
+   "forks": 2080,
+   "updated": "2026-12-30T06:10:13Z"
   },
   {
    "category": "IOS/MAC",
@@ -540,7 +534,7 @@
    "description": "在 LiveContainer 中管理侧载 App：GitHub 仓库搜索与绑定、商店源、外链收藏，下载 / 更新 / 安装（LiveContainer 或文件级）、归档与快照备份。iOS 17.6+ · arm64 · 未签名 IPA",
    "purpose": "侧载与 IPA 工具",
    "language": "Swift",
-   "stars": 27,
+   "stars": 26,
    "forks": "",
    "updated": "2026-12-19T17:49:25Z"
   },
@@ -552,9 +546,9 @@
    "description": "LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物，SideStore+LiveContainer 备份）",
    "purpose": "侧载与 IPA 工具",
    "language": "Objective-C",
-   "stars": 179,
+   "stars": 180,
    "forks": 4,
-   "updated": "2026-12-30T02:45:07Z"
+   "updated": "2026-12-30T05:53:20Z"
   },
   {
    "category": "IOS/MAC",
@@ -564,7 +558,7 @@
    "description": "Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro",
    "purpose": "侧载与 IPA 工具",
    "language": "Swift",
-   "stars": 77,
+   "stars": 78,
    "forks": 5,
    "updated": "2026-12-24T14:54:27Z"
   },
@@ -588,7 +582,7 @@
    "description": "Manga reading app for iOS, iPadOS, and macOS",
    "purpose": "阅读与影音",
    "language": "Swift",
-   "stars": 4979,
+   "stars": 4980,
    "forks": 380,
    "updated": "2026-12-19T02:29:25Z"
   },
@@ -636,8 +630,8 @@
    "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
    "purpose": "软件合集与 TestFlight",
    "language": "Swift",
-   "stars": 122065,
-   "forks": 12087,
+   "stars": 122066,
+   "forks": 12091,
    "updated": "2026-12-29T18:46:14Z"
   },
   {
@@ -662,7 +656,7 @@
    "language": "Swift",
    "stars": 9859,
    "forks": 795,
-   "updated": "2026-12-30T01:40:44Z"
+   "updated": "2026-12-30T05:23:59Z"
   },
   {
    "category": "IOS/MAC",
@@ -672,8 +666,8 @@
    "description": "The Photoshop alternative for Mac",
    "purpose": "账号、通知与创作",
    "language": "Swift",
-   "stars": 19521,
-   "forks": 1941,
+   "stars": 19522,
+   "forks": 1942,
    "updated": "2026-12-30T04:00:15Z"
   },
   {
@@ -684,8 +678,8 @@
    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
    "purpose": "技能库与技能蒸馏",
    "language": "Python",
-   "stars": 41610,
-   "forks": 5170,
+   "stars": 41613,
+   "forks": 5171,
    "updated": "2026-12-28T09:14:10Z"
   },
   {
@@ -696,8 +690,8 @@
    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
    "purpose": "技能库与技能蒸馏",
    "language": "Python",
-   "stars": 41282,
-   "forks": 4433,
+   "stars": 41289,
+   "forks": 4436,
    "updated": "2026-12-28T13:15:09Z"
   },
   {
@@ -720,7 +714,7 @@
    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring cur…",
    "purpose": "技能库与技能蒸馏",
    "language": "Python",
-   "stars": 10869,
+   "stars": 10870,
    "forks": 961,
    "updated": "2026-12-30T02:11:00Z"
   },
@@ -744,7 +738,7 @@
    "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
    "purpose": "短剧与视频创作技能",
    "language": "JavaScript",
-   "stars": 8126,
+   "stars": 8127,
    "forks": 1153,
    "updated": "2026-12-29T13:10:27Z"
   },
@@ -756,7 +750,7 @@
    "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
    "purpose": "短剧与视频创作技能",
    "language": "",
-   "stars": 18289,
+   "stars": 18291,
    "forks": 1985,
    "updated": "2026-12-28T06:50:44Z"
   },
@@ -768,9 +762,9 @@
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube …",
    "purpose": "短剧与视频创作技能",
    "language": "Python",
-   "stars": 25670,
+   "stars": 25674,
    "forks": 3160,
-   "updated": "2026-12-30T04:30:08Z"
+   "updated": "2026-12-30T05:43:32Z"
   },
   {
    "category": "skills",
@@ -780,7 +774,7 @@
    "description": "MCP for xiaohongshu.com",
    "purpose": "平台 MCP 与自动化",
    "language": "Go",
-   "stars": 18121,
+   "stars": 18125,
    "forks": 2647,
    "updated": "2026-12-28T04:38:58Z"
   },
@@ -792,7 +786,7 @@
    "description": "MCP Server for Computer Use in Windows",
    "purpose": "平台 MCP 与自动化",
    "language": "Python",
-   "stars": 13339,
+   "stars": 13343,
    "forks": 1433,
    "updated": "2026-12-29T18:40:03Z"
   },
@@ -804,9 +798,9 @@
    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上…",
    "purpose": "模型接入与提示词",
    "language": "JavaScript",
-   "stars": 103102,
-   "forks": 3035,
-   "updated": "2026-12-30T04:22:20Z"
+   "stars": 103142,
+   "forks": 3037,
+   "updated": "2026-12-30T04:39:59Z"
   },
   {
    "category": "skills",
@@ -842,7 +836,7 @@
    "language": "Python",
    "stars": 3163,
    "forks": 181,
-   "updated": "2026-12-30T04:32:07Z"
+   "updated": "2026-12-30T05:52:10Z"
   },
   {
    "category": "Web应用",
@@ -876,8 +870,8 @@
    "description": "🕵️‍♂️ All-in-one OSINT tool for analysing any website",
    "purpose": "网站检测与数据提取",
    "language": "TypeScript",
-   "stars": 35960,
-   "forks": 3017,
+   "stars": 35963,
+   "forks": 3018,
    "updated": "2026-12-28T00:05:03Z"
   },
   {
@@ -888,7 +882,7 @@
    "description": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, gl…",
    "purpose": "网站检测与数据提取",
    "language": "JavaScript",
-   "stars": 12661,
+   "stars": 12663,
    "forks": 1319,
    "updated": "2026-12-30T03:28:45Z"
   },
@@ -900,7 +894,7 @@
    "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
    "purpose": "网站检测与数据提取",
    "language": "TypeScript",
-   "stars": 18702,
+   "stars": 18701,
    "forks": 1621,
    "updated": "2026-12-29T03:11:03Z"
   },
@@ -912,9 +906,9 @@
    "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
    "purpose": "服务器运维与 SSH",
    "language": "Dart",
-   "stars": 9495,
-   "forks": 630,
-   "updated": "2026-12-29T17:13:02Z"
+   "stars": 9498,
+   "forks": 631,
+   "updated": "2026-12-30T06:01:41Z"
   },
   {
    "category": "Web应用",
@@ -926,7 +920,7 @@
    "language": "Go",
    "stars": 930,
    "forks": 144,
-   "updated": "2026-12-30T04:30:05Z"
+   "updated": "2026-12-30T05:52:21Z"
   },
   {
    "category": "Win系统",
@@ -936,7 +930,7 @@
    "description": "The finest Windows Optimizer",
    "purpose": "系统优化与清理",
    "language": "C#",
-   "stars": 19146,
+   "stars": 19145,
    "forks": 1260,
    "updated": "2026-12-29T19:19:35Z"
   },
@@ -948,7 +942,7 @@
    "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
    "purpose": "系统优化与清理",
    "language": "C",
-   "stars": 11988,
+   "stars": 11989,
    "forks": 672,
    "updated": "2026-12-28T18:23:16Z"
   },
@@ -960,7 +954,7 @@
    "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
    "purpose": "系统优化与清理",
    "language": "Rust",
-   "stars": 36839,
+   "stars": 36842,
    "forks": 1346,
    "updated": "2026-12-29T22:44:38Z"
   },
@@ -972,7 +966,7 @@
    "description": "Remove large amounts of unwanted applications quickly.",
    "purpose": "系统优化与清理",
    "language": "C#",
-   "stars": 23793,
+   "stars": 23796,
    "forks": 1033,
    "updated": "2026-09-07T23:26:21Z"
   },
@@ -997,7 +991,7 @@
    "purpose": "系统优化与清理",
    "language": "HTML",
    "stars": 21017,
-   "forks": 1253,
+   "forks": 1254,
    "updated": "2026-10-09T08:19:25Z"
   },
   {
@@ -1008,7 +1002,7 @@
    "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
    "purpose": "系统优化与清理",
    "language": "C#",
-   "stars": 28231,
+   "stars": 28234,
    "forks": 1052,
    "updated": "2026-12-22T11:46:26Z"
   },
@@ -1020,8 +1014,8 @@
    "description": "一款免费开源的 Windows 系统重装工具",
    "purpose": "系统重装、激活与补丁",
    "language": "Rust",
-   "stars": 4628,
-   "forks": 461,
+   "stars": 4632,
+   "forks": 462,
    "updated": "2026-12-29T03:45:29Z"
   },
   {
@@ -1032,7 +1026,7 @@
    "description": "CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！",
    "purpose": "系统重装、激活与补丁",
    "language": "C#",
-   "stars": 19904,
+   "stars": 19903,
    "forks": 2213,
    "updated": "2026-09-20T09:33:36Z"
   },
@@ -1080,7 +1074,7 @@
    "description": "A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
    "purpose": "系统重装、激活与补丁",
    "language": "C#",
-   "stars": 39833,
+   "stars": 39831,
    "forks": 4149,
    "updated": "2026-11-17T06:18:04Z"
   },
@@ -1104,7 +1098,7 @@
    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
    "purpose": "远程控制、终端与网络",
    "language": "Rust",
-   "stars": 138493,
+   "stars": 138503,
    "forks": 22908,
    "updated": "2026-12-29T15:54:13Z"
   },
@@ -1116,8 +1110,8 @@
    "description": "The easiest, most secure way to use WireGuard and 2FA.",
    "purpose": "远程控制、终端与网络",
    "language": "Go",
-   "stars": 42022,
-   "forks": 3798,
+   "stars": 42031,
+   "forks": 3797,
    "updated": "2026-12-28T15:01:59Z"
   },
   {
@@ -1140,7 +1134,7 @@
    "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
    "purpose": "远程控制、终端与网络",
    "language": "C#",
-   "stars": 2931,
+   "stars": 2934,
    "forks": 229,
    "updated": "2026-12-29T15:05:48Z"
   },
@@ -1176,7 +1170,7 @@
    "description": "An open-source cross-platform alternative to AirDrop",
    "purpose": "文件、剪贴板与传输",
    "language": "Dart",
-   "stars": 107260,
+   "stars": 107286,
    "forks": 6328,
    "updated": "2026-12-25T20:56:49Z"
   },
@@ -1212,7 +1206,7 @@
    "description": "The 7-Zip derivative intended for the modern Windows experience",
    "purpose": "文件、剪贴板与传输",
    "language": "C++",
-   "stars": 17214,
+   "stars": 17215,
    "forks": 461,
    "updated": "2026-12-19T12:13:46Z"
   },
@@ -1224,8 +1218,8 @@
    "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
    "purpose": "文件、剪贴板与传输",
    "language": "Rust",
-   "stars": 31670,
-   "forks": 1218,
+   "stars": 31782,
+   "forks": 1224,
    "updated": "2026-12-29T14:45:33Z"
   },
   {
@@ -1236,9 +1230,9 @@
    "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
    "purpose": "桌面美化与效率工具",
    "language": "C",
-   "stars": 143242,
-   "forks": 8812,
-   "updated": "2026-12-30T04:38:00Z"
+   "stars": 143243,
+   "forks": 8811,
+   "updated": "2026-12-30T05:41:40Z"
   },
   {
    "category": "Win系统",
@@ -1248,7 +1242,7 @@
    "description": "Windows快捷启动工具，帮助您整理杂乱无章的桌面，分门别类管理您的桌面快捷方式，让您的桌面保持干净整洁。",
    "purpose": "桌面美化与效率工具",
    "language": "TypeScript",
-   "stars": 907,
+   "stars": 906,
    "forks": 60,
    "updated": "2026-03-08T02:31:56Z"
   },
@@ -1272,7 +1266,7 @@
    "description": "Windows 任务栏歌词工具",
    "purpose": "桌面美化与效率工具",
    "language": "C#",
-   "stars": 900,
+   "stars": 901,
    "forks": 35,
    "updated": "2026-12-30T03:37:20Z"
   },
@@ -1284,7 +1278,7 @@
    "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。",
    "purpose": "桌面美化与效率工具",
    "language": "C++",
-   "stars": 3127,
+   "stars": 3135,
    "forks": 229,
    "updated": "2026-12-29T07:34:38Z"
   },
@@ -1392,7 +1386,7 @@
    "description": "Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with Google Play Store (MindTheGapps) and/or Magisk or KernelSU (root solutions) built in.",
    "purpose": "子系统与 macOS 虚拟机",
    "language": "Python",
-   "stars": 19486,
+   "stars": 19487,
    "forks": 2523,
    "updated": "2026-09-15T11:08:14Z"
   },
@@ -1428,7 +1422,7 @@
    "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
    "purpose": "子系统与 macOS 虚拟机",
    "language": "JavaScript",
-   "stars": 14048,
+   "stars": 14056,
    "forks": 1284,
    "updated": "2026-12-15T13:58:48Z"
   },
@@ -1440,8 +1434,8 @@
    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
    "purpose": "子系统与 macOS 虚拟机",
    "language": "Go",
-   "stars": 5928,
-   "forks": 477,
+   "stars": 5934,
+   "forks": 478,
    "updated": "2026-12-26T19:57:24Z"
   },
   {
@@ -1453,8 +1447,8 @@
    "purpose": "子系统与 macOS 虚拟机",
    "language": "Rust",
    "stars": 1482,
-   "forks": 211,
-   "updated": "2026-12-30T04:27:20Z"
+   "forks": 212,
+   "updated": "2026-12-30T05:08:33Z"
   },
   {
    "category": "Win系统",
@@ -1464,8 +1458,8 @@
    "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https:…",
    "purpose": "子系统与 macOS 虚拟机",
    "language": "C++",
-   "stars": 8920,
-   "forks": 594,
+   "stars": 8925,
+   "forks": 595,
    "updated": "2026-12-26T22:10:25Z"
   },
   {
@@ -1476,7 +1470,7 @@
    "description": "Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.",
    "purpose": "文档、媒体与 AI 工具",
    "language": "Python",
-   "stars": 23271,
+   "stars": 23270,
    "forks": 2592,
    "updated": "2025-04-29T02:13:17Z"
   },
@@ -1488,7 +1482,7 @@
    "description": "HandBrake's development repository",
    "purpose": "文档、媒体与 AI 工具",
    "language": "C",
-   "stars": 25654,
+   "stars": 25653,
    "forks": 1814,
    "updated": "2026-12-29T23:56:17Z"
   },
@@ -1524,7 +1518,7 @@
    "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
    "purpose": "文档、媒体与 AI 工具",
    "language": "C#",
-   "stars": 40915,
+   "stars": 40930,
    "forks": 2323,
    "updated": "2026-12-29T23:02:36Z"
   },
@@ -1548,8 +1542,8 @@
    "description": "多功能工具箱 · 桌面端开源版 | 音视频/图片/PDF/AI 一站式处理",
    "purpose": "文档、媒体与 AI 工具",
    "language": "JavaScript",
-   "stars": 3205,
-   "forks": 257,
+   "stars": 3209,
+   "forks": 258,
    "updated": "2026-12-23T16:47:19Z"
   },
   {
@@ -1572,7 +1566,7 @@
    "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
    "purpose": "自动化与其他实用工具",
    "language": "JavaScript",
-   "stars": 44873,
+   "stars": 44872,
    "forks": 5389,
    "updated": "2026-12-21T16:43:57Z"
   },
@@ -1584,7 +1578,7 @@
    "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
    "purpose": "自动化与其他实用工具",
    "language": "Rust",
-   "stars": 64869,
+   "stars": 64873,
    "forks": 13202,
    "updated": "2026-12-29T21:04:02Z"
   },
@@ -1608,7 +1602,7 @@
    "description": "O-lib is a free and open-source software application for PC",
    "purpose": "电子书阅读器",
    "language": "TypeScript",
-   "stars": 3956,
+   "stars": 3957,
    "forks": 303,
    "updated": "2026-11-25T13:35:13Z"
   },
@@ -1620,7 +1614,7 @@
    "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
    "purpose": "电子书阅读器",
    "language": "JavaScript",
-   "stars": 29332,
+   "stars": 29333,
    "forks": 2194,
    "updated": "2026-12-30T02:44:55Z"
   },
@@ -1656,7 +1650,7 @@
    "description": "阅读APP书源",
    "purpose": "书源与电子书资源",
    "language": "HTML",
-   "stars": 8999,
+   "stars": 9000,
    "forks": 381,
    "updated": "2026-12-30T04:17:38Z"
   },
@@ -1668,9 +1662,9 @@
    "description": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",
    "purpose": "书源与电子书资源",
    "language": "Go",
-   "stars": 7277,
+   "stars": 7279,
    "forks": 635,
-   "updated": "2026-12-30T03:03:06Z"
+   "updated": "2026-12-30T05:28:28Z"
   },
   {
    "category": "书文译",
@@ -1693,7 +1687,7 @@
    "purpose": "格式转换、文档与 OCR",
    "language": "JavaScript",
    "stars": 31627,
-   "forks": 5773,
+   "forks": 5774,
    "updated": "2026-12-30T03:04:41Z"
   },
   {
@@ -1704,7 +1698,7 @@
    "description": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
    "purpose": "格式转换、文档与 OCR",
    "language": "JavaScript",
-   "stars": 13348,
+   "stars": 13350,
    "forks": 1719,
    "updated": "2026-11-25T11:42:29Z"
   },
@@ -1716,8 +1710,8 @@
    "description": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
    "purpose": "格式转换、文档与 OCR",
    "language": "Python",
-   "stars": 2223,
-   "forks": 225,
+   "stars": 2224,
+   "forks": 226,
    "updated": "2026-12-28T19:49:54Z"
   },
   {
@@ -1730,7 +1724,7 @@
    "language": "Python",
    "stars": 39335,
    "forks": 3532,
-   "updated": "2026-12-30T03:29:15Z"
+   "updated": "2026-12-30T04:40:19Z"
   },
   {
    "category": "书文译",
@@ -1752,7 +1746,7 @@
    "description": "🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recognition.",
    "purpose": "翻译与 OCR",
    "language": "JavaScript",
-   "stars": 19258,
+   "stars": 19257,
    "forks": 1138,
    "updated": "2026-07-04T11:01:27Z"
   },
@@ -1764,7 +1758,7 @@
    "description": "零依赖本地代理，把B站Index-Translate免费翻译API包装成OpenAI兼容接口",
    "purpose": "翻译与 OCR",
    "language": "Rust",
-   "stars": 75,
+   "stars": 76,
    "forks": 7,
    "updated": "2026-12-27T13:08:36Z"
   },
@@ -1777,7 +1771,7 @@
    "purpose": "AI 写作与开发库",
    "language": "JavaScript",
    "stars": 16543,
-   "forks": 1275,
+   "forks": 1276,
    "updated": "2026-12-28T17:59:13Z"
   },
   {
@@ -1790,7 +1784,7 @@
    "language": "TypeScript",
    "stars": 3949,
    "forks": 721,
-   "updated": "2026-12-29T18:05:10Z"
+   "updated": "2026-12-30T05:58:12Z"
   },
   {
    "category": "人工智能",
@@ -1824,9 +1818,9 @@
    "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, ma…",
    "purpose": "对话与写作助手",
    "language": "TypeScript",
-   "stars": 88968,
-   "forks": 58051,
-   "updated": "2026-12-28T09:41:14Z"
+   "stars": 88967,
+   "forks": 58049,
+   "updated": "2026-12-30T05:20:06Z"
   },
   {
    "category": "人工智能",
@@ -1860,9 +1854,9 @@
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without …",
    "purpose": "Agent 与工作流",
    "language": "Python",
-   "stars": 163965,
-   "forks": 26058,
-   "updated": "2026-12-30T03:31:43Z"
+   "stars": 163964,
+   "forks": 26056,
+   "updated": "2026-12-30T06:03:28Z"
   },
   {
    "category": "人工智能",
@@ -1872,9 +1866,9 @@
    "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-…",
    "purpose": "Agent 与工作流",
    "language": "Python",
-   "stars": 48590,
+   "stars": 48594,
    "forks": 10527,
-   "updated": "2026-12-30T04:39:11Z"
+   "updated": "2026-12-30T05:27:04Z"
   },
   {
    "category": "人工智能",
@@ -1884,9 +1878,9 @@
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
    "purpose": "Agent 与工作流",
    "language": "Python",
-   "stars": 188821,
-   "forks": 45755,
-   "updated": "2026-12-30T04:39:17Z"
+   "stars": 188824,
+   "forks": 45754,
+   "updated": "2026-12-30T06:10:44Z"
   },
   {
    "category": "人工智能",
@@ -1896,7 +1890,7 @@
    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
    "purpose": "Agent 与工作流",
    "language": "Go",
-   "stars": 53449,
+   "stars": 53472,
    "forks": 5134,
    "updated": "2026-12-30T03:34:22Z"
   },
@@ -1908,7 +1902,7 @@
    "description": "Game-Anything: Play Games. Learn Anything",
    "purpose": "Agent 与工作流",
    "language": "JavaScript",
-   "stars": 10020,
+   "stars": 10028,
    "forks": 1000,
    "updated": "2026-12-29T02:51:49Z"
   },
@@ -1920,9 +1914,9 @@
    "description": "The agent that grows with you",
    "purpose": "Agent 与工作流",
    "language": "Python",
-   "stars": 277637,
-   "forks": 63851,
-   "updated": "2026-12-30T04:38:00Z"
+   "stars": 277692,
+   "forks": 63858,
+   "updated": "2026-12-30T06:11:49Z"
   },
   {
    "category": "人工智能",
@@ -1933,7 +1927,7 @@
    "purpose": "Agent 与工作流",
    "language": "Python",
    "stars": 5041,
-   "forks": 801,
+   "forks": 802,
    "updated": "2026-12-27T19:41:33Z"
   },
   {
@@ -1944,8 +1938,8 @@
    "description": "Hindsight: Agent Memory That Learns",
    "purpose": "Agent 与工作流",
    "language": "Python",
-   "stars": 77138,
-   "forks": 9332,
+   "stars": 77146,
+   "forks": 9331,
    "updated": "2026-12-30T01:55:32Z"
   },
   {
@@ -1968,7 +1962,7 @@
    "description": "Easily train a good VC model with voice data <= 10 mins!",
    "purpose": "本地推理与模型",
    "language": "Python",
-   "stars": 39863,
+   "stars": 39862,
    "forks": 5411,
    "updated": "2026-12-28T04:14:57Z"
   },
@@ -1980,8 +1974,8 @@
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "purpose": "本地推理与模型",
    "language": "C++",
-   "stars": 71588,
-   "forks": 8025,
+   "stars": 71629,
+   "forks": 8027,
    "updated": "2026-12-29T20:57:27Z"
   },
   {
@@ -1992,8 +1986,8 @@
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "purpose": "本地推理与模型",
    "language": "Rust",
-   "stars": 26130,
-   "forks": 2233,
+   "stars": 26149,
+   "forks": 2235,
    "updated": "2026-12-29T20:05:35Z"
   },
   {
@@ -2040,8 +2034,8 @@
    "description": "LIST OF ALL MY JAILBREAKS",
    "purpose": "生成、提示词与技能",
    "language": "",
-   "stars": 31767,
-   "forks": 6569,
+   "stars": 31866,
+   "forks": 6597,
    "updated": "2026-12-26T10:21:38Z"
   },
   {
@@ -2052,8 +2046,8 @@
    "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goo…",
    "purpose": "生成、提示词与技能",
    "language": "JavaScript",
-   "stars": 2960,
-   "forks": 426,
+   "stars": 2964,
+   "forks": 427,
    "updated": "2026-12-29T22:08:22Z"
   },
   {
@@ -2076,8 +2070,8 @@
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "purpose": "生成、提示词与技能",
    "language": "",
-   "stars": 148910,
-   "forks": 15772,
+   "stars": 148960,
+   "forks": 15775,
    "updated": "2026-12-21T15:13:32Z"
   },
   {
@@ -2088,8 +2082,8 @@
    "description": "The Open Standard for Generative UI",
    "purpose": "生成、提示词与技能",
    "language": "TypeScript",
-   "stars": 28524,
-   "forks": 1840,
+   "stars": 28549,
+   "forks": 1842,
    "updated": "2026-12-28T21:05:42Z"
   },
   {
@@ -2100,8 +2094,8 @@
    "description": "A privacy-first app that strips AI watermarks from content you own.",
    "purpose": "生成、提示词与技能",
    "language": "Python",
-   "stars": 31455,
-   "forks": 3467,
+   "stars": 31456,
+   "forks": 3468,
    "updated": "2026-12-29T19:03:49Z"
   },
   {
@@ -2112,7 +2106,7 @@
    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini…",
    "purpose": "生成、提示词与技能",
    "language": "Python",
-   "stars": 9197,
+   "stars": 9199,
    "forks": 1077,
    "updated": "2026-12-02T10:45:00Z"
   },
@@ -2148,7 +2142,7 @@
    "description": "Updated list of public BitTorrent trackers",
    "purpose": "BT 与磁力",
    "language": "",
-   "stars": 56154,
+   "stars": 56153,
    "forks": 6543,
    "updated": "2026-12-29T23:09:42Z"
   },
@@ -2160,7 +2154,7 @@
    "description": "[Unofficial] qBittorrent Enhanced, based on qBittorrent",
    "purpose": "BT 与磁力",
    "language": "C++",
-   "stars": 27241,
+   "stars": 27242,
    "forks": 1442,
    "updated": "2026-12-27T16:15:37Z"
   },
@@ -2184,8 +2178,8 @@
    "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
    "purpose": "通用与视频下载器",
    "language": "Go",
-   "stars": 30664,
-   "forks": 2009,
+   "stars": 30666,
+   "forks": 2010,
    "updated": "2026-12-30T03:44:14Z"
   },
   {
@@ -2232,7 +2226,7 @@
    "description": "微信视频号下载器",
    "purpose": "通用与视频下载器",
    "language": "Go",
-   "stars": 11509,
+   "stars": 11511,
    "forks": 1909,
    "updated": "2026-12-25T07:36:04Z"
   },
@@ -2268,8 +2262,8 @@
    "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "purpose": "通用与视频下载器",
    "language": "Rust",
-   "stars": 28137,
-   "forks": 2279,
+   "stars": 28153,
+   "forks": 2280,
    "updated": "2026-12-29T07:49:36Z"
   },
   {
@@ -2280,9 +2274,9 @@
    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
    "purpose": "通用与视频下载器",
    "language": "Rust",
-   "stars": 2730,
+   "stars": 2732,
    "forks": 309,
-   "updated": "2026-12-29T19:00:27Z"
+   "updated": "2026-12-30T06:12:31Z"
   },
   {
    "category": "传输",
@@ -2292,7 +2286,7 @@
    "description": "A tool to get the download link of the Baidu netdisk / 一个获取百度网盘分享链接下载地址的工具",
    "purpose": "网盘客户端与解析",
    "language": "HTML",
-   "stars": 6308,
+   "stars": 6307,
    "forks": 1327,
    "updated": "2024-04-11T06:19:00Z"
   },
@@ -2340,8 +2334,8 @@
    "description": "YunX（云析）的官方 windows 桌面端",
    "purpose": "网盘客户端与解析",
    "language": "Kotlin",
-   "stars": 10773,
-   "forks": 785,
+   "stars": 10783,
+   "forks": 786,
    "updated": "2026-12-26T09:57:14Z"
   },
   {
@@ -2352,8 +2346,8 @@
    "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
    "purpose": "网盘客户端与解析",
    "language": "C#",
-   "stars": 7665,
-   "forks": 693,
+   "stars": 7675,
+   "forks": 694,
    "updated": "2026-12-27T15:00:39Z"
   },
   {
@@ -2364,7 +2358,7 @@
    "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
    "purpose": "网盘客户端与解析",
    "language": "Dart",
-   "stars": 3138,
+   "stars": 3139,
    "forks": 272,
    "updated": "2026-12-08T09:50:04Z"
   },
@@ -2388,7 +2382,7 @@
    "description": "去你妈的限速，百度网盘不限速下载！",
    "purpose": "网盘客户端与解析",
    "language": "Go",
-   "stars": 1941,
+   "stars": 1942,
    "forks": 417,
    "updated": "2026-12-06T17:50:45Z"
   },
@@ -2424,8 +2418,8 @@
    "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
    "purpose": "网盘搜索、转存与分享",
    "language": "Go",
-   "stars": 50599,
-   "forks": 7842,
+   "stars": 50600,
+   "forks": 7841,
    "updated": "2026-12-29T11:31:48Z"
   },
   {
@@ -2461,7 +2455,7 @@
    "purpose": "远程与其它",
    "language": "C++",
    "stars": 7904,
-   "forks": 1274,
+   "forks": 1275,
    "updated": "2026-12-14T09:26:23Z"
   },
   {
@@ -2496,9 +2490,9 @@
    "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monit…",
    "purpose": "内容运营与矩阵采集",
    "language": "Python",
-   "stars": 5752,
+   "stars": 5756,
    "forks": 1177,
-   "updated": "2026-12-30T03:37:16Z"
+   "updated": "2026-12-30T06:13:00Z"
   },
   {
    "category": "学习",
@@ -2508,8 +2502,8 @@
    "description": "Python - 100天从新手到大师",
    "purpose": "编程与 AI 课程",
    "language": "Jupyter Notebook",
-   "stars": 188255,
-   "forks": 55524,
+   "stars": 188254,
+   "forks": 55523,
    "updated": "2026-07-29T15:18:29Z"
   },
   {
@@ -2522,7 +2516,7 @@
    "language": "TypeScript",
    "stars": 460715,
    "forks": 46901,
-   "updated": "2026-12-30T03:40:42Z"
+   "updated": "2026-12-30T04:57:41Z"
   },
   {
    "category": "学习",
@@ -2544,8 +2538,8 @@
    "description": "12 Weeks, 24 Lessons, AI for All!",
    "purpose": "编程与 AI 课程",
    "language": "Jupyter Notebook",
-   "stars": 72333,
-   "forks": 14195,
+   "stars": 72332,
+   "forks": 14193,
    "updated": "2026-12-23T20:18:22Z"
   },
   {
@@ -2568,8 +2562,8 @@
    "description": "所有小初高、大学PDF教材。",
    "purpose": "教材与知识库",
    "language": "",
-   "stars": 86337,
-   "forks": 19615,
+   "stars": 86339,
+   "forks": 19616,
    "updated": "2026-10-26T07:05:48Z"
   },
   {
@@ -2580,7 +2574,7 @@
    "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
    "purpose": "教材与知识库",
    "language": "Python",
-   "stars": 11684,
+   "stars": 11688,
    "forks": 3130,
    "updated": "2026-12-29T08:10:08Z"
   },
@@ -2592,7 +2586,7 @@
    "description": "Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux",
    "purpose": "教材与知识库",
    "language": "Markdown",
-   "stars": 37456,
+   "stars": 37455,
    "forks": 6574,
    "updated": "2026-12-29T18:29:41Z"
   },
@@ -2652,7 +2646,7 @@
    "description": "An Android application that forwards Bark, Email, Webhook notifications upon receiving SMS messages or phone calls.",
    "purpose": "短信与通知转发",
    "language": "Kotlin",
-   "stars": 633,
+   "stars": 632,
    "forks": 55,
    "updated": "2026-12-28T15:21:38Z"
   },
@@ -2676,7 +2670,7 @@
    "description": "Android real-time display control software",
    "purpose": "电脑互联与投屏",
    "language": "C++",
-   "stars": 33449,
+   "stars": 33451,
    "forks": 3956,
    "updated": "2026-10-15T06:25:19Z"
   },
@@ -2688,7 +2682,7 @@
    "description": "Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.",
    "purpose": "电脑互联与投屏",
    "language": "HTML",
-   "stars": 4371,
+   "stars": 4372,
    "forks": 317,
    "updated": "2026-12-25T15:36:20Z"
   },
@@ -2700,7 +2694,7 @@
    "description": "一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆",
    "purpose": "玩机与开发工具",
    "language": "Java",
-   "stars": 12253,
+   "stars": 12254,
    "forks": 1398,
    "updated": "2026-12-29T06:41:36Z"
   },
@@ -2724,7 +2718,7 @@
    "description": "一款面向安卓开发的多功能玩机工具箱",
    "purpose": "玩机与开发工具",
    "language": "C#",
-   "stars": 2966,
+   "stars": 2973,
    "forks": 266,
    "updated": "2026-11-11T08:47:46Z"
   },
@@ -2736,9 +2730,9 @@
    "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "purpose": "玩机与开发工具",
    "language": "C++",
-   "stars": 23508,
-   "forks": 2597,
-   "updated": "2026-12-30T04:36:17Z"
+   "stars": 23563,
+   "forks": 2604,
+   "updated": "2026-12-30T06:11:16Z"
   },
   {
    "category": "安卓",
@@ -2748,8 +2742,8 @@
    "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
    "purpose": "电视与桌面系统",
    "language": "Kotlin",
-   "stars": 15694,
-   "forks": 1347,
+   "stars": 15701,
+   "forks": 1348,
    "updated": "2026-12-30T03:02:05Z"
   },
   {
@@ -2760,7 +2754,7 @@
    "description": "TVBee 助手 — 纯原生 1.4 MB 极轻 Android TV 装机与远程推送客户端（4 位口令装机 · 6 位码远程推送 · Android 4.4–15+）",
    "purpose": "电视与桌面系统",
    "language": "Kotlin",
-   "stars": 195,
+   "stars": 199,
    "forks": 11,
    "updated": "2026-12-30T02:06:30Z"
   },
@@ -2772,8 +2766,8 @@
    "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)",
    "purpose": "电视与桌面系统",
    "language": "C++",
-   "stars": 1428,
-   "forks": 120,
+   "stars": 1432,
+   "forks": 121,
    "updated": "2026-12-30T03:30:01Z"
   },
   {
@@ -2785,7 +2779,7 @@
    "purpose": "TVBox 与电视端播放",
    "language": "Java",
    "stars": 11307,
-   "forks": 3235,
+   "forks": 3234,
    "updated": "2026-12-23T16:27:07Z"
   },
   {
@@ -2844,7 +2838,7 @@
    "description": "轻量、本地优先的 TVBox 客户端（Flutter 重写自 Win-box）：支持 jar / js / py 三类蜘蛛、网盘取流、磁力 BT、弹幕、外挂字幕、直播 EPG 与 DLNA 投屏",
    "purpose": "TVBox 与电视端播放",
    "language": "Dart",
-   "stars": 392,
+   "stars": 393,
    "forks": 75,
    "updated": "2026-12-30T03:05:38Z"
   },
@@ -2856,7 +2850,7 @@
    "description": "江湖路漫漫 随缘更新",
    "purpose": "TVBox 与电视端播放",
    "language": "TypeScript",
-   "stars": 2061,
+   "stars": 2063,
    "forks": 189,
    "updated": "2026-12-29T08:11:03Z"
   },
@@ -2904,8 +2898,8 @@
    "description": "Browse media content with your own rules on Android TV",
    "purpose": "TVBox 与电视端播放",
    "language": "Java",
-   "stars": 37694,
-   "forks": 2474,
+   "stars": 37697,
+   "forks": 2475,
    "updated": "2026-12-29T23:20:46Z"
   },
   {
@@ -2940,7 +2934,7 @@
    "description": "跨平台桌面端视频资源播放器,免费高颜值.",
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "TypeScript",
-   "stars": 9266,
+   "stars": 9268,
    "forks": 1119,
    "updated": "2026-06-25T14:11:54Z"
   },
@@ -2954,7 +2948,7 @@
    "language": "Dart",
    "stars": 22930,
    "forks": 2022,
-   "updated": "2026-12-29T11:12:10Z"
+   "updated": "2026-12-30T06:08:53Z"
   },
   {
    "category": "影音",
@@ -2964,9 +2958,9 @@
    "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "Go",
-   "stars": 7268,
+   "stars": 7286,
    "forks": 703,
-   "updated": "2026-12-30T03:55:45Z"
+   "updated": "2026-12-30T04:39:39Z"
   },
   {
    "category": "影音",
@@ -2978,7 +2972,7 @@
    "language": "Dart",
    "stars": 470,
    "forks": 61,
-   "updated": "2026-12-30T03:07:53Z"
+   "updated": "2026-12-30T06:04:48Z"
   },
   {
    "category": "影音",
@@ -2988,8 +2982,8 @@
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, …",
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "TypeScript",
-   "stars": 26045,
-   "forks": 2490,
+   "stars": 26065,
+   "forks": 2492,
    "updated": "2026-12-29T12:37:28Z"
   },
   {
@@ -3000,7 +2994,7 @@
    "description": "AnhePlayer 官方宣传下载页",
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "JavaScript",
-   "stars": 185,
+   "stars": 184,
    "forks": 20,
    "updated": "2026-12-30T04:12:07Z"
   },
@@ -3024,7 +3018,7 @@
    "description": "Peach: Local-first video metadata scraper and media manager.",
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "Python",
-   "stars": 16227,
+   "stars": 16226,
    "forks": 1876,
    "updated": "2026-12-28T01:46:41Z"
   },
@@ -3037,7 +3031,7 @@
    "purpose": "桌面/手机影视与聚合客户端",
    "language": "JavaScript",
    "stars": 3873,
-   "forks": 3546,
+   "forks": 3550,
    "updated": "2026-12-26T23:40:46Z"
   },
   {
@@ -3096,9 +3090,9 @@
    "description": "Autoupdate iptv sources",
    "purpose": "IPTV 直播源与工具",
    "language": "TypeScript",
-   "stars": 9126,
-   "forks": 1553,
-   "updated": "2026-12-30T03:43:56Z"
+   "stars": 9125,
+   "forks": 1554,
+   "updated": "2026-12-30T05:48:46Z"
   },
   {
    "category": "影音",
@@ -3145,7 +3139,7 @@
    "purpose": "IPTV 直播源与工具",
    "language": "Python",
    "stars": 26795,
-   "forks": 7943,
+   "forks": 7942,
    "updated": "2026-10-14T01:21:43Z"
   },
   {
@@ -3204,7 +3198,7 @@
    "description": "Unlock the full potential of music: Stream effortlessly with one app!",
    "purpose": "音乐播放器与音源",
    "language": "Dart",
-   "stars": 4634,
+   "stars": 4635,
    "forks": 465,
    "updated": "2026-12-29T18:27:40Z"
   },
@@ -3216,8 +3210,8 @@
    "description": "插件化、定制化、无广告的免费音乐播放器",
    "purpose": "音乐播放器与音源",
    "language": "TypeScript",
-   "stars": 30750,
-   "forks": 2177,
+   "stars": 30756,
+   "forks": 2176,
    "updated": "2026-12-26T14:21:11Z"
   },
   {
@@ -3228,7 +3222,7 @@
    "description": "一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制",
    "purpose": "音乐播放器与音源",
    "language": "TypeScript",
-   "stars": 18573,
+   "stars": 18575,
    "forks": 1537,
    "updated": "2026-12-21T02:01:11Z"
   },
@@ -3264,8 +3258,8 @@
    "description": "洛雪音乐源",
    "purpose": "音乐播放器与音源",
    "language": "JavaScript",
-   "stars": 14123,
-   "forks": 1094,
+   "stars": 14126,
+   "forks": 1093,
    "updated": "2026-12-30T01:21:22Z"
   },
   {
@@ -3276,7 +3270,7 @@
    "description": "MusicFree（Music Free）插件订阅站 / 洛雪 LX 音源 / 澜音 CeruMusic 插件 / Baka V2 Provider 分发站：58 个 MusicFree 插件、55 组澜音双版本插件、58 个 Baka Provider 与洛雪六源合一（官方五源 + 改版汽水源 qs），提供订阅清单、离线包与接入说明。Music Free plugin subscripti…",
    "purpose": "音乐播放器与音源",
    "language": "HTML",
-   "stars": 700,
+   "stars": 703,
    "forks": 73,
    "updated": "2026-12-30T04:32:44Z"
   },
@@ -3288,7 +3282,7 @@
    "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
    "purpose": "音乐播放器与音源",
    "language": "Go",
-   "stars": 7894,
+   "stars": 7893,
    "forks": 747,
    "updated": "2026-12-29T04:23:47Z"
   },
@@ -3312,8 +3306,8 @@
    "description": "A generative speech model for daily dialogue.",
    "purpose": "语音、AI 音频与配音",
    "language": "Python",
-   "stars": 40232,
-   "forks": 4255,
+   "stars": 40231,
+   "forks": 4254,
    "updated": "2026-04-10T16:33:48Z"
   },
   {
@@ -3324,8 +3318,8 @@
    "description": "https://hf.co/hexgrad/Kokoro-82M",
    "purpose": "语音、AI 音频与配音",
    "language": "JavaScript",
-   "stars": 11232,
-   "forks": 1319,
+   "stars": 11238,
+   "forks": 1320,
    "updated": "2025-08-06T22:28:53Z"
   },
   {
@@ -3372,9 +3366,9 @@
    "description": "Translate the video from one language to another and embed dubbing & subtitles.",
    "purpose": "语音、AI 音频与配音",
    "language": "Python",
-   "stars": 20266,
+   "stars": 20269,
    "forks": 2581,
-   "updated": "2026-12-29T18:01:46Z"
+   "updated": "2026-12-30T05:48:51Z"
   },
   {
    "category": "影音",
@@ -3420,9 +3414,9 @@
    "description": "The open-source CapCut alternative (with MCP).",
    "purpose": "视频剪辑与创作",
    "language": "Rust",
-   "stars": 30485,
-   "forks": 3710,
-   "updated": "2026-12-29T15:00:22Z"
+   "stars": 30510,
+   "forks": 3712,
+   "updated": "2026-12-30T05:27:43Z"
   },
   {
    "category": "影音",
@@ -3435,6 +3429,18 @@
    "stars": 716,
    "forks": 119,
    "updated": "2026-12-27T11:14:41Z"
+  },
+  {
+   "category": "影音",
+   "subcategory": "图像处理",
+   "full_name": "EutropicAI/Final2x",
+   "url": "https://github.com/EutropicAI/Final2x",
+   "description": "a cross-platform image super-resolution tool",
+   "purpose": "图像处理",
+   "language": "TypeScript",
+   "stars": 7429,
+   "forks": 531,
+   "updated": "2026-12-23T05:10:44Z"
   },
   {
    "category": "影音",
@@ -3504,8 +3510,8 @@
    "description": "猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension",
    "purpose": "资源嗅探与下载",
    "language": "JavaScript",
-   "stars": 23928,
-   "forks": 2057,
+   "stars": 23929,
+   "forks": 2058,
    "updated": "2026-11-20T13:43:26Z"
   },
   {
@@ -3576,7 +3582,7 @@
    "description": "把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色、中英对照、存储库分组（Chrome、Edge、Firefox、Safari）",
    "purpose": "页面增强与预览",
    "language": "TypeScript",
-   "stars": 3634,
+   "stars": 3640,
    "forks": 221,
    "updated": "2026-12-29T05:35:10Z"
   },
@@ -3612,7 +3618,7 @@
    "description": "Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.",
    "purpose": "工具、资讯与数据导出",
    "language": "Go",
-   "stars": 15152,
+   "stars": 15153,
    "forks": 1868,
    "updated": "2026-12-27T10:44:31Z"
   },
@@ -3624,7 +3630,7 @@
    "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL…",
    "purpose": "工具、资讯与数据导出",
    "language": "TypeScript",
-   "stars": 2668,
+   "stars": 2670,
    "forks": 147,
    "updated": "2026-12-29T12:08:04Z"
   },
@@ -3660,7 +3666,7 @@
    "description": "Easily download and manage single-player game cheats for your convenience",
    "purpose": "游戏修改与加速",
    "language": "C++",
-   "stars": 17680,
+   "stars": 17681,
    "forks": 686,
    "updated": "2026-12-29T20:53:30Z"
   },
@@ -3684,8 +3690,8 @@
    "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
    "purpose": "跨平台游戏移植",
    "language": "Swift",
-   "stars": 11204,
-   "forks": 1314,
+   "stars": 11207,
+   "forks": 1315,
    "updated": "2026-12-29T13:22:51Z"
   },
   {
@@ -3744,8 +3750,8 @@
    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost…",
    "purpose": "生活指南与理财",
    "language": "Python",
-   "stars": 78956,
-   "forks": 60479,
+   "stars": 78959,
+   "forks": 60478,
    "updated": "2026-12-28T16:23:13Z"
   },
   {
@@ -3756,7 +3762,7 @@
    "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
    "purpose": "生活指南与理财",
    "language": "HTML",
-   "stars": 80437,
+   "stars": 80443,
    "forks": 7134,
    "updated": "2026-12-30T03:37:39Z"
   },
@@ -3804,9 +3810,9 @@
    "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
    "purpose": "查询与安全测试",
    "language": "Python",
-   "stars": 42393,
-   "forks": 3535,
-   "updated": "2026-12-30T04:37:53Z"
+   "stars": 42398,
+   "forks": 3534,
+   "updated": "2026-12-30T06:13:28Z"
   },
   {
    "category": "生活",
@@ -3852,8 +3858,8 @@
    "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
    "purpose": "代理客户端与 VPN",
    "language": "C#",
-   "stars": 124081,
-   "forks": 16600,
+   "stars": 124090,
+   "forks": 16601,
    "updated": "2026-12-29T18:44:58Z"
   },
   {
@@ -3888,7 +3894,7 @@
    "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
    "purpose": "代理客户端与 VPN",
    "language": "Dart",
-   "stars": 16884,
+   "stars": 16887,
    "forks": 1410,
    "updated": "2026-12-25T03:17:42Z"
   },
@@ -3924,8 +3930,8 @@
    "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
    "purpose": "代理客户端与 VPN",
    "language": "Rust",
-   "stars": 168841,
-   "forks": 12037,
+   "stars": 168866,
+   "forks": 12040,
    "updated": "2026-12-30T03:24:37Z"
   },
   {
@@ -3936,7 +3942,7 @@
    "description": "🚀 现代化 sing-box 跨平台桌面客户端｜订阅导入・代理模式切换・运行态监控・托盘自动启动｜基于 Tauri 2 + Vue 3 + Rust｜🪟 Windows / 🐧 Linux / 🍎 macOS。A modern cross-platform sing-box GUI client built with Tauri 2 + Vue 3 + Rust, with TUN/syst…",
    "purpose": "代理客户端与 VPN",
    "language": "Rust",
-   "stars": 925,
+   "stars": 926,
    "forks": 76,
    "updated": "2026-12-23T07:19:48Z"
   },
@@ -3960,7 +3966,7 @@
    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
    "purpose": "代理客户端与 VPN",
    "language": "Dart",
-   "stars": 74426,
+   "stars": 74450,
    "forks": 4952,
    "updated": "2026-12-23T07:27:31Z"
   },
@@ -3972,8 +3978,8 @@
    "description": "A V2Ray client for Android, support Xray core and v2fly core",
    "purpose": "代理客户端与 VPN",
    "language": "Kotlin",
-   "stars": 68799,
-   "forks": 9027,
+   "stars": 68807,
+   "forks": 9026,
    "updated": "2026-12-25T02:24:05Z"
   },
   {
@@ -3985,7 +3991,7 @@
    "purpose": "代理面板与服务端",
    "language": "TypeScript",
    "stars": 19092,
-   "forks": 7108,
+   "forks": 7107,
    "updated": "2026-12-30T02:06:48Z"
   },
   {
@@ -3996,7 +4002,7 @@
    "description": "🚀A multiple proxy protocol manage panel application interface",
    "purpose": "代理面板与服务端",
    "language": "PHP",
-   "stars": 5057,
+   "stars": 5058,
    "forks": 1823,
    "updated": "2024-03-19T03:02:35Z"
   },
@@ -4020,7 +4026,7 @@
    "description": "",
    "purpose": "代理面板与服务端",
    "language": "C",
-   "stars": 6970,
+   "stars": 6971,
    "forks": 1144,
    "updated": "2026-11-26T21:41:49Z"
   },
@@ -4056,7 +4062,7 @@
    "description": "GO Simple Tunnel - a simple tunnel written in golang",
    "purpose": "代理面板与服务端",
    "language": "Go",
-   "stars": 8132,
+   "stars": 8133,
    "forks": 878,
    "updated": "2026-12-19T15:02:38Z"
   },
@@ -4068,7 +4074,7 @@
    "description": "OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora",
    "purpose": "代理面板与服务端",
    "language": "Shell",
-   "stars": 20691,
+   "stars": 20692,
    "forks": 5030,
    "updated": "2026-09-22T15:10:28Z"
   },
@@ -4116,9 +4122,9 @@
    "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
    "purpose": "代理面板与服务端",
    "language": "Go",
-   "stars": 52393,
+   "stars": 52398,
    "forks": 13218,
-   "updated": "2026-12-29T23:33:20Z"
+   "updated": "2026-12-30T05:58:42Z"
   },
   {
    "category": "科学上网",
@@ -4190,7 +4196,7 @@
    "language": "JavaScript",
    "stars": 6902,
    "forks": 352,
-   "updated": "2026-12-30T04:32:57Z"
+   "updated": "2026-12-30T05:33:03Z"
   },
   {
    "category": "科学上网",
@@ -4200,7 +4206,7 @@
    "description": "提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。",
    "purpose": "分流规则与去广告",
    "language": "",
-   "stars": 33332,
+   "stars": 33334,
    "forks": 2191,
    "updated": "2026-12-29T23:02:52Z"
   },
@@ -4236,7 +4242,7 @@
    "description": "众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。",
    "purpose": "分流规则与去广告",
    "language": "Adblock Filter List",
-   "stars": 7691,
+   "stars": 7690,
    "forks": 208,
    "updated": "2026-12-29T15:02:42Z"
   },
@@ -4344,8 +4350,8 @@
    "description": "This project is based on the scripting capabilities of several excellent iOS proxy tools (e.g. Surge, Quantumult X)",
    "purpose": "QX/小火箭脚本与配置",
    "language": "JavaScript",
-   "stars": 8433,
-   "forks": 2948,
+   "stars": 8434,
+   "forks": 2949,
    "updated": "2026-08-12T18:06:49Z"
   },
   {
@@ -4368,7 +4374,7 @@
    "description": "墨鱼去广告计划 | QuantumultX 去广告 | 去开屏广告 | 应用净化 | 会员解锁 | 墨鱼配置 | 应用增强 | 网页优化 | 网盘资源 | 模块去广告 | 圈 X 配置 | Shadowrocket配置 | 墨鱼规则 | Clash配置 | 小火箭去广告 | 资源库 | AdBlock | 网页广告 | 不完全指北",
    "purpose": "QX/小火箭脚本与配置",
    "language": "",
-   "stars": 14183,
+   "stars": 14182,
    "forks": 604,
    "updated": "2026-10-31T12:21:33Z"
   },
@@ -4596,7 +4602,7 @@
    "description": "✈️ 白嫖免费机场 / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙",
    "purpose": "免费节点与订阅获取",
    "language": "Python",
-   "stars": 9855,
+   "stars": 9858,
    "forks": 688,
    "updated": "2026-12-30T00:23:27Z"
   },
@@ -4620,7 +4626,7 @@
    "description": "翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子",
    "purpose": "免费节点与订阅获取",
    "language": "",
-   "stars": 44465,
+   "stars": 44467,
    "forks": 5626,
    "updated": "2024-08-20T09:43:55Z"
   },
@@ -4644,8 +4650,8 @@
    "description": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~",
    "purpose": "Cloudflare IP 优选与加速",
    "language": "Go",
-   "stars": 30808,
-   "forks": 5637,
+   "stars": 30809,
+   "forks": 5636,
    "updated": "2026-09-15T05:40:30Z"
   },
   {
@@ -4693,7 +4699,7 @@
    "purpose": "Cloudflare IP 优选与加速",
    "language": "Python",
    "stars": 1631,
-   "forks": 497,
+   "forks": 498,
    "updated": "2026-12-30T04:13:43Z"
   },
   {
@@ -4729,7 +4735,7 @@
    "purpose": "软路由、OpenWrt 与 HomeLab",
    "language": "C",
    "stars": 12221,
-   "forks": 4235,
+   "forks": 4236,
    "updated": "2026-12-30T02:26:30Z"
   },
   {
@@ -4741,7 +4747,7 @@
    "purpose": "软路由、OpenWrt 与 HomeLab",
    "language": "C",
    "stars": 31634,
-   "forks": 18881,
+   "forks": 18880,
    "updated": "2026-12-29T18:48:37Z"
   },
   {
@@ -4824,7 +4830,7 @@
    "description": "翻墙-科学上网",
    "purpose": "教程、图标与其他",
    "language": "Kotlin",
-   "stars": 59638,
+   "stars": 59643,
    "forks": 8911,
    "updated": "2026-12-01T06:56:06Z"
   },
@@ -4884,7 +4890,7 @@
    "description": "A fast, simple & powerful blog framework, powered by Node.js.",
    "purpose": "博客与个人主页",
    "language": "TypeScript",
-   "stars": 41800,
+   "stars": 41801,
    "forks": 76,
    "updated": "2026-12-29T16:41:20Z"
   },
@@ -4969,7 +4975,7 @@
    "purpose": "学习与前端开发",
    "language": "JavaScript",
    "stars": 97374,
-   "forks": 16289,
+   "forks": 16290,
    "updated": "2026-12-23T11:09:53Z"
   },
   {
@@ -4981,7 +4987,7 @@
    "purpose": "文件管理与分享",
    "language": "Go",
    "stars": 29129,
-   "forks": 3949,
+   "forks": 3948,
    "updated": "2026-12-11T02:49:41Z"
   },
   {
@@ -5040,8 +5046,8 @@
    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
    "purpose": "影视与 AI 开发",
    "language": "Python",
-   "stars": 81967,
-   "forks": 10006,
+   "stars": 81966,
+   "forks": 10007,
    "updated": "2026-11-15T15:07:36Z"
   },
   {
@@ -5052,8 +5058,8 @@
    "description": "A collective list of free APIs",
    "purpose": "安全资源与综合工具",
    "language": "Python",
-   "stars": 507185,
-   "forks": 58032,
+   "stars": 507204,
+   "forks": 58033,
    "updated": "2026-12-27T07:32:06Z"
   },
   {
@@ -5100,7 +5106,7 @@
    "description": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
    "purpose": "解密与编码工具",
    "language": "Rust",
-   "stars": 21867,
+   "stars": 21868,
    "forks": 1464,
    "updated": "2026-12-29T22:10:46Z"
   },
@@ -5114,7 +5120,7 @@
    "language": "JavaScript",
    "stars": 20224,
    "forks": 3232,
-   "updated": "2026-12-30T02:51:56Z"
+   "updated": "2026-12-30T06:04:14Z"
   },
   {
    "category": "青龙面板",
@@ -5223,18 +5229,6 @@
    "stars": 733,
    "forks": 155,
    "updated": "2025-11-21T15:27:33Z"
-  },
-  {
-   "category": "未分类",
-   "subcategory": "图像工具",
-   "full_name": "EutropicAI/Final2x",
-   "url": "https://github.com/EutropicAI/Final2x",
-   "description": "a cross-platform image super-resolution tool",
-   "purpose": "图像工具",
-   "language": "",
-   "stars": 7429,
-   "forks": 531,
-   "updated": "2026-12-23T05:10:44Z"
   }
  ]
 }
