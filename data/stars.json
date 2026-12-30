@@ -1,0 +1,5945 @@
+{
+ "fetched_at": "2026-12-30 11:11:01",
+ "total": 396,
+ "items": [
+  {
+   "list": "IOS/MAC",
+   "subcategory": "系统与虚拟机",
+   "full_name": "NSRingo/iRingo",
+   "url": "https://github.com/NSRingo/iRingo",
+   "description": "解锁完整的 Apple功能和集成服务",
+   "purpose": "系统与虚拟机",
+   "language": "",
+   "stars": 10687,
+   "forks": 366,
+   "updated": "2026-03-27T02:03:32Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "系统与虚拟机",
+   "full_name": "utmapp/UTM",
+   "url": "https://github.com/utmapp/UTM",
+   "description": "Virtual machines for iOS and macOS",
+   "purpose": "系统与虚拟机",
+   "language": "Swift",
+   "stars": 37687,
+   "forks": 1963,
+   "updated": "2026-11-18T09:02:56Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "系统与虚拟机",
+   "full_name": "Lakr233/vphone-cli",
+   "url": "https://github.com/Lakr233/vphone-cli",
+   "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+   "purpose": "系统与虚拟机",
+   "language": "Swift",
+   "stars": 17780,
+   "forks": 2081,
+   "updated": "2026-12-29T09:18:50Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "系统与虚拟机",
+   "full_name": "luoxuhai/Alock",
+   "url": "https://github.com/luoxuhai/Alock",
+   "description": "📱 Alock 是一款免费用于隐藏指定 App 的应用。使用 Alock 可以彻底地从 iPhone/iPad 上隐藏指定的 App，隐藏后的 App 在主屏幕、App资料库、搜索、系统设置中均不可见。最大程度保护您的隐私。",
+   "purpose": "系统与虚拟机",
+   "language": "TypeScript",
+   "stars": 613,
+   "forks": 52,
+   "updated": "2023-03-24T11:09:36Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "侧载与 IPA 工具",
+   "full_name": "claration/impactor",
+   "url": "https://github.com/claration/impactor",
+   "description": "Cross-platform & feature rich iOS/iPadOS/tvOS sideloading application. Formerly known as PlumeImpactor.",
+   "purpose": "侧载与 IPA 工具",
+   "language": "Rust",
+   "stars": 4089,
+   "forks": 338,
+   "updated": "2026-11-17T00:49:25Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "侧载与 IPA 工具",
+   "full_name": "noneedtobesad7-sketch/Livebox",
+   "url": "https://github.com/noneedtobesad7-sketch/Livebox",
+   "description": "在 LiveContainer 中管理侧载 App：GitHub 仓库搜索与绑定、商店源、外链收藏，下载 / 更新 / 安装（LiveContainer 或文件级）、归档与快照备份。iOS 17.6+ · arm64 · 未签名 IPA",
+   "purpose": "侧载与 IPA 工具",
+   "language": "Swift",
+   "stars": 27,
+   "forks": "",
+   "updated": "2026-12-19T17:49:25Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "侧载与 IPA 工具",
+   "full_name": "githubdulong/LCUpdateChecker",
+   "url": "https://github.com/githubdulong/LCUpdateChecker",
+   "description": "LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物，SideStore+LiveContainer 备份）",
+   "purpose": "侧载与 IPA 工具",
+   "language": "Objective-C",
+   "stars": 178,
+   "forks": 4,
+   "updated": "2026-12-30T02:45:07Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "侧载与 IPA 工具",
+   "full_name": "sngxpro3/Getipa",
+   "url": "https://github.com/sngxpro3/Getipa",
+   "description": "Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro",
+   "purpose": "侧载与 IPA 工具",
+   "language": "Swift",
+   "stars": 77,
+   "forks": 5,
+   "updated": "2026-12-24T14:54:27Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "侧载与 IPA 工具",
+   "full_name": "Re13orn/IPA-Decrypt",
+   "url": "https://github.com/Re13orn/IPA-Decrypt",
+   "description": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
+   "purpose": "侧载与 IPA 工具",
+   "language": "Go",
+   "stars": 855,
+   "forks": 90,
+   "updated": "2026-12-30T02:30:38Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "阅读与影音",
+   "full_name": "Aidoku/Aidoku",
+   "url": "https://github.com/Aidoku/Aidoku",
+   "description": "Manga reading app for iOS, iPadOS, and macOS",
+   "purpose": "阅读与影音",
+   "language": "Swift",
+   "stars": 4979,
+   "forks": 380,
+   "updated": "2026-12-19T02:29:25Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "阅读与影音",
+   "full_name": "Aminark/legado-ios",
+   "url": "https://github.com/Aminark/legado-ios",
+   "description": "小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legad…",
+   "purpose": "阅读与影音",
+   "language": "Swift",
+   "stars": 562,
+   "forks": 131,
+   "updated": "2026-12-28T02:07:14Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "阅读与影音",
+   "full_name": "jo32/tvbox-silicon",
+   "url": "https://github.com/jo32/tvbox-silicon",
+   "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
+   "purpose": "阅读与影音",
+   "language": "Swift",
+   "stars": 884,
+   "forks": 238,
+   "updated": "2026-12-29T21:27:14Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "软件合集与 TestFlight",
+   "full_name": "pluwen/awesome-testflight-link",
+   "url": "https://github.com/pluwen/awesome-testflight-link",
+   "description": "Collection of Testflight public app link（iOS/iPad OS/macOS/tvOS/visionOS）",
+   "purpose": "软件合集与 TestFlight",
+   "language": "Python",
+   "stars": 5816,
+   "forks": 295,
+   "updated": "2026-12-29T10:51:00Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "软件合集与 TestFlight",
+   "full_name": "jaywcjlove/awesome-mac",
+   "url": "https://github.com/jaywcjlove/awesome-mac",
+   "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+   "purpose": "软件合集与 TestFlight",
+   "language": "Swift",
+   "stars": 122060,
+   "forks": 12079,
+   "updated": "2026-12-29T18:46:14Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "账号、通知与创作",
+   "full_name": "pplulee/appleid_auto",
+   "url": "https://github.com/pplulee/appleid_auto",
+   "description": "基于密保问题，自动解锁Apple ID，自动关闭双重认证，提供前端账号展示，支持多账号",
+   "purpose": "账号、通知与创作",
+   "language": "PHP",
+   "stars": 986,
+   "forks": 174,
+   "updated": "2024-03-13T11:05:13Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "账号、通知与创作",
+   "full_name": "Finb/Bark",
+   "url": "https://github.com/Finb/Bark",
+   "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
+   "purpose": "账号、通知与创作",
+   "language": "Swift",
+   "stars": 9859,
+   "forks": 795,
+   "updated": "2026-12-30T01:40:44Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "IOS/MAC",
+   "subcategory": "账号、通知与创作",
+   "full_name": "robbietilton/Compositor",
+   "url": "https://github.com/robbietilton/Compositor",
+   "description": "The Photoshop alternative for Mac",
+   "purpose": "账号、通知与创作",
+   "language": "Swift",
+   "stars": 19521,
+   "forks": 1941,
+   "updated": "2026-12-29T17:30:39Z",
+   "lists": [
+    "IOS/MAC"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "技能库与技能蒸馏",
+   "full_name": "alchaincyf/nuwa-skill",
+   "url": "https://github.com/alchaincyf/nuwa-skill",
+   "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+   "purpose": "技能库与技能蒸馏",
+   "language": "Python",
+   "stars": 41604,
+   "forks": 5170,
+   "updated": "2026-12-28T09:14:10Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "技能库与技能蒸馏",
+   "full_name": "virgiliojr94/book-to-skill",
+   "url": "https://github.com/virgiliojr94/book-to-skill",
+   "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+   "purpose": "技能库与技能蒸馏",
+   "language": "Python",
+   "stars": 41270,
+   "forks": 4431,
+   "updated": "2026-12-28T13:15:09Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "技能库与技能蒸馏",
+   "full_name": "chennchaoo/cangjie-skill",
+   "url": "https://github.com/chennchaoo/cangjie-skill",
+   "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
+   "purpose": "技能库与技能蒸馏",
+   "language": "Python",
+   "stars": 1,
+   "forks": "",
+   "updated": "2026-09-06T03:27:35Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "技能库与技能蒸馏",
+   "full_name": "anbeime/skill",
+   "url": "https://github.com/anbeime/skill",
+   "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring cur…",
+   "purpose": "技能库与技能蒸馏",
+   "language": "Python",
+   "stars": 10868,
+   "forks": 961,
+   "updated": "2026-12-30T02:11:00Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "短剧与视频创作技能",
+   "full_name": "popopo-99/zy-cinematic-realism",
+   "url": "https://github.com/popopo-99/zy-cinematic-realism",
+   "description": "Turn simple scene ideas into restrained, physically believable cinematic AIGC prompts.",
+   "purpose": "短剧与视频创作技能",
+   "language": "Python",
+   "stars": 759,
+   "forks": 65,
+   "updated": "2026-12-22T10:43:31Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "短剧与视频创作技能",
+   "full_name": "eternityspring/shuohao-skills",
+   "url": "https://github.com/eternityspring/shuohao-skills",
+   "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
+   "purpose": "短剧与视频创作技能",
+   "language": "JavaScript",
+   "stars": 8126,
+   "forks": 1153,
+   "updated": "2026-12-29T13:10:27Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "短剧与视频创作技能",
+   "full_name": "yihui-dev/awesome-opus5-5-videos",
+   "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+   "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+   "purpose": "短剧与视频创作技能",
+   "language": "",
+   "stars": 18287,
+   "forks": 1984,
+   "updated": "2026-12-28T06:50:44Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "短剧与视频创作技能",
+   "full_name": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube …",
+   "purpose": "短剧与视频创作技能",
+   "language": "Python",
+   "stars": 25660,
+   "forks": 3159,
+   "updated": "2026-12-29T20:02:08Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "平台 MCP 与自动化",
+   "full_name": "xpzouying/xiaohongshu-mcp",
+   "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+   "description": "MCP for xiaohongshu.com",
+   "purpose": "平台 MCP 与自动化",
+   "language": "Go",
+   "stars": 18119,
+   "forks": 2647,
+   "updated": "2026-12-28T04:38:58Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "平台 MCP 与自动化",
+   "full_name": "CursorTouch/Windows-MCP",
+   "url": "https://github.com/CursorTouch/Windows-MCP",
+   "description": "MCP Server for Computer Use in Windows",
+   "purpose": "平台 MCP 与自动化",
+   "language": "Python",
+   "stars": 13338,
+   "forks": 1432,
+   "updated": "2026-12-29T18:40:03Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "模型接入与提示词",
+   "full_name": "Ebony-Vinyl/dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上…",
+   "purpose": "模型接入与提示词",
+   "language": "JavaScript",
+   "stars": 103067,
+   "forks": 3031,
+   "updated": "2026-12-29T15:31:24Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "skills",
+   "subcategory": "模型接入与提示词",
+   "full_name": "Amery2010/midjourney-prompt-generator",
+   "url": "https://github.com/Amery2010/midjourney-prompt-generator",
+   "description": "Midjourney prompt generator",
+   "purpose": "模型接入与提示词",
+   "language": "TypeScript",
+   "stars": 189,
+   "forks": 48,
+   "updated": "2025-12-06T15:41:26Z",
+   "lists": [
+    "skills"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "博客主题",
+   "full_name": "jerryc127/hexo-theme-butterfly",
+   "url": "https://github.com/jerryc127/hexo-theme-butterfly",
+   "description": "🦋 A Hexo Theme: Butterfly",
+   "purpose": "博客主题",
+   "language": "JavaScript",
+   "stars": 8373,
+   "forks": 1394,
+   "updated": "2026-11-30T05:01:33Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "域名、访问加速与证书",
+   "full_name": "xingpingcn/enhanced-FaaS-in-China",
+   "url": "https://github.com/xingpingcn/enhanced-FaaS-in-China",
+   "description": "提升部署在cloudflare、vercel或netlify的网页在中国的访问速度和稳定性 cf优选域名 | cf优选ip | cloudflare | vercel | netlify | 加速 | 国内 | 中国 | 境内 | 大陆",
+   "purpose": "域名、访问加速与证书",
+   "language": "Python",
+   "stars": 3163,
+   "forks": 181,
+   "updated": "2026-12-30T03:01:10Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "域名、访问加速与证书",
+   "full_name": "SpatioStu/Puff",
+   "url": "https://github.com/SpatioStu/Puff",
+   "description": "开源、快速、便捷、基于Go的域名抢注监控程序。",
+   "purpose": "域名、访问加速与证书",
+   "language": "Go",
+   "stars": 277,
+   "forks": 26,
+   "updated": "2025-12-29T08:13:05Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "域名、访问加速与证书",
+   "full_name": "certimate-go/certimate",
+   "url": "https://github.com/certimate-go/certimate",
+   "description": "An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring visually. 完全开源免费的自托管 SSL 证书 ACME 工具，申请、部署、续期、监控全流程自动化可视化，支持…",
+   "purpose": "域名、访问加速与证书",
+   "language": "Go",
+   "stars": 9561,
+   "forks": 944,
+   "updated": "2026-12-30T02:35:35Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "网站检测与数据提取",
+   "full_name": "lissy93/web-check",
+   "url": "https://github.com/lissy93/web-check",
+   "description": "🕵️‍♂️ All-in-one OSINT tool for analysing any website",
+   "purpose": "网站检测与数据提取",
+   "language": "TypeScript",
+   "stars": 35959,
+   "forks": 3017,
+   "updated": "2026-12-28T00:05:03Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "网站检测与数据提取",
+   "full_name": "jason5ng32/MyIP",
+   "url": "https://github.com/jason5ng32/MyIP",
+   "description": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, gl…",
+   "purpose": "网站检测与数据提取",
+   "language": "JavaScript",
+   "stars": 12660,
+   "forks": 1319,
+   "updated": "2026-12-30T01:47:42Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "网站检测与数据提取",
+   "full_name": "getmaxun/maxun",
+   "url": "https://github.com/getmaxun/maxun",
+   "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
+   "purpose": "网站检测与数据提取",
+   "language": "TypeScript",
+   "stars": 18701,
+   "forks": 1621,
+   "updated": "2026-12-29T03:11:03Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "服务器运维与 SSH",
+   "full_name": "lollipopkit/ServerBox",
+   "url": "https://github.com/lollipopkit/ServerBox",
+   "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
+   "purpose": "服务器运维与 SSH",
+   "language": "Dart",
+   "stars": 9494,
+   "forks": 630,
+   "updated": "2026-12-29T17:13:02Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Web应用",
+   "subcategory": "服务器运维与 SSH",
+   "full_name": "TooonyChen/finallyshell",
+   "url": "https://github.com/TooonyChen/finallyshell",
+   "description": "类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and mygo UI",
+   "purpose": "服务器运维与 SSH",
+   "language": "Go",
+   "stars": 929,
+   "forks": 144,
+   "updated": "2026-12-28T15:26:26Z",
+   "lists": [
+    "Web应用"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "hellzerg/optimizer",
+   "url": "https://github.com/hellzerg/optimizer",
+   "description": "The finest Windows Optimizer",
+   "purpose": "系统优化与清理",
+   "language": "C#",
+   "stars": 19146,
+   "forks": 1260,
+   "updated": "2026-12-29T19:19:35Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "henrypp/memreduct",
+   "url": "https://github.com/henrypp/memreduct",
+   "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+   "purpose": "系统优化与清理",
+   "language": "C",
+   "stars": 11986,
+   "forks": 672,
+   "updated": "2026-12-28T18:23:16Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "qarmin/czkawka",
+   "url": "https://github.com/qarmin/czkawka",
+   "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+   "purpose": "系统优化与清理",
+   "language": "Rust",
+   "stars": 36835,
+   "forks": 1346,
+   "updated": "2026-12-29T22:44:38Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "BCUninstaller/Bulk-Crap-Uninstaller",
+   "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller",
+   "description": "Remove large amounts of unwanted applications quickly.",
+   "purpose": "系统优化与清理",
+   "language": "C#",
+   "stars": 23791,
+   "forks": 1033,
+   "updated": "2026-09-07T23:26:21Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "cccyd2003-qwq/pinkbin",
+   "url": "https://github.com/cccyd2003-qwq/pinkbin",
+   "description": "扫盘 · 看懂 · 删除。磁盘扫描+清理Agent（Tauri 2 + React + Rust）",
+   "purpose": "系统优化与清理",
+   "language": "TypeScript",
+   "stars": 1445,
+   "forks": 66,
+   "updated": "2026-07-14T15:34:49Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "Chuyu-Team/Dism-Multi-language",
+   "url": "https://github.com/Chuyu-Team/Dism-Multi-language",
+   "description": "Dism++ Multi-language Support & BUG Report",
+   "purpose": "系统优化与清理",
+   "language": "HTML",
+   "stars": 21016,
+   "forks": 1253,
+   "updated": "2026-10-09T08:19:25Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "系统优化与清理",
+   "full_name": "Devolutions/UniGetUI",
+   "url": "https://github.com/Devolutions/UniGetUI",
+   "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+   "purpose": "系统优化与清理",
+   "language": "C#",
+   "stars": 28228,
+   "forks": 1052,
+   "updated": "2026-12-22T11:46:26Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "激活、补丁与 Office 工具",
+   "full_name": "TGSAN/CMWTAT_Digital_Edition",
+   "url": "https://github.com/TGSAN/CMWTAT_Digital_Edition",
+   "description": "CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！",
+   "purpose": "激活、补丁与 Office 工具",
+   "language": "C#",
+   "stars": 19903,
+   "forks": 2213,
+   "updated": "2026-09-20T09:33:36Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "激活、补丁与 Office 工具",
+   "full_name": "OdysseusYuan/LKY_OfficeTools",
+   "url": "https://github.com/OdysseusYuan/LKY_OfficeTools",
+   "description": "一键自动化 下载、安装、激活 Office 的利器。",
+   "purpose": "激活、补丁与 Office 工具",
+   "language": "C#",
+   "stars": 13191,
+   "forks": 1261,
+   "updated": "2024-02-22T20:49:45Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "激活、补丁与 Office 工具",
+   "full_name": "bitcookies/winrar-keygen",
+   "url": "https://github.com/bitcookies/winrar-keygen",
+   "description": "Principle of WinRAR key generation.",
+   "purpose": "激活、补丁与 Office 工具",
+   "language": "C++",
+   "stars": 2532,
+   "forks": 3184,
+   "updated": "2026-12-03T02:58:08Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "激活、补丁与 Office 工具",
+   "full_name": "angusdevgo/IDM_Pro_Tool",
+   "url": "https://github.com/angusdevgo/IDM_Pro_Tool",
+   "description": "Activation & Lifecycle State Maintenance Toolkit",
+   "purpose": "激活、补丁与 Office 工具",
+   "language": "C#",
+   "stars": 2845,
+   "forks": 628,
+   "updated": "2026-12-22T14:04:54Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "激活、补丁与 Office 工具",
+   "full_name": "huiyadanli/RevokeMsgPatcher",
+   "url": "https://github.com/huiyadanli/RevokeMsgPatcher",
+   "description": "A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
+   "purpose": "激活、补丁与 Office 工具",
+   "language": "C#",
+   "stars": 39832,
+   "forks": 4149,
+   "updated": "2026-11-17T06:18:04Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "kingToolbox/WindTerm",
+   "url": "https://github.com/kingToolbox/WindTerm",
+   "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.",
+   "purpose": "远程控制、终端与网络",
+   "language": "C",
+   "stars": 32956,
+   "forks": 2532,
+   "updated": "2025-03-11T19:12:09Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "rustdesk/rustdesk",
+   "url": "https://github.com/rustdesk/rustdesk",
+   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "purpose": "远程控制、终端与网络",
+   "language": "Rust",
+   "stars": 138475,
+   "forks": 22907,
+   "updated": "2026-12-29T15:54:13Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "tailscale/tailscale",
+   "url": "https://github.com/tailscale/tailscale",
+   "description": "The easiest, most secure way to use WireGuard and 2FA.",
+   "purpose": "远程控制、终端与网络",
+   "language": "Go",
+   "stars": 42019,
+   "forks": 3797,
+   "updated": "2026-12-28T15:01:59Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "quasar/Quasar",
+   "url": "https://github.com/quasar/Quasar",
+   "description": "Remote Administration Tool for Windows",
+   "purpose": "远程控制、终端与网络",
+   "language": "C#",
+   "stars": 9913,
+   "forks": 2660,
+   "updated": "2024-02-29T06:37:37Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "RayrenSX/iPhoneMirror",
+   "url": "https://github.com/RayrenSX/iPhoneMirror",
+   "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
+   "purpose": "远程控制、终端与网络",
+   "language": "C#",
+   "stars": 2927,
+   "forks": 229,
+   "updated": "2026-12-29T15:05:48Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "YukiCoco/ToMoon",
+   "url": "https://github.com/YukiCoco/ToMoon",
+   "description": "基于 SteamOS 定制的网络工具，自动配置 TUN 模式加速游戏，网络代理。",
+   "purpose": "远程控制、终端与网络",
+   "language": "Rust",
+   "stars": 1392,
+   "forks": 57,
+   "updated": "2025-03-17T13:53:43Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "远程控制、终端与网络",
+   "full_name": "pdone/FreeControl",
+   "url": "https://github.com/pdone/FreeControl",
+   "description": "在PC上控制Android设备",
+   "purpose": "远程控制、终端与网络",
+   "language": "Rust",
+   "stars": 2802,
+   "forks": 300,
+   "updated": "2026-12-23T01:25:14Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文件、剪贴板与传输",
+   "full_name": "localsend/localsend",
+   "url": "https://github.com/localsend/localsend",
+   "description": "An open-source cross-platform alternative to AirDrop",
+   "purpose": "文件、剪贴板与传输",
+   "language": "Dart",
+   "stars": 107245,
+   "forks": 6326,
+   "updated": "2026-12-25T20:56:49Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文件、剪贴板与传输",
+   "full_name": "YanxinTang/clipboard-online",
+   "url": "https://github.com/YanxinTang/clipboard-online",
+   "description": "Share content between 💻Windows and 📱iOS",
+   "purpose": "文件、剪贴板与传输",
+   "language": "Go",
+   "stars": 789,
+   "forks": 86,
+   "updated": "2022-09-06T03:13:39Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文件、剪贴板与传输",
+   "full_name": "llaoj/gcopy",
+   "url": "https://github.com/llaoj/gcopy",
+   "description": "A clipboard synchronization service for different devices that can synchronize text, screenshots, and files.",
+   "purpose": "文件、剪贴板与传输",
+   "language": "TypeScript",
+   "stars": 740,
+   "forks": 49,
+   "updated": "2026-12-15T04:23:36Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文件、剪贴板与传输",
+   "full_name": "M2Team/NanaZip",
+   "url": "https://github.com/M2Team/NanaZip",
+   "description": "The 7-Zip derivative intended for the modern Windows experience",
+   "purpose": "文件、剪贴板与传输",
+   "language": "C++",
+   "stars": 17213,
+   "forks": 461,
+   "updated": "2026-12-19T12:13:46Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文件、剪贴板与传输",
+   "full_name": "Koimsurai/Arke",
+   "url": "https://github.com/Koimsurai/Arke",
+   "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "purpose": "文件、剪贴板与传输",
+   "language": "Rust",
+   "stars": 31541,
+   "forks": 1215,
+   "updated": "2026-12-29T14:45:33Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "microsoft/PowerToys",
+   "url": "https://github.com/microsoft/PowerToys",
+   "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+   "purpose": "桌面美化与效率工具",
+   "language": "C",
+   "stars": 143239,
+   "forks": 8811,
+   "updated": "2026-12-30T02:16:58Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "fanchenio/DawnLauncher",
+   "url": "https://github.com/fanchenio/DawnLauncher",
+   "description": "Windows快捷启动工具，帮助您整理杂乱无章的桌面，分门别类管理您的桌面快捷方式，让您的桌面保持干净整洁。",
+   "purpose": "桌面美化与效率工具",
+   "language": "TypeScript",
+   "stars": 907,
+   "forks": 60,
+   "updated": "2026-03-08T02:31:56Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "amnweb/yasb",
+   "url": "https://github.com/amnweb/yasb",
+   "description": "A highly configurable Windows status bar written in Python.",
+   "purpose": "桌面美化与效率工具",
+   "language": "Python",
+   "stars": 5998,
+   "forks": 263,
+   "updated": "2026-12-29T12:38:03Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "ANYNC/TaskbarLyrics",
+   "url": "https://github.com/ANYNC/TaskbarLyrics",
+   "description": "Windows 任务栏歌词工具",
+   "purpose": "桌面美化与效率工具",
+   "language": "C#",
+   "stars": 900,
+   "forks": 35,
+   "updated": "2026-12-29T09:54:36Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "HloongDev/Lumedesktop",
+   "url": "https://github.com/HloongDev/Lumedesktop",
+   "description": "Lume Windows 桌面美化客户端源码（AGPL-3.0）。个性化材质目前仅支持 Windows 11 25H2 之后的版本。",
+   "purpose": "桌面美化与效率工具",
+   "language": "C++",
+   "stars": 3120,
+   "forks": 229,
+   "updated": "2026-12-29T07:34:38Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "Mark-shuai/lume-dock-windows",
+   "url": "https://github.com/Mark-shuai/lume-dock-windows",
+   "description": "Windows 11 的桌面程序坞：整理快捷方式、搜索应用，并提供可调节外观与自动隐藏。Electron 项目，当前版本 0.12.12。",
+   "purpose": "桌面美化与效率工具",
+   "language": "JavaScript",
+   "stars": 54,
+   "forks": 3,
+   "updated": "2026-12-29T11:42:54Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "jedzqer/Tilefold",
+   "url": "https://github.com/jedzqer/Tilefold",
+   "description": "🪟 Bring smartphone-style large folders to your Windows 11 desktop. Organize icons, launch apps with one click, and customize your workspace. Free & open source. | 把手机上的大文件夹搬到 Windows 11 桌面，支持半透明分组、…",
+   "purpose": "桌面美化与效率工具",
+   "language": "C++",
+   "stars": 9,
+   "forks": "",
+   "updated": "2026-12-29T08:56:26Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "WUY165/monlight",
+   "url": "https://github.com/WUY165/monlight",
+   "description": "✨ 1.6 MB 3D optical stardust & procedural mouse effects studio for Windows (192 effects · zero asset bloat · 120fps · Smart Office Focus Shield)",
+   "purpose": "桌面美化与效率工具",
+   "language": "TypeScript",
+   "stars": 9,
+   "forks": "",
+   "updated": "2026-12-08T05:50:04Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "7wdn/7paws",
+   "url": "https://github.com/7wdn/7paws",
+   "description": "Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+   "purpose": "桌面美化与效率工具",
+   "language": "Rust",
+   "stars": 314,
+   "forks": 48,
+   "updated": "2026-12-18T04:41:26Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "Class-Widgets/Class-Widgets",
+   "url": "https://github.com/Class-Widgets/Class-Widgets",
+   "description": "请转用 Class Widgets 2，谢谢。",
+   "purpose": "桌面美化与效率工具",
+   "language": "Python",
+   "stars": 759,
+   "forks": 84,
+   "updated": "2026-03-23T13:30:34Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "mulaRahul/keyviz",
+   "url": "https://github.com/mulaRahul/keyviz",
+   "description": "Keyviz is a free and open-source tool to visualize your keystrokes ⌨️ and 🖱️ mouse actions in real-time.",
+   "purpose": "桌面美化与效率工具",
+   "language": "TypeScript",
+   "stars": 9877,
+   "forks": 393,
+   "updated": "2026-12-04T11:27:30Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "univrsal/input-overlay",
+   "url": "https://github.com/univrsal/input-overlay",
+   "description": "Show keyboard, gamepad and mouse input on stream",
+   "purpose": "桌面美化与效率工具",
+   "language": "C++",
+   "stars": 4382,
+   "forks": 326,
+   "updated": "2026-12-21T11:51:24Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "桌面美化与效率工具",
+   "full_name": "mgth/LittleBigMouse",
+   "url": "https://github.com/mgth/LittleBigMouse",
+   "description": "DPI Aware mouse move across screens",
+   "purpose": "桌面美化与效率工具",
+   "language": "C#",
+   "stars": 6839,
+   "forks": 298,
+   "updated": "2026-12-28T20:14:06Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "MustardChef/WSABuilds",
+   "url": "https://github.com/MustardChef/WSABuilds",
+   "description": "Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with Google Play Store (MindTheGapps) and/or Magisk or KernelSU (root solutions) built in.",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "Python",
+   "stars": 19485,
+   "forks": 2523,
+   "updated": "2026-09-15T11:08:14Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "alesimula/wsa_pacman",
+   "url": "https://github.com/alesimula/wsa_pacman",
+   "description": "A GUI package manager and package installer for Windows Subsystem for Android (WSA)",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "Dart",
+   "stars": 4210,
+   "forks": 858,
+   "updated": "2026-10-28T18:04:22Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "LSPosed/MagiskOnWSALocal",
+   "url": "https://github.com/LSPosed/MagiskOnWSALocal",
+   "description": "Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "Shell",
+   "stars": 10622,
+   "forks": 25154,
+   "updated": "2025-09-20T14:21:41Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "RoutineMiku/apkstart",
+   "url": "https://github.com/RoutineMiku/apkstart",
+   "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "JavaScript",
+   "stars": 14043,
+   "forks": 1284,
+   "updated": "2026-12-15T13:58:48Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "Nwflower/Reims-Go",
+   "url": "https://github.com/Nwflower/Reims-Go",
+   "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "Go",
+   "stars": 5921,
+   "forks": 476,
+   "updated": "2026-12-26T19:57:24Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "安卓子系统与 macOS 虚拟机",
+   "full_name": "steelbrain/reims-vgpu",
+   "url": "https://github.com/steelbrain/reims-vgpu",
+   "description": "reims-vgpu is a virtual GPU for macOS guests",
+   "purpose": "安卓子系统与 macOS 虚拟机",
+   "language": "Rust",
+   "stars": 1481,
+   "forks": 211,
+   "updated": "2026-12-30T03:04:52Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "Sanster/IOPaint",
+   "url": "https://github.com/Sanster/IOPaint",
+   "description": "Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "Python",
+   "stars": 23271,
+   "forks": 2592,
+   "updated": "2025-04-29T02:13:17Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "HandBrake/HandBrake",
+   "url": "https://github.com/HandBrake/HandBrake",
+   "description": "HandBrake's development repository",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "C",
+   "stars": 25652,
+   "forks": 1814,
+   "updated": "2026-12-29T23:56:17Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "whotto/Video_note_generator",
+   "url": "https://github.com/whotto/Video_note_generator",
+   "description": "一键将视频转换为优质小红书笔记，自动优化内容和配图",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "Python",
+   "stars": 1852,
+   "forks": 226,
+   "updated": "2025-10-30T04:21:09Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "Mararsh/MyBox",
+   "url": "https://github.com/Mararsh/MyBox",
+   "description": "Easy tools of document, image, file, network, data, color, and media.",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "Java",
+   "stars": 147,
+   "forks": 25,
+   "updated": "2026-12-08T04:03:57Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "KnifeLemon/Filee",
+   "url": "https://github.com/KnifeLemon/Filee",
+   "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "C#",
+   "stars": 40900,
+   "forks": 2321,
+   "updated": "2026-12-29T23:02:36Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "Zeal-L/BiliBili-Manga-Downloader",
+   "url": "https://github.com/Zeal-L/BiliBili-Manga-Downloader",
+   "description": "一个好用的哔哩哔哩漫画下载器，拥有图形界面，支持关键词搜索漫画和二维码登入，黑科技下载未解锁章节，多线程下载，多种保存格式，本地漫画管理，一键检查更新！",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "Python",
+   "stars": 1231,
+   "forks": 50,
+   "updated": "2025-07-23T16:06:05Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "文档、媒体与 AI 工具",
+   "full_name": "ZihangDong/toolknit-desktop",
+   "url": "https://github.com/ZihangDong/toolknit-desktop",
+   "description": "多功能工具箱 · 桌面端开源版 | 音视频/图片/PDF/AI 一站式处理",
+   "purpose": "文档、媒体与 AI 工具",
+   "language": "JavaScript",
+   "stars": 3204,
+   "forks": 257,
+   "updated": "2026-12-23T16:47:19Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "自动化与其他实用工具",
+   "full_name": "kee-org/keepassrpc",
+   "url": "https://github.com/kee-org/keepassrpc",
+   "description": "The KeePassRPC plugin that needs to be installed inside KeePass in order for Kee to be able to connect your browser to your passwords",
+   "purpose": "自动化与其他实用工具",
+   "language": "C#",
+   "stars": 697,
+   "forks": 48,
+   "updated": "2026-12-17T21:48:10Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "自动化与其他实用工具",
+   "full_name": "NaiboWang/EasySpider",
+   "url": "https://github.com/NaiboWang/EasySpider",
+   "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+   "purpose": "自动化与其他实用工具",
+   "language": "JavaScript",
+   "stars": 44873,
+   "forks": 5389,
+   "updated": "2026-12-21T16:43:57Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "Win系统",
+   "subcategory": "自动化与其他实用工具",
+   "full_name": "tw93/Pake",
+   "url": "https://github.com/tw93/Pake",
+   "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
+   "purpose": "自动化与其他实用工具",
+   "language": "Rust",
+   "stars": 64865,
+   "forks": 13199,
+   "updated": "2026-12-29T21:04:02Z",
+   "lists": [
+    "Win系统"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "电子书阅读器",
+   "full_name": "gedoor/legado",
+   "url": "https://github.com/gedoor/legado",
+   "description": "Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。",
+   "purpose": "电子书阅读器",
+   "language": "Kotlin",
+   "stars": 47477,
+   "forks": 5650,
+   "updated": "2026-05-27T08:41:54Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "电子书阅读器",
+   "full_name": "shiyi-0x7f/OlibTauri",
+   "url": "https://github.com/shiyi-0x7f/OlibTauri",
+   "description": "O-lib is a free and open-source software application for PC",
+   "purpose": "电子书阅读器",
+   "language": "TypeScript",
+   "stars": 3954,
+   "forks": 303,
+   "updated": "2026-11-25T13:35:13Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "电子书阅读器",
+   "full_name": "koodo-reader/koodo-reader",
+   "url": "https://github.com/koodo-reader/koodo-reader",
+   "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
+   "purpose": "电子书阅读器",
+   "language": "JavaScript",
+   "stars": 29331,
+   "forks": 2194,
+   "updated": "2026-12-30T02:44:55Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "书源与电子书资源",
+   "full_name": "deweizhu/bookget",
+   "url": "https://github.com/deweizhu/bookget",
+   "description": "bookget 数字古籍图书下载工具。",
+   "purpose": "书源与电子书资源",
+   "language": "Go",
+   "stars": 1847,
+   "forks": 278,
+   "updated": "2026-11-30T07:58:00Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "书源与电子书资源",
+   "full_name": "zqzess/MyWebStorage",
+   "url": "https://github.com/zqzess/MyWebStorage",
+   "description": "整合网络上现有的香色闺阁源，爬虫每周自动更新书源",
+   "purpose": "书源与电子书资源",
+   "language": "HTML",
+   "stars": 812,
+   "forks": 29,
+   "updated": "2026-12-28T05:48:19Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "书源与电子书资源",
+   "full_name": "aoaostar/legado",
+   "url": "https://github.com/aoaostar/legado",
+   "description": "阅读APP书源",
+   "purpose": "书源与电子书资源",
+   "language": "HTML",
+   "stars": 8997,
+   "forks": 381,
+   "updated": "2026-12-29T05:22:59Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "书源与电子书资源",
+   "full_name": "heartleo/zlib",
+   "url": "https://github.com/heartleo/zlib",
+   "description": "A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.",
+   "purpose": "书源与电子书资源",
+   "language": "Go",
+   "stars": 7272,
+   "forks": 635,
+   "updated": "2026-12-30T03:03:06Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "格式转换、文档与 OCR",
+   "full_name": "ystyle/kaf-cli",
+   "url": "https://github.com/ystyle/kaf-cli",
+   "description": "把txt文本转成epub和mobi电子书的命令行工具(原TmdTextEpub)",
+   "purpose": "格式转换、文档与 OCR",
+   "language": "Go",
+   "stars": 1050,
+   "forks": 75,
+   "updated": "2026-07-03T03:05:18Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "格式转换、文档与 OCR",
+   "full_name": "docsifyjs/docsify",
+   "url": "https://github.com/docsifyjs/docsify",
+   "description": "🃏 A magical documentation site generator.",
+   "purpose": "格式转换、文档与 OCR",
+   "language": "JavaScript",
+   "stars": 31628,
+   "forks": 5773,
+   "updated": "2026-12-30T03:04:41Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "格式转换、文档与 OCR",
+   "full_name": "wanglin2/mind-map",
+   "url": "https://github.com/wanglin2/mind-map",
+   "description": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
+   "purpose": "格式转换、文档与 OCR",
+   "language": "JavaScript",
+   "stars": 13348,
+   "forks": 1719,
+   "updated": "2026-11-25T11:42:29Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "格式转换、文档与 OCR",
+   "full_name": "datalab-to/indra",
+   "url": "https://github.com/datalab-to/indra",
+   "description": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
+   "purpose": "格式转换、文档与 OCR",
+   "language": "Python",
+   "stars": 2222,
+   "forks": 225,
+   "updated": "2026-12-28T19:49:54Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "翻译与 OCR",
+   "full_name": "PDFMathTranslate/PDFMathTranslate",
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "description": "[EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero",
+   "purpose": "翻译与 OCR",
+   "language": "Python",
+   "stars": 39333,
+   "forks": 3532,
+   "updated": "2026-12-30T01:49:44Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "翻译与 OCR",
+   "full_name": "STranslate/STranslate",
+   "url": "https://github.com/STranslate/STranslate",
+   "description": "A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具",
+   "purpose": "翻译与 OCR",
+   "language": "C#",
+   "stars": 9049,
+   "forks": 495,
+   "updated": "2026-12-29T08:53:04Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "翻译与 OCR",
+   "full_name": "pot-app/pot-desktop",
+   "url": "https://github.com/pot-app/pot-desktop",
+   "description": "🌈一个跨平台的划词翻译和OCR软件 | A cross-platform software for text translation and recognition.",
+   "purpose": "翻译与 OCR",
+   "language": "JavaScript",
+   "stars": 19258,
+   "forks": 1138,
+   "updated": "2026-07-04T11:01:27Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "翻译与 OCR",
+   "full_name": "zzhlunark/bili-translate-proxy",
+   "url": "https://github.com/zzhlunark/bili-translate-proxy",
+   "description": "零依赖本地代理，把B站Index-Translate免费翻译API包装成OpenAI兼容接口",
+   "purpose": "翻译与 OCR",
+   "language": "Rust",
+   "stars": 74,
+   "forks": 7,
+   "updated": "2026-12-27T13:08:36Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "AI 写作与开发库",
+   "full_name": "huggingface/transformers.js",
+   "url": "https://github.com/huggingface/transformers.js",
+   "description": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
+   "purpose": "AI 写作与开发库",
+   "language": "JavaScript",
+   "stars": 16543,
+   "forks": 1275,
+   "updated": "2026-12-28T17:59:13Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "书文译",
+   "subcategory": "AI 写作与开发库",
+   "full_name": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+   "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+   "description": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured p…",
+   "purpose": "AI 写作与开发库",
+   "language": "TypeScript",
+   "stars": 3949,
+   "forks": 720,
+   "updated": "2026-12-29T18:05:10Z",
+   "lists": [
+    "书文译"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "对话与写作助手",
+   "full_name": "yilujian/easy-writing",
+   "url": "https://github.com/yilujian/easy-writing",
+   "description": "易创：纯本地、开源的 AI 网文写作桌面软件，支持小说创作、AI 辅助写作、BYOK 与自定义提示词。",
+   "purpose": "对话与写作助手",
+   "language": "Vue",
+   "stars": 1078,
+   "forks": 190,
+   "updated": "2026-12-23T08:20:23Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "对话与写作助手",
+   "full_name": "cs-lazy-tools/ChatGPT-On-CS",
+   "url": "https://github.com/cs-lazy-tools/ChatGPT-On-CS",
+   "description": "拼多多、千牛、抖店 AI 客服机器人：自动回复客户咨询、商品答疑、售后申诉处理，支持微信、小红书、京东、抖音、B站、微博等多平台统一接待；可接入 DeepSeek / 通义千问 等大模型，支持自有知识库定制。",
+   "purpose": "对话与写作助手",
+   "language": "TypeScript",
+   "stars": 4748,
+   "forks": 602,
+   "updated": "2026-10-10T04:17:31Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "对话与写作助手",
+   "full_name": "ChatGPTNextWeb/NextChat",
+   "url": "https://github.com/ChatGPTNextWeb/NextChat",
+   "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, ma…",
+   "purpose": "对话与写作助手",
+   "language": "TypeScript",
+   "stars": 88968,
+   "forks": 58053,
+   "updated": "2026-12-28T09:41:14Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "对话与写作助手",
+   "full_name": "akl7777777/ShellGPT",
+   "url": "https://github.com/akl7777777/ShellGPT",
+   "description": "**ShellGPT is a free chatgpt client, now Supported online search.no need for a key, no need to log in.Multi-node automatic speed measurement switch,Long text translation with no word limit, AI grap…",
+   "purpose": "对话与写作助手",
+   "language": "JavaScript",
+   "stars": 2007,
+   "forks": 233,
+   "updated": "2025-06-13T01:17:33Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "Hammer1/cozeworkflows",
+   "url": "https://github.com/Hammer1/cozeworkflows",
+   "description": "coze 的200+工作流合集汇总，一直更新",
+   "purpose": "Agent 与工作流",
+   "language": "",
+   "stars": 5548,
+   "forks": 1986,
+   "updated": "2025-07-27T11:12:12Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "langgenius/dify",
+   "url": "https://github.com/langgenius/dify",
+   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without …",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 163960,
+   "forks": 26057,
+   "updated": "2026-12-30T02:51:11Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "zhayujie/CowAgent",
+   "url": "https://github.com/zhayujie/CowAgent",
+   "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-…",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 48589,
+   "forks": 10526,
+   "updated": "2026-12-30T03:06:03Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "Significant-Gravitas/AutoGPT",
+   "url": "https://github.com/Significant-Gravitas/AutoGPT",
+   "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 188820,
+   "forks": 45754,
+   "updated": "2026-12-30T03:08:52Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "yetone/magpie",
+   "url": "https://github.com/yetone/magpie",
+   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+   "purpose": "Agent 与工作流",
+   "language": "Go",
+   "stars": 53427,
+   "forks": 5131,
+   "updated": "2026-12-30T03:07:44Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "purpose": "Agent 与工作流",
+   "language": "JavaScript",
+   "stars": 10014,
+   "forks": 1000,
+   "updated": "2026-12-29T02:51:49Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "description": "The agent that grows with you",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 277587,
+   "forks": 63837,
+   "updated": "2026-12-30T03:06:24Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "Anil-matcha/open-skydive",
+   "url": "https://github.com/Anil-matcha/open-skydive",
+   "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 5039,
+   "forks": 801,
+   "updated": "2026-12-27T19:41:33Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "Agent 与工作流",
+   "full_name": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns",
+   "purpose": "Agent 与工作流",
+   "language": "Python",
+   "stars": 77131,
+   "forks": 9332,
+   "updated": "2026-12-30T01:55:32Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "本地推理与模型",
+   "full_name": "MoonshotAI/Kimi-Audio",
+   "url": "https://github.com/MoonshotAI/Kimi-Audio",
+   "description": "Kimi-Audio, an open-source audio foundation model excelling in audio understanding, generation, and conversation",
+   "purpose": "本地推理与模型",
+   "language": "Python",
+   "stars": 4756,
+   "forks": 381,
+   "updated": "2025-06-21T15:30:28Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "本地推理与模型",
+   "full_name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+   "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+   "description": "Easily train a good VC model with voice data <= 10 mins!",
+   "purpose": "本地推理与模型",
+   "language": "Python",
+   "stars": 39859,
+   "forks": 5411,
+   "updated": "2026-12-28T04:14:57Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "本地推理与模型",
+   "full_name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "purpose": "本地推理与模型",
+   "language": "C++",
+   "stars": 71556,
+   "forks": 8021,
+   "updated": "2026-12-29T20:57:27Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "本地推理与模型",
+   "full_name": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "purpose": "本地推理与模型",
+   "language": "Rust",
+   "stars": 26121,
+   "forks": 2232,
+   "updated": "2026-12-29T20:05:35Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "yawiii/ComfyUI-Prompt-Assistant",
+   "url": "https://github.com/yawiii/ComfyUI-Prompt-Assistant",
+   "description": "提示词小助手可以一键调用智谱、硅基流动、gemini、本地ollama、百度等大语言模型服务，实现提示词翻译、润色扩写、图片反推。支持提示词预设实现一键插入、历史提示词查找等功能。是一个全能型提示词插件。The Prompt Assistant enables one-click access to LLMs/VLMs for prompt translation, expansion, a…",
+   "purpose": "生成、提示词与技能",
+   "language": "JavaScript",
+   "stars": 2643,
+   "forks": 153,
+   "updated": "2026-12-03T15:11:58Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "AIMixer/ComfyUI_MiniMaxH3_Director",
+   "url": "https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director",
+   "description": "Multi-segment MiniMax H3 Director for official ComfyUI MiniMax-H3",
+   "purpose": "生成、提示词与技能",
+   "language": "JavaScript",
+   "stars": 3212,
+   "forks": 389,
+   "updated": "2026-12-14T07:26:43Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "bleedline/aimoneyhunter",
+   "url": "https://github.com/bleedline/aimoneyhunter",
+   "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English versi…",
+   "purpose": "生成、提示词与技能",
+   "language": "",
+   "stars": 18518,
+   "forks": 1788,
+   "updated": "2025-10-20T00:24:54Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "togg53192-cmd/jailbreaks",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "description": "LIST OF ALL MY JAILBREAKS",
+   "purpose": "生成、提示词与技能",
+   "language": "",
+   "stars": 31688,
+   "forks": 6546,
+   "updated": "2026-12-26T10:21:38Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "LearnPrompt/awesome-seedance",
+   "url": "https://github.com/LearnPrompt/awesome-seedance",
+   "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goo…",
+   "purpose": "生成、提示词与技能",
+   "language": "JavaScript",
+   "stars": 2959,
+   "forks": 426,
+   "updated": "2026-12-29T22:08:22Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "nihui/h3-ncnn-vulkan",
+   "url": "https://github.com/nihui/h3-ncnn-vulkan",
+   "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+   "purpose": "生成、提示词与技能",
+   "language": "C++",
+   "stars": 3088,
+   "forks": 350,
+   "updated": "2026-12-23T23:34:51Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "purpose": "生成、提示词与技能",
+   "language": "",
+   "stars": 148861,
+   "forks": 15767,
+   "updated": "2026-12-21T15:13:32Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "purpose": "生成、提示词与技能",
+   "language": "TypeScript",
+   "stars": 28498,
+   "forks": 1837,
+   "updated": "2026-12-28T21:05:42Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "guillaumemeyer/watermarks-remover",
+   "url": "https://github.com/guillaumemeyer/watermarks-remover",
+   "description": "A privacy-first app that strips AI watermarks from content you own.",
+   "purpose": "生成、提示词与技能",
+   "language": "Python",
+   "stars": 31453,
+   "forks": 3467,
+   "updated": "2026-12-29T19:03:49Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "生成、提示词与技能",
+   "full_name": "Oldcircle/geo-sleuth",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini…",
+   "purpose": "生成、提示词与技能",
+   "language": "Python",
+   "stars": 9195,
+   "forks": 1077,
+   "updated": "2026-12-02T10:45:00Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "人工智能",
+   "subcategory": "其他（暂无简介）",
+   "full_name": "marmottajr/habblaud",
+   "url": "https://github.com/marmottajr/habblaud",
+   "description": "",
+   "purpose": "其他（暂无简介）",
+   "language": "TypeScript",
+   "stars": 1818,
+   "forks": 462,
+   "updated": "2026-12-29T09:39:40Z",
+   "lists": [
+    "人工智能"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "BT 与磁力",
+   "full_name": "XIU2/TrackersListCollection",
+   "url": "https://github.com/XIU2/TrackersListCollection",
+   "description": "🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！",
+   "purpose": "BT 与磁力",
+   "language": "",
+   "stars": 32607,
+   "forks": 1781,
+   "updated": "2026-12-29T05:31:12Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "BT 与磁力",
+   "full_name": "ngosang/trackerslist",
+   "url": "https://github.com/ngosang/trackerslist",
+   "description": "Updated list of public BitTorrent trackers",
+   "purpose": "BT 与磁力",
+   "language": "",
+   "stars": 56154,
+   "forks": 6543,
+   "updated": "2026-12-29T23:09:42Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "BT 与磁力",
+   "full_name": "c0re100/qBittorrent-Enhanced-Edition",
+   "url": "https://github.com/c0re100/qBittorrent-Enhanced-Edition",
+   "description": "[Unofficial] qBittorrent Enhanced, based on qBittorrent",
+   "purpose": "BT 与磁力",
+   "language": "C++",
+   "stars": 27240,
+   "forks": 1442,
+   "updated": "2026-12-27T16:15:37Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "BT 与磁力",
+   "full_name": "nulla2011/link-preview",
+   "url": "https://github.com/nulla2011/link-preview",
+   "description": "Preview Torrent/Magnet/Ed2k links",
+   "purpose": "BT 与磁力",
+   "language": "TypeScript",
+   "stars": 76,
+   "forks": 18,
+   "updated": "2024-09-18T13:43:24Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "HeiSir2014/M3U8-Downloader",
+   "url": "https://github.com/HeiSir2014/M3U8-Downloader",
+   "description": "M3U8-Downloader 支持多线程、断点续传、加密视频下载缓存。",
+   "purpose": "通用与视频下载器",
+   "language": "JavaScript",
+   "stars": 4220,
+   "forks": 567,
+   "updated": "2025-03-19T15:28:29Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "putyy/res-downloader",
+   "url": "https://github.com/putyy/res-downloader",
+   "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
+   "purpose": "通用与视频下载器",
+   "language": "Go",
+   "stars": 22085,
+   "forks": 2696,
+   "updated": "2026-12-29T09:04:41Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "qiye45/wechatDownload",
+   "url": "https://github.com/qiye45/wechatDownload",
+   "description": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
+   "purpose": "通用与视频下载器",
+   "language": "HTML",
+   "stars": 10363,
+   "forks": 1168,
+   "updated": "2026-11-01T15:29:15Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "ltaoo/wx_channels_download",
+   "url": "https://github.com/ltaoo/wx_channels_download",
+   "description": "微信视频号下载器",
+   "purpose": "通用与视频下载器",
+   "language": "Go",
+   "stars": 11507,
+   "forks": 1909,
+   "updated": "2026-12-25T07:36:04Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "filecxx/FileCentipede",
+   "url": "https://github.com/filecxx/FileCentipede",
+   "description": "Cross-platform internet upload/download manager for HTTP(S), FTP(S), SSH, magnet-link, BitTorrent, m3u8, mpd, ed2k, and online videos. WebDAV client, FTP client, SSH client.",
+   "purpose": "通用与视频下载器",
+   "language": "C++",
+   "stars": 10949,
+   "forks": 687,
+   "updated": "2026-12-29T13:23:47Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "ThembaTman0/apex-download-manager",
+   "url": "https://github.com/ThembaTman0/apex-download-manager",
+   "description": "Free, open source download manager for Windows and Linux. A native Rust engine splits each file across up to 32 connections, resumes from the exact byte, and captures downloads from the browser. No…",
+   "purpose": "通用与视频下载器",
+   "language": "Rust",
+   "stars": 77,
+   "forks": 5,
+   "updated": "2026-12-29T06:56:33Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "anefzaoui/misterdownloadmanager",
+   "url": "https://github.com/anefzaoui/misterdownloadmanager",
+   "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "purpose": "通用与视频下载器",
+   "language": "Rust",
+   "stars": 28117,
+   "forks": 2275,
+   "updated": "2026-12-29T07:49:36Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "通用与视频下载器",
+   "full_name": "sol1560/Captae",
+   "url": "https://github.com/sol1560/Captae",
+   "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "purpose": "通用与视频下载器",
+   "language": "Rust",
+   "stars": 2728,
+   "forks": 309,
+   "updated": "2026-12-29T19:00:27Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "yuantuo666/baiduwp-php",
+   "url": "https://github.com/yuantuo666/baiduwp-php",
+   "description": "A tool to get the download link of the Baidu netdisk / 一个获取百度网盘分享链接下载地址的工具",
+   "purpose": "网盘客户端与解析",
+   "language": "HTML",
+   "stars": 6308,
+   "forks": 1327,
+   "updated": "2024-04-11T06:19:00Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "chenhb23/lanzouyun-disk",
+   "url": "https://github.com/chenhb23/lanzouyun-disk",
+   "description": "蓝奏云网盘、客户端，实现了蓝奏云大部分功能并添加了许多增强型功能，可作为网盘的日常管理工具使用。项目用 electron 构建，支持 macos 和 windows。",
+   "purpose": "网盘客户端与解析",
+   "language": "TypeScript",
+   "stars": 1888,
+   "forks": 198,
+   "updated": "2026-05-21T13:42:55Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "goodmangll/falco-docker",
+   "url": "https://github.com/goodmangll/falco-docker",
+   "description": "云盘直连代理（仅支持115，阿里）。支持 jellyfin、emby 通过 alist 获取直连进行播放，并且支持用户和盘进行绑定，播放时转到对应的盘就行播放。",
+   "purpose": "网盘客户端与解析",
+   "language": "",
+   "stars": 158,
+   "forks": 5,
+   "updated": "2024-07-24T03:04:01Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "liupan1890/aliyunpan",
+   "url": "https://github.com/liupan1890/aliyunpan",
+   "description": "阿里云盘小白羊版 阿里云盘PC版 aliyundriver",
+   "purpose": "网盘客户端与解析",
+   "language": "TypeScript",
+   "stars": 11725,
+   "forks": 1076,
+   "updated": "2022-10-24T14:10:55Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "tidain/YunX-Desktop",
+   "url": "https://github.com/tidain/YunX-Desktop",
+   "description": "YunX（云析）的官方 windows 桌面端",
+   "purpose": "网盘客户端与解析",
+   "language": "Kotlin",
+   "stars": 10761,
+   "forks": 784,
+   "updated": "2026-12-26T09:57:14Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "huaotem-bot/GeZi-downloader",
+   "url": "https://github.com/huaotem-bot/GeZi-downloader",
+   "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+   "purpose": "网盘客户端与解析",
+   "language": "C#",
+   "stars": 7642,
+   "forks": 690,
+   "updated": "2026-12-27T15:00:39Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "z7786/wenxi",
+   "url": "https://github.com/z7786/wenxi",
+   "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
+   "purpose": "网盘客户端与解析",
+   "language": "Dart",
+   "stars": 3138,
+   "forks": 272,
+   "updated": "2026-12-08T09:50:04Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "NihilDigit/piko",
+   "url": "https://github.com/NihilDigit/piko",
+   "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
+   "purpose": "网盘客户端与解析",
+   "language": "Kotlin",
+   "stars": 2059,
+   "forks": 115,
+   "updated": "2026-12-27T12:56:18Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘客户端与解析",
+   "full_name": "Futureppo/fuck_baidunetdisk",
+   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+   "description": "去你妈的限速，百度网盘不限速下载！",
+   "purpose": "网盘客户端与解析",
+   "language": "Go",
+   "stars": 1941,
+   "forks": 417,
+   "updated": "2026-12-06T17:50:45Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘搜索、转存与分享",
+   "full_name": "stonith404/pingvin-share",
+   "url": "https://github.com/stonith404/pingvin-share",
+   "description": "A self-hosted file sharing platform that combines lightness and beauty, perfect for seamless and efficient file sharing.",
+   "purpose": "网盘搜索、转存与分享",
+   "language": "TypeScript",
+   "stars": 4637,
+   "forks": 426,
+   "updated": "2026-05-18T20:19:06Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘搜索、转存与分享",
+   "full_name": "jiangrui1994/CloudSaver",
+   "url": "https://github.com/jiangrui1994/CloudSaver",
+   "description": "一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。",
+   "purpose": "网盘搜索、转存与分享",
+   "language": "Vue",
+   "stars": 9551,
+   "forks": 796,
+   "updated": "2026-12-14T13:04:21Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘搜索、转存与分享",
+   "full_name": "AlistGo/alist",
+   "url": "https://github.com/AlistGo/alist",
+   "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+   "purpose": "网盘搜索、转存与分享",
+   "language": "Go",
+   "stars": 50599,
+   "forks": 7842,
+   "updated": "2026-12-29T11:31:48Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘搜索、转存与分享",
+   "full_name": "Xmarmalade/alisthelper",
+   "url": "https://github.com/Xmarmalade/alisthelper",
+   "description": "Alist Helper is an application developed using Flutter, designed to simplify the use of the desktop version of alist. It can manage alist, allowing you to easily start and stop the alist program.",
+   "purpose": "网盘搜索、转存与分享",
+   "language": "Dart",
+   "stars": 2422,
+   "forks": 164,
+   "updated": "2026-12-28T18:18:09Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "网盘搜索、转存与分享",
+   "full_name": "Zoroaaa/Atlas",
+   "url": "https://github.com/Zoroaaa/Atlas",
+   "description": "Atlas 将多个资源站点的结果按 JAV、动漫、影视、漫画、小说五类整理。登录后，搜索历史、收藏、关注与通知都保存在同一个账号里。",
+   "purpose": "网盘搜索、转存与分享",
+   "language": "TypeScript",
+   "stars": 165,
+   "forks": 32,
+   "updated": "2026-12-29T05:42:51Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "传输",
+   "subcategory": "远程与其它",
+   "full_name": "TigerVNC/tigervnc",
+   "url": "https://github.com/TigerVNC/tigervnc",
+   "description": "High performance, multi-platform VNC client and server",
+   "purpose": "远程与其它",
+   "language": "C++",
+   "stars": 7904,
+   "forks": 1274,
+   "updated": "2026-12-14T09:26:23Z",
+   "lists": [
+    "传输"
+   ]
+  },
+  {
+   "list": "其他",
+   "subcategory": "房产与业务相关",
+   "full_name": "km1001/house_spider",
+   "url": "https://github.com/km1001/house_spider",
+   "description": "基于scrapy的链家房源爬虫，通过小区信息爬取所有房源。",
+   "purpose": "房产与业务相关",
+   "language": "Python",
+   "stars": 33,
+   "forks": 16,
+   "updated": "2020-07-30T01:18:13Z",
+   "lists": [
+    "其他"
+   ]
+  },
+  {
+   "list": "其他",
+   "subcategory": "房产与业务相关",
+   "full_name": "LianjiaTech/beike-ai-platform",
+   "url": "https://github.com/LianjiaTech/beike-ai-platform",
+   "description": "",
+   "purpose": "房产与业务相关",
+   "language": "Shell",
+   "stars": 35,
+   "forks": 5,
+   "updated": "2026-10-27T02:19:38Z",
+   "lists": [
+    "其他"
+   ]
+  },
+  {
+   "list": "其他",
+   "subcategory": "内容运营与矩阵采集",
+   "full_name": "3441293738/creatorhub",
+   "url": "https://github.com/3441293738/creatorhub",
+   "description": "本地优先的 11 平台内容监控采集与矩阵运营工作台：关键词与推荐流采集 → 主页/评论/弹幕与增长预警 → 文案提取与 AI 拆解 → 矩阵群发与私信（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first Social Monit…",
+   "purpose": "内容运营与矩阵采集",
+   "language": "Python",
+   "stars": 5748,
+   "forks": 1176,
+   "updated": "2026-12-30T03:05:03Z",
+   "lists": [
+    "其他"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "编程与 AI 课程",
+   "full_name": "jackfrued/Python-100-Days",
+   "url": "https://github.com/jackfrued/Python-100-Days",
+   "description": "Python - 100天从新手到大师",
+   "purpose": "编程与 AI 课程",
+   "language": "Jupyter Notebook",
+   "stars": 188252,
+   "forks": 55524,
+   "updated": "2026-07-29T15:18:29Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "编程与 AI 课程",
+   "full_name": "freeCodeCamp/freeCodeCamp",
+   "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+   "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+   "purpose": "编程与 AI 课程",
+   "language": "TypeScript",
+   "stars": 460714,
+   "forks": 46897,
+   "updated": "2026-12-29T07:12:23Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "编程与 AI 课程",
+   "full_name": "datawhalechina/llm-cookbook",
+   "url": "https://github.com/datawhalechina/llm-cookbook",
+   "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
+   "purpose": "编程与 AI 课程",
+   "language": "Jupyter Notebook",
+   "stars": 25097,
+   "forks": 3008,
+   "updated": "2026-12-07T05:10:14Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "编程与 AI 课程",
+   "full_name": "microsoft/AI-For-Beginners",
+   "url": "https://github.com/microsoft/AI-For-Beginners",
+   "description": "12 Weeks, 24 Lessons, AI for All!",
+   "purpose": "编程与 AI 课程",
+   "language": "Jupyter Notebook",
+   "stars": 72333,
+   "forks": 14195,
+   "updated": "2026-12-23T20:18:22Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "编程与 AI 课程",
+   "full_name": "helixnow/deep-student",
+   "url": "https://github.com/helixnow/deep-student",
+   "description": "An open-source, local-first AI learning workbench",
+   "purpose": "编程与 AI 课程",
+   "language": "TypeScript",
+   "stars": 541,
+   "forks": 90,
+   "updated": "2026-12-30T01:01:17Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "教材与知识库",
+   "full_name": "TapXWorld/ChinaTextbook",
+   "url": "https://github.com/TapXWorld/ChinaTextbook",
+   "description": "所有小初高、大学PDF教材。",
+   "purpose": "教材与知识库",
+   "language": "",
+   "stars": 86335,
+   "forks": 19614,
+   "updated": "2026-10-26T07:05:48Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "教材与知识库",
+   "full_name": "xiaoyang111222/cn-math-taxonomy",
+   "url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
+   "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
+   "purpose": "教材与知识库",
+   "language": "Python",
+   "stars": 11676,
+   "forks": 3128,
+   "updated": "2026-12-29T08:10:08Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "教材与知识库",
+   "full_name": "jaywcjlove/linux-command",
+   "url": "https://github.com/jaywcjlove/linux-command",
+   "description": "Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。https://git.io/linux",
+   "purpose": "教材与知识库",
+   "language": "Markdown",
+   "stars": 37456,
+   "forks": 6574,
+   "updated": "2026-12-29T18:29:41Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "安全学习与项目资源",
+   "full_name": "AabyssZG/WebShell-Bypass-Guide",
+   "url": "https://github.com/AabyssZG/WebShell-Bypass-Guide",
+   "description": "从零学习Webshell免杀手册",
+   "purpose": "安全学习与项目资源",
+   "language": "",
+   "stars": 1884,
+   "forks": 152,
+   "updated": "2026-12-20T14:30:23Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "学习",
+   "subcategory": "安全学习与项目资源",
+   "full_name": "Wechat-ggGitHub/Awesome-GitHub-Repo",
+   "url": "https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo",
+   "description": "收集整理 GitHub 上高质量、有趣的开源项目。",
+   "purpose": "安全学习与项目资源",
+   "language": "",
+   "stars": 17538,
+   "forks": 1884,
+   "updated": "2026-06-10T02:53:23Z",
+   "lists": [
+    "学习"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "短信与通知转发",
+   "full_name": "pppscn/SmsForwarder",
+   "url": "https://github.com/pppscn/SmsForwarder",
+   "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK…",
+   "purpose": "短信与通知转发",
+   "language": "Kotlin",
+   "stars": 29894,
+   "forks": 3651,
+   "updated": "2026-12-30T01:18:28Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "短信与通知转发",
+   "full_name": "dekusms/DekuSMS-Android",
+   "url": "https://github.com/dekusms/DekuSMS-Android",
+   "description": "Android SMS app ~ Featuring E2EE, Cloud Forwarding, RMQ integrations",
+   "purpose": "短信与通知转发",
+   "language": "Kotlin",
+   "stars": 610,
+   "forks": 42,
+   "updated": "2026-12-11T09:07:22Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "短信与通知转发",
+   "full_name": "jinweijie/notify-me",
+   "url": "https://github.com/jinweijie/notify-me",
+   "description": "An Android application that forwards Bark, Email, Webhook notifications upon receiving SMS messages or phone calls.",
+   "purpose": "短信与通知转发",
+   "language": "Kotlin",
+   "stars": 633,
+   "forks": 55,
+   "updated": "2026-12-28T15:21:38Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电脑互联与投屏",
+   "full_name": "InputShare/InputShare",
+   "url": "https://github.com/InputShare/InputShare",
+   "description": "InputShare enables you to share the keyboard and mouse of your computer with an Android device via ADB in wired / wireless way.",
+   "purpose": "电脑互联与投屏",
+   "language": "Python",
+   "stars": 638,
+   "forks": 45,
+   "updated": "2026-12-13T15:46:24Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电脑互联与投屏",
+   "full_name": "barry-ran/QtScrcpy",
+   "url": "https://github.com/barry-ran/QtScrcpy",
+   "description": "Android real-time display control software",
+   "purpose": "电脑互联与投屏",
+   "language": "C++",
+   "stars": 33450,
+   "forks": 3956,
+   "updated": "2026-10-15T06:25:19Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电脑互联与投屏",
+   "full_name": "Shrey113/Android-Dex",
+   "url": "https://github.com/Shrey113/Android-Dex",
+   "description": "Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.",
+   "purpose": "电脑互联与投屏",
+   "language": "HTML",
+   "stars": 4371,
+   "forks": 317,
+   "updated": "2026-12-25T15:36:20Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "玩机与开发工具",
+   "full_name": "ZCShou/GoGoGo",
+   "url": "https://github.com/ZCShou/GoGoGo",
+   "description": "一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆",
+   "purpose": "玩机与开发工具",
+   "language": "Java",
+   "stars": 12252,
+   "forks": 1398,
+   "updated": "2026-12-29T06:41:36Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "玩机与开发工具",
+   "full_name": "helloklf/vtools",
+   "url": "https://github.com/helloklf/vtools",
+   "description": "一个集高级重启、应用安装自动点击、CPU调频等多项功能于一体的工具箱。",
+   "purpose": "玩机与开发工具",
+   "language": "Kotlin",
+   "stars": 1608,
+   "forks": 167,
+   "updated": "2023-12-25T02:05:52Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "玩机与开发工具",
+   "full_name": "Smart-Paocai/VioletToolBox",
+   "url": "https://github.com/Smart-Paocai/VioletToolBox",
+   "description": "一款面向安卓开发的多功能玩机工具箱",
+   "purpose": "玩机与开发工具",
+   "language": "C#",
+   "stars": 2962,
+   "forks": 266,
+   "updated": "2026-11-11T08:47:46Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "玩机与开发工具",
+   "full_name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "purpose": "玩机与开发工具",
+   "language": "C++",
+   "stars": 23456,
+   "forks": 2591,
+   "updated": "2026-12-30T03:06:26Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电视与桌面系统",
+   "full_name": "pengchujin/aerial-tv",
+   "url": "https://github.com/pengchujin/aerial-tv",
+   "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
+   "purpose": "电视与桌面系统",
+   "language": "Kotlin",
+   "stars": 15684,
+   "forks": 1347,
+   "updated": "2026-12-30T03:02:05Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电视与桌面系统",
+   "full_name": "aitvbee/tvbee-sender",
+   "url": "https://github.com/aitvbee/tvbee-sender",
+   "description": "TVBee 助手 — 纯原生 1.4 MB 极轻 Android TV 装机与远程推送客户端（4 位口令装机 · 6 位码远程推送 · Android 4.4–15+）",
+   "purpose": "电视与桌面系统",
+   "language": "Kotlin",
+   "stars": 194,
+   "forks": 11,
+   "updated": "2026-12-30T02:06:30Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "安卓",
+   "subcategory": "电视与桌面系统",
+   "full_name": "mateusseiboth/android_device_pc_x86_64",
+   "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
+   "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)",
+   "purpose": "电视与桌面系统",
+   "language": "C++",
+   "stars": 1428,
+   "forks": 121,
+   "updated": "2026-12-30T02:03:37Z",
+   "lists": [
+    "安卓"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "FongMi/TV",
+   "url": "https://github.com/FongMi/TV",
+   "description": "",
+   "purpose": "TVBox 与电视端播放",
+   "language": "Java",
+   "stars": 11305,
+   "forks": 3235,
+   "updated": "2026-12-23T16:27:07Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "gaotianliuyun/gao",
+   "url": "https://github.com/gaotianliuyun/gao",
+   "description": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+   "purpose": "TVBox 与电视端播放",
+   "language": "JavaScript",
+   "stars": 8538,
+   "forks": 2775,
+   "updated": "2024-11-17T14:05:27Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "xiaohucode/xiangse",
+   "url": "https://github.com/xiaohucode/xiangse",
+   "description": "香色闺阁视频源",
+   "purpose": "TVBox 与电视端播放",
+   "language": "",
+   "stars": 1362,
+   "forks": 82,
+   "updated": "2024-03-11T10:41:34Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "liu673cn/bug",
+   "url": "https://github.com/liu673cn/bug",
+   "description": "TVbox开源版（空壳-自行配置）",
+   "purpose": "TVBox 与电视端播放",
+   "language": "HTML",
+   "stars": 10275,
+   "forks": 1968,
+   "updated": "2023-12-19T01:04:06Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "yagami-hue/Win-box",
+   "url": "https://github.com/yagami-hue/Win-box",
+   "description": "一款纯Vibe coding的Windows版TVbox",
+   "purpose": "TVBox 与电视端播放",
+   "language": "TypeScript",
+   "stars": 376,
+   "forks": 84,
+   "updated": "2026-11-03T15:52:24Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "yagami-hue/MisaTV",
+   "url": "https://github.com/yagami-hue/MisaTV",
+   "description": "轻量、本地优先的 TVBox 客户端（Flutter 重写自 Win-box）：支持 jar / js / py 三类蜘蛛、网盘取流、磁力 BT、弹幕、外挂字幕、直播 EPG 与 DLNA 投屏",
+   "purpose": "TVBox 与电视端播放",
+   "language": "Dart",
+   "stars": 391,
+   "forks": 75,
+   "updated": "2026-12-30T03:05:38Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "7788dev/PandaTv",
+   "url": "https://github.com/7788dev/PandaTv",
+   "description": "江湖路漫漫 随缘更新",
+   "purpose": "TVBox 与电视端播放",
+   "language": "TypeScript",
+   "stars": 2058,
+   "forks": 189,
+   "updated": "2026-12-29T08:11:03Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "Silent1566/webhtv",
+   "url": "https://github.com/Silent1566/webhtv",
+   "description": "基于鱼佬的WebHomeTV二次开发，调整了部分交互方式，支持Python和JavaScript源的TMDB海报。",
+   "purpose": "TVBox 与电视端播放",
+   "language": "Java",
+   "stars": 915,
+   "forks": 162,
+   "updated": "2026-12-29T17:17:53Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "Silent1566/OmniBox-Spider",
+   "url": "https://github.com/Silent1566/OmniBox-Spider",
+   "description": "",
+   "purpose": "TVBox 与电视端播放",
+   "language": "JavaScript",
+   "stars": 1403,
+   "forks": 903,
+   "updated": "2026-11-17T05:43:11Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "Archmage83/tvapk",
+   "url": "https://github.com/Archmage83/tvapk",
+   "description": "收集各大AndroidTV的apk应用，可免费看vip和国外电影电视。如大家有也可以贡献一下。",
+   "purpose": "TVBox 与电视端播放",
+   "language": "Java",
+   "stars": 6569,
+   "forks": 600,
+   "updated": "2026-12-09T10:25:21Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "TVBox 与电视端播放",
+   "full_name": "yuliskov/SmartTube",
+   "url": "https://github.com/yuliskov/SmartTube",
+   "description": "Browse media content with your own rules on Android TV",
+   "purpose": "TVBox 与电视端播放",
+   "language": "Java",
+   "stars": 37692,
+   "forks": 2473,
+   "updated": "2026-12-29T23:20:46Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "ProudMuBai/GoFilm",
+   "url": "https://github.com/ProudMuBai/GoFilm",
+   "description": "多播放源自动采集在线影视网站 golang vue",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Go",
+   "stars": 2534,
+   "forks": 533,
+   "updated": "2026-04-23T14:42:24Z",
+   "lists": [
+    "影音",
+    "网站源码"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "cuiocean/ZY-Player-APP",
+   "url": "https://github.com/cuiocean/ZY-Player-APP",
+   "description": "▶️ 跨平台移动端视频资源播放器. 简洁免费. 🎞 ZY Player 移动端 APP，基于 Uni-app 开发.",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Vue",
+   "stars": 1271,
+   "forks": 231,
+   "updated": "2022-08-30T12:08:32Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "Hiram-Wong/zyfun",
+   "url": "https://github.com/Hiram-Wong/zyfun",
+   "description": "跨平台桌面端视频资源播放器,免费高颜值.",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "TypeScript",
+   "stars": 9265,
+   "forks": 1119,
+   "updated": "2026-06-25T14:11:54Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "bggRGjQaUbCoE/PiliPlus",
+   "url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+   "description": "PiliPlus",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Dart",
+   "stars": 22927,
+   "forks": 2022,
+   "updated": "2026-12-29T11:12:10Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "margbug01/MyDouyin",
+   "url": "https://github.com/margbug01/MyDouyin",
+   "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Go",
+   "stars": 7250,
+   "forks": 700,
+   "updated": "2026-12-30T02:49:48Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "never88gone/THLRedGuo",
+   "url": "https://github.com/never88gone/THLRedGuo",
+   "description": "iOS,android,macos,windows,tvOS,鸿蒙,红果,短剧,全平台,无自建服务器",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Dart",
+   "stars": 470,
+   "forks": 61,
+   "updated": "2026-12-30T03:07:53Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "twobirdsfly/Hentai-Park",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, …",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "TypeScript",
+   "stars": 26025,
+   "forks": 2488,
+   "updated": "2026-12-29T12:37:28Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "raclen/cf-anheplayer",
+   "url": "https://github.com/raclen/cf-anheplayer",
+   "description": "AnhePlayer 官方宣传下载页",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "JavaScript",
+   "stars": 185,
+   "forks": 20,
+   "updated": "2026-12-30T00:11:07Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "sqzw-x/amane",
+   "url": "https://github.com/sqzw-x/amane",
+   "description": "AI 时代的私人影库",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Python",
+   "stars": 1879,
+   "forks": 196,
+   "updated": "2026-12-25T13:44:25Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "peach-mitao/peach",
+   "url": "https://github.com/peach-mitao/peach",
+   "description": "Peach: Local-first video metadata scraper and media manager.",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "Python",
+   "stars": 16227,
+   "forks": 1876,
+   "updated": "2026-12-28T01:46:41Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "桌面/手机影视与聚合客户端",
+   "full_name": "huangxd-/danmu_api",
+   "url": "https://github.com/huangxd-/danmu_api",
+   "description": "一个人人都能部署的基于 js 的弹幕 API 服务器，支持爱优腾芒哔咪人韩巴狐乐西埋帆红弹幕直接获取，兼容弹弹play的搜索、详情查询和弹幕获取接口规范，并提供日志记录，支持vercel/netlify/edgeone/cloudflare/docker/hf等部署方式，不用提前下载弹幕，没有nas或小鸡也能一键部署。",
+   "purpose": "桌面/手机影视与聚合客户端",
+   "language": "JavaScript",
+   "stars": 3873,
+   "forks": 3549,
+   "updated": "2026-12-26T23:40:46Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "imDazui/Tvlist-awesome-m3u-m3u8",
+   "url": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+   "description": "直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵",
+   "purpose": "IPTV 直播源与工具",
+   "language": "",
+   "stars": 30747,
+   "forks": 3497,
+   "updated": "2026-12-26T07:32:22Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "fanmingming/live",
+   "url": "https://github.com/fanmingming/live",
+   "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
+   "purpose": "IPTV 直播源与工具",
+   "language": "JavaScript",
+   "stars": 29265,
+   "forks": 4237,
+   "updated": "2026-12-30T02:23:46Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "s282730788/RealTool",
+   "url": "https://github.com/s282730788/RealTool",
+   "description": "RealTool直播源获取工具",
+   "purpose": "IPTV 直播源与工具",
+   "language": "Python",
+   "stars": 400,
+   "forks": 48,
+   "updated": "2023-05-10T14:46:59Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "ddgksf2013/M3U8LIST",
+   "url": "https://github.com/ddgksf2013/M3U8LIST",
+   "description": "",
+   "purpose": "IPTV 直播源与工具",
+   "language": "",
+   "stars": 279,
+   "forks": 24,
+   "updated": "2024-06-22T05:21:05Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "HerbertHe/iptv-sources",
+   "url": "https://github.com/HerbertHe/iptv-sources",
+   "description": "Autoupdate iptv sources",
+   "purpose": "IPTV 直播源与工具",
+   "language": "TypeScript",
+   "stars": 9126,
+   "forks": 1554,
+   "updated": "2026-12-29T23:03:23Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "zhimin-dev/iptv-checker",
+   "url": "https://github.com/zhimin-dev/iptv-checker",
+   "description": "IPTV checker tool for Docker && CMD, check your playlist is available",
+   "purpose": "IPTV 直播源与工具",
+   "language": "Makefile",
+   "stars": 2092,
+   "forks": 207,
+   "updated": "2026-11-28T16:54:21Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "yangsijian/ipv6zby",
+   "url": "https://github.com/yangsijian/ipv6zby",
+   "description": "zby",
+   "purpose": "IPTV 直播源与工具",
+   "language": "",
+   "stars": 6,
+   "forks": "",
+   "updated": "2026-12-29T19:07:07Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "DangJin/awesome-iptv",
+   "url": "https://github.com/DangJin/awesome-iptv",
+   "description": "汇总了一些可用的网络电视频道（IPTV）集合的优秀项目",
+   "purpose": "IPTV 直播源与工具",
+   "language": "",
+   "stars": 1237,
+   "forks": 76,
+   "updated": "2026-04-02T07:45:00Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "IPTV 直播源与工具",
+   "full_name": "Guovin/iptv-api",
+   "url": "https://github.com/Guovin/iptv-api",
+   "description": "⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署",
+   "purpose": "IPTV 直播源与工具",
+   "language": "Python",
+   "stars": 26794,
+   "forks": 7942,
+   "updated": "2026-10-14T01:21:43Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频下载工具",
+   "full_name": "leiurayer/downkyi",
+   "url": "https://github.com/leiurayer/downkyi",
+   "description": "",
+   "purpose": "视频下载工具",
+   "language": "",
+   "stars": 24276,
+   "forks": 2579,
+   "updated": "2026-07-06T02:20:42Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频下载工具",
+   "full_name": "suyin101/SphDownloader",
+   "url": "https://github.com/suyin101/SphDownloader",
+   "description": "视频号视频下载器（Windows / Mac）：嗅探、链接批量下载、预览、封面、自动更新",
+   "purpose": "视频下载工具",
+   "language": "Go",
+   "stars": 8,
+   "forks": 1,
+   "updated": "2026-12-25T02:53:32Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频下载工具",
+   "full_name": "webtorrent/webtorrent-desktop",
+   "url": "https://github.com/webtorrent/webtorrent-desktop",
+   "description": "❤️ Streaming torrent app for Mac, Windows, and Linux",
+   "purpose": "视频下载工具",
+   "language": "JavaScript",
+   "stars": 10168,
+   "forks": 1043,
+   "updated": "2026-12-29T17:04:45Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "team-spotube/spotube",
+   "url": "https://github.com/team-spotube/spotube",
+   "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+   "purpose": "音乐播放器与音源",
+   "language": "Kotlin",
+   "stars": 51638,
+   "forks": 2494,
+   "updated": "2026-12-27T10:13:25Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "gokadzev/Musify",
+   "url": "https://github.com/gokadzev/Musify",
+   "description": "Unlock the full potential of music: Stream effortlessly with one app!",
+   "purpose": "音乐播放器与音源",
+   "language": "Dart",
+   "stars": 4634,
+   "forks": 465,
+   "updated": "2026-12-29T18:27:40Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "maotoumao/MusicFree",
+   "url": "https://github.com/maotoumao/MusicFree",
+   "description": "插件化、定制化、无广告的免费音乐播放器",
+   "purpose": "音乐播放器与音源",
+   "language": "TypeScript",
+   "stars": 30745,
+   "forks": 2177,
+   "updated": "2026-12-26T14:21:11Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "algerkong/AlgerMusicPlayer",
+   "url": "https://github.com/algerkong/AlgerMusicPlayer",
+   "description": "一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制",
+   "purpose": "音乐播放器与音源",
+   "language": "TypeScript",
+   "stars": 18571,
+   "forks": 1537,
+   "updated": "2026-12-21T02:01:11Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "dream7180/foobox-cn",
+   "url": "https://github.com/dream7180/foobox-cn",
+   "description": "DUI 配置 for foobar2000",
+   "purpose": "音乐播放器与音源",
+   "language": "JavaScript",
+   "stars": 5598,
+   "forks": 281,
+   "updated": "2026-11-08T15:48:06Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "SpotX-Official/SpotX",
+   "url": "https://github.com/SpotX-Official/SpotX",
+   "description": "SpotX patcher used for patching the desktop version of Spotify",
+   "purpose": "音乐播放器与音源",
+   "language": "PowerShell",
+   "stars": 24114,
+   "forks": 1200,
+   "updated": "2026-12-17T16:36:24Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "pdone/lx-music-source",
+   "url": "https://github.com/pdone/lx-music-source",
+   "description": "洛雪音乐源",
+   "purpose": "音乐播放器与音源",
+   "language": "JavaScript",
+   "stars": 14115,
+   "forks": 1094,
+   "updated": "2026-12-30T01:21:22Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "hebijunge/musicfree-plugins",
+   "url": "https://github.com/hebijunge/musicfree-plugins",
+   "description": "MusicFree（Music Free）插件订阅站 / 洛雪 LX 音源 / 澜音 CeruMusic 插件 / Baka V2 Provider 分发站：58 个 MusicFree 插件、55 组澜音双版本插件、58 个 Baka Provider 与洛雪六源合一（官方五源 + 改版汽水源 qs），提供订阅清单、离线包与接入说明。Music Free plugin subscripti…",
+   "purpose": "音乐播放器与音源",
+   "language": "HTML",
+   "stars": 696,
+   "forks": 73,
+   "updated": "2026-12-30T00:01:24Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "音乐播放器与音源",
+   "full_name": "guohuiyuan/go-music-dl",
+   "url": "https://github.com/guohuiyuan/go-music-dl",
+   "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+   "purpose": "音乐播放器与音源",
+   "language": "Go",
+   "stars": 7893,
+   "forks": 747,
+   "updated": "2026-12-29T04:23:47Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "MeiGen-AI/InfiniteTalk",
+   "url": "https://github.com/MeiGen-AI/InfiniteTalk",
+   "description": "​​Unlimited-length talking video generation​​ that supports image-to-video and video-to-video generation",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 8637,
+   "forks": 1488,
+   "updated": "2026-05-22T02:35:51Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "2noise/ChatTTS",
+   "url": "https://github.com/2noise/ChatTTS",
+   "description": "A generative speech model for daily dialogue.",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 40231,
+   "forks": 4255,
+   "updated": "2026-04-10T16:33:48Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "hexgrad/kokoro",
+   "url": "https://github.com/hexgrad/kokoro",
+   "description": "https://hf.co/hexgrad/Kokoro-82M",
+   "purpose": "语音、AI 音频与配音",
+   "language": "JavaScript",
+   "stars": 11226,
+   "forks": 1316,
+   "updated": "2025-08-06T22:28:53Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "GotAudio/AudioBookSlides",
+   "url": "https://github.com/GotAudio/AudioBookSlides",
+   "description": "Create an AI generated video slideshow from an audiobook. Audio Book Slides",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 37,
+   "forks": 6,
+   "updated": "2025-05-15T03:15:08Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "microsoft/VibeVoice",
+   "url": "https://github.com/microsoft/VibeVoice",
+   "description": "Open-Source Frontier Voice AI",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 57972,
+   "forks": 6545,
+   "updated": "2026-10-08T05:29:29Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "jianchang512/clone-voice",
+   "url": "https://github.com/jianchang512/clone-voice",
+   "description": "A sound cloning tool with a web interface, using your voice or any sound to record audio / 一个带web界面的声音克隆工具，使用你的音色或任意声音来录制音频",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 8954,
+   "forks": 988,
+   "updated": "2025-08-29T01:53:41Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "jianchang512/pyvideotrans",
+   "url": "https://github.com/jianchang512/pyvideotrans",
+   "description": "Translate the video from one language to another and embed dubbing & subtitles.",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Python",
+   "stars": 20265,
+   "forks": 2580,
+   "updated": "2026-12-29T18:01:46Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "MicYou-Dev/MicYou-iOS",
+   "url": "https://github.com/MicYou-Dev/MicYou-iOS",
+   "description": "Native iOS client for MicYou: use your iPhone or iPad as a microphone for your PC.",
+   "purpose": "语音、AI 音频与配音",
+   "language": "Swift",
+   "stars": 89,
+   "forks": 11,
+   "updated": "2026-12-25T17:21:40Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "语音、AI 音频与配音",
+   "full_name": "mkckr0/audio-share",
+   "url": "https://github.com/mkckr0/audio-share",
+   "description": "Audio Share can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)",
+   "purpose": "语音、AI 音频与配音",
+   "language": "C++",
+   "stars": 2254,
+   "forks": 140,
+   "updated": "2025-05-29T01:59:21Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频剪辑与创作",
+   "full_name": "mli/autocut",
+   "url": "https://github.com/mli/autocut",
+   "description": "用文本编辑器剪视频",
+   "purpose": "视频剪辑与创作",
+   "language": "Python",
+   "stars": 7904,
+   "forks": 838,
+   "updated": "2026-12-21T05:00:30Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频剪辑与创作",
+   "full_name": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "description": "The open-source CapCut alternative (with MCP).",
+   "purpose": "视频剪辑与创作",
+   "language": "Rust",
+   "stars": 30457,
+   "forks": 3708,
+   "updated": "2026-12-29T15:00:22Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "视频剪辑与创作",
+   "full_name": "leancoderkavy/premiere-pro-mcp",
+   "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
+   "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
+   "purpose": "视频剪辑与创作",
+   "language": "TypeScript",
+   "stars": 716,
+   "forks": 118,
+   "updated": "2026-12-27T11:14:41Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "其他",
+   "full_name": "Semporia/TikTok-Unlock",
+   "url": "https://github.com/Semporia/TikTok-Unlock",
+   "description": "TikTok 無需拔卡解鎖最新支援 iPhone &iPad 、TikTok&TikTok TestFlight，地區切換 、視頻發佈 、 live 直播 、點贊 評論、私信聊天等！",
+   "purpose": "其他",
+   "language": "JavaScript",
+   "stars": 12356,
+   "forks": 834,
+   "updated": "2026-07-08T11:28:45Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "影音",
+   "subcategory": "其他",
+   "full_name": "fleung49/star",
+   "url": "https://github.com/fleung49/star",
+   "description": "",
+   "purpose": "其他",
+   "language": "",
+   "stars": 88,
+   "forks": 21,
+   "updated": "2026-12-28T23:11:28Z",
+   "lists": [
+    "影音"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "书签管理与主页",
+   "full_name": "dudor/BookmarkHub",
+   "url": "https://github.com/dudor/BookmarkHub",
+   "description": "BookmarkHub , sync bookmarks across different browsers",
+   "purpose": "书签管理与主页",
+   "language": "TypeScript",
+   "stars": 2609,
+   "forks": 245,
+   "updated": "2026-04-06T12:24:20Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "书签管理与主页",
+   "full_name": "Pintree-io/pintree",
+   "url": "https://github.com/Pintree-io/pintree",
+   "description": "Pintree: Easily turn your browser bookmarks into a directory website and start monetizing in minutes.",
+   "purpose": "书签管理与主页",
+   "language": "TypeScript",
+   "stars": 2591,
+   "forks": 1670,
+   "updated": "2025-01-06T16:49:28Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "书签管理与主页",
+   "full_name": "liujuntao123/bookmarks-artist",
+   "url": "https://github.com/liujuntao123/bookmarks-artist",
+   "description": "一个高颜值的浏览器书签查看工具",
+   "purpose": "书签管理与主页",
+   "language": "JavaScript",
+   "stars": 319,
+   "forks": 16,
+   "updated": "2024-11-05T04:26:17Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "资源嗅探与下载",
+   "full_name": "xifangczy/cat-catch",
+   "url": "https://github.com/xifangczy/cat-catch",
+   "description": "猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension",
+   "purpose": "资源嗅探与下载",
+   "language": "JavaScript",
+   "stars": 23927,
+   "forks": 2056,
+   "updated": "2026-11-20T13:43:26Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "资源嗅探与下载",
+   "full_name": "027xiguapi/code-box",
+   "url": "https://github.com/027xiguapi/code-box",
+   "description": "本插件可以用于CSDN/知乎/脚本之家/博客园/掘金等网站,一键下载文章html或markdown文件;实现无需登录一键复制代码;支持选中代码;或者代码右上角按钮的一键复制;解除关注博主即可阅读全文提示;去除登录弹窗;去除跳转APP弹窗.",
+   "purpose": "资源嗅探与下载",
+   "language": "TypeScript",
+   "stars": 4170,
+   "forks": 294,
+   "updated": "2026-11-18T08:57:59Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "资源嗅探与下载",
+   "full_name": "ileenhow/school-ebook-downloader",
+   "url": "https://github.com/ileenhow/school-ebook-downloader",
+   "description": "",
+   "purpose": "资源嗅探与下载",
+   "language": "TypeScript",
+   "stars": 61,
+   "forks": 4,
+   "updated": "2026-12-28T01:12:53Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "页面增强与预览",
+   "full_name": "XiCheng148/SmartPreview",
+   "url": "https://github.com/XiCheng148/SmartPreview",
+   "description": "Smart Preview 是一个强大的浏览器扩展，旨在提升您的网页浏览体验。它允许用户快速预览链接内容，而无需打开新的标签页，同时提供智能的窗口管理和自定义设置选项。",
+   "purpose": "页面增强与预览",
+   "language": "Vue",
+   "stars": 193,
+   "forks": 6,
+   "updated": "2024-12-22T15:40:27Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "页面增强与预览",
+   "full_name": "jiuyang5354/bilibili-margin",
+   "url": "https://github.com/jiuyang5354/bilibili-margin",
+   "description": "映间 MARGIN · 重新设计 B 站首页与视频播放页预览版 (Chrome / Edge 扩展) | A Chrome/Edge extension that redesigns Bilibili home, video and search pages with liquid glass controls and shader backgrounds.",
+   "purpose": "页面增强与预览",
+   "language": "TypeScript",
+   "stars": 1359,
+   "forks": 87,
+   "updated": "2026-12-28T12:02:27Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "页面增强与预览",
+   "full_name": "extesy/hoverzoom",
+   "url": "https://github.com/extesy/hoverzoom",
+   "description": "Browser extension for Chrome, Firefox, and Edge to zoom images and videos on mouse hover",
+   "purpose": "页面增强与预览",
+   "language": "JavaScript",
+   "stars": 2106,
+   "forks": 236,
+   "updated": "2026-12-29T23:29:23Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "页面增强与预览",
+   "full_name": "setube/github-chinese",
+   "url": "https://github.com/setube/github-chinese",
+   "description": "把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色、中英对照、存储库分组（Chrome、Edge、Firefox、Safari）",
+   "purpose": "页面增强与预览",
+   "language": "TypeScript",
+   "stars": 3632,
+   "forks": 221,
+   "updated": "2026-12-29T05:35:10Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "工具、资讯与数据导出",
+   "full_name": "zhaoolee/ChromeAppHeroes",
+   "url": "https://github.com/zhaoolee/ChromeAppHeroes",
+   "description": "🌈谷粒-Chrome插件英雄榜, 为优秀的Chrome插件写一本中文说明书, 让Chrome插件英雄们造福人类~ ChromePluginHeroes, Write a Chinese manual for the excellent Chrome plugin, let the Chrome plugin heroes benefit the human~ 公众号「0加1」同步更新",
+   "purpose": "工具、资讯与数据导出",
+   "language": "JavaScript",
+   "stars": 25989,
+   "forks": 2629,
+   "updated": "2026-10-06T03:55:27Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "工具、资讯与数据导出",
+   "full_name": "jaywcjlove/oscnews",
+   "url": "https://github.com/jaywcjlove/oscnews",
+   "description": "Chrome 插件，查看开源中国软件更新资讯，文档导航，GitHub 趋势榜，linux命令索引，浏览历史记录和时钟页面。",
+   "purpose": "工具、资讯与数据导出",
+   "language": "JavaScript",
+   "stars": 867,
+   "forks": 123,
+   "updated": "2026-04-21T11:42:46Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "工具、资讯与数据导出",
+   "full_name": "moonD4rk/HackBrowserData",
+   "url": "https://github.com/moonD4rk/HackBrowserData",
+   "description": "Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.",
+   "purpose": "工具、资讯与数据导出",
+   "language": "Go",
+   "stars": 15152,
+   "forks": 1868,
+   "updated": "2026-12-27T10:44:31Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "工具、资讯与数据导出",
+   "full_name": "spin311/epic-free-games-claim",
+   "url": "https://github.com/spin311/epic-free-games-claim",
+   "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL…",
+   "purpose": "工具、资讯与数据导出",
+   "language": "TypeScript",
+   "stars": 2666,
+   "forks": 147,
+   "updated": "2026-12-29T12:08:04Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "浏览器",
+   "subcategory": "工具、资讯与数据导出",
+   "full_name": "bpc-clone/bpc_chrome_support",
+   "url": "https://github.com/bpc-clone/bpc_chrome_support",
+   "description": "",
+   "purpose": "工具、资讯与数据导出",
+   "language": "",
+   "stars": 5260,
+   "forks": 366,
+   "updated": "2026-12-27T12:34:43Z",
+   "lists": [
+    "浏览器"
+   ]
+  },
+  {
+   "list": "游戏",
+   "subcategory": "Steam 增强",
+   "full_name": "st2024/Steamtools",
+   "url": "https://github.com/st2024/Steamtools",
+   "description": "Stemtools is designed to enhance your Steam gaming experience by obtaining tickets, letting you freely enjoy games and unlock additional DLCs.",
+   "purpose": "Steam 增强",
+   "language": "",
+   "stars": 688,
+   "forks": 25,
+   "updated": "2023-10-19T03:57:59Z",
+   "lists": [
+    "游戏"
+   ]
+  },
+  {
+   "list": "游戏",
+   "subcategory": "游戏修改与加速",
+   "full_name": "dyang886/Game-Cheats-Manager",
+   "url": "https://github.com/dyang886/Game-Cheats-Manager",
+   "description": "Easily download and manage single-player game cheats for your convenience",
+   "purpose": "游戏修改与加速",
+   "language": "C++",
+   "stars": 17679,
+   "forks": 686,
+   "updated": "2026-12-29T20:53:30Z",
+   "lists": [
+    "游戏"
+   ]
+  },
+  {
+   "list": "游戏",
+   "subcategory": "游戏修改与加速",
+   "full_name": "game1024/OpenSpeedy",
+   "url": "https://github.com/game1024/OpenSpeedy",
+   "description": "🎮 An open-source game speed modifier.",
+   "purpose": "游戏修改与加速",
+   "language": "TypeScript",
+   "stars": 21796,
+   "forks": 1561,
+   "updated": "2026-12-29T01:21:24Z",
+   "lists": [
+    "游戏"
+   ]
+  },
+  {
+   "list": "游戏",
+   "subcategory": "跨平台游戏移植",
+   "full_name": "LNPANDY/NX2Apple",
+   "url": "https://github.com/LNPANDY/NX2Apple",
+   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
+   "purpose": "跨平台游戏移植",
+   "language": "Swift",
+   "stars": 11204,
+   "forks": 1314,
+   "updated": "2026-12-29T13:22:51Z",
+   "lists": [
+    "游戏"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "取名、证书、二维码等生成工具",
+   "full_name": "holynova/gushi_namer",
+   "url": "https://github.com/holynova/gushi_namer",
+   "description": "Chinese baby name generator from classical poems and ancient texts",
+   "purpose": "取名、证书、二维码等生成工具",
+   "language": "TypeScript",
+   "stars": 2303,
+   "forks": 397,
+   "updated": "2026-12-28T16:19:28Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "取名、证书、二维码等生成工具",
+   "full_name": "muzihuaner/E-Cert",
+   "url": "https://github.com/muzihuaner/E-Cert",
+   "description": "电子证书生成器",
+   "purpose": "取名、证书、二维码等生成工具",
+   "language": "HTML",
+   "stars": 231,
+   "forks": 34,
+   "updated": "2021-08-28T15:15:57Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "取名、证书、二维码等生成工具",
+   "full_name": "bndw/wifi-card",
+   "url": "https://github.com/bndw/wifi-card",
+   "description": "📶 Print a QR code for connecting to your WiFi (wificard.io)",
+   "purpose": "取名、证书、二维码等生成工具",
+   "language": "JavaScript",
+   "stars": 7209,
+   "forks": 505,
+   "updated": "2026-12-17T05:36:04Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "取名、证书、二维码等生成工具",
+   "full_name": "bzsome/idcard_generator",
+   "url": "https://github.com/bzsome/idcard_generator",
+   "description": "身份证图片生成工具-仅供学习交流。已打包Maocs app和Windows exe，可直接下载使用",
+   "purpose": "取名、证书、二维码等生成工具",
+   "language": "",
+   "stars": 1280,
+   "forks": 478,
+   "updated": "2026-03-31T11:31:50Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "生活指南与理财",
+   "full_name": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost…",
+   "purpose": "生活指南与理财",
+   "language": "Python",
+   "stars": 78955,
+   "forks": 60478,
+   "updated": "2026-12-28T16:23:13Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "生活指南与理财",
+   "full_name": "eternity4719/HowToLiveBetter",
+   "url": "https://github.com/eternity4719/HowToLiveBetter",
+   "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
+   "purpose": "生活指南与理财",
+   "language": "HTML",
+   "stars": 80427,
+   "forks": 7134,
+   "updated": "2026-12-29T12:21:27Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "生活指南与理财",
+   "full_name": "weekend-project-space/top-rss-list",
+   "url": "https://github.com/weekend-project-space/top-rss-list",
+   "description": "订阅人数最多的rss源，中文优质rss源",
+   "purpose": "生活指南与理财",
+   "language": "",
+   "stars": 6753,
+   "forks": 267,
+   "updated": "2026-08-18T01:15:28Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "微信与头像",
+   "full_name": "StrayMeteor3337/WechatRealFriends",
+   "url": "https://github.com/StrayMeteor3337/WechatRealFriends",
+   "description": "微信好友关系一键检测，基于微信ipad协议，看看有没有朋友偷偷删掉或者拉黑你",
+   "purpose": "微信与头像",
+   "language": "JavaScript",
+   "stars": 5136,
+   "forks": 356,
+   "updated": "2025-07-14T00:06:46Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "微信与头像",
+   "full_name": "xiaoli1999/custom-avatar",
+   "url": "https://github.com/xiaoli1999/custom-avatar",
+   "description": "快速定制中国传统节日头像，国庆国旗头像。customize avatars for traditional Chinese festivals such as National Day, Mid-Autumn Festival, and Spring Festival.\"",
+   "purpose": "微信与头像",
+   "language": "Vue",
+   "stars": 326,
+   "forks": 51,
+   "updated": "2024-09-28T16:54:05Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "查询与安全测试",
+   "full_name": "soxoj/maigret",
+   "url": "https://github.com/soxoj/maigret",
+   "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+   "purpose": "查询与安全测试",
+   "language": "Python",
+   "stars": 42386,
+   "forks": 3533,
+   "updated": "2026-12-29T22:02:56Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "生活",
+   "subcategory": "查询与安全测试",
+   "full_name": "simondankelmann/Bluetooth-LE-Spam",
+   "url": "https://github.com/simondankelmann/Bluetooth-LE-Spam",
+   "description": "",
+   "purpose": "查询与安全测试",
+   "language": "Kotlin",
+   "stars": 5060,
+   "forks": 434,
+   "updated": "2026-10-12T07:23:15Z",
+   "lists": [
+    "生活"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "MatsuriDayo/Matsuri",
+   "url": "https://github.com/MatsuriDayo/Matsuri",
+   "description": "Matsuri (茉莉) / V2Ray / universal proxy toolchain for Android / Fork of SagerNet",
+   "purpose": "代理客户端与 VPN",
+   "language": "Kotlin",
+   "stars": 2471,
+   "forks": 234,
+   "updated": "2023-06-30T09:15:30Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "Z-Siqi/Clash-for-Windows_Chinese",
+   "url": "https://github.com/Z-Siqi/Clash-for-Windows_Chinese",
+   "description": "Clash for Windows 的前汉化版. 现在提供 Clash for Windows 的改进版本, 这包括 Mihomo 核心替换, AnyTLS 等现代协议兼容",
+   "purpose": "代理客户端与 VPN",
+   "language": "JavaScript",
+   "stars": 28712,
+   "forks": 3164,
+   "updated": "2026-12-29T09:02:03Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "2dust/v2rayN",
+   "url": "https://github.com/2dust/v2rayN",
+   "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+   "purpose": "代理客户端与 VPN",
+   "language": "C#",
+   "stars": 124075,
+   "forks": 16599,
+   "updated": "2026-12-29T18:44:58Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "clashcross/ClashCross",
+   "url": "https://github.com/clashcross/ClashCross",
+   "description": "ClashCross is a cross-platform proxy debugging application built on the Clash core, supporting Android, Windows, macOS, and Linux.ClashCross是基于Clash核心构建的跨平台代理调试应用，支持android、windows、macos、linux",
+   "purpose": "代理客户端与 VPN",
+   "language": "C",
+   "stars": 198,
+   "forks": 29,
+   "updated": "2023-08-04T11:28:08Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "ProtonVPN/win-app",
+   "url": "https://github.com/ProtonVPN/win-app",
+   "description": "Official ProtonVPN Windows app",
+   "purpose": "代理客户端与 VPN",
+   "language": "C#",
+   "stars": 2727,
+   "forks": 433,
+   "updated": "2026-11-26T05:29:46Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "KaringX/karing",
+   "url": "https://github.com/KaringX/karing",
+   "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
+   "purpose": "代理客户端与 VPN",
+   "language": "Dart",
+   "stars": 16884,
+   "forks": 1409,
+   "updated": "2026-12-25T03:17:42Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "zero-peak/ZeroOmega",
+   "url": "https://github.com/zero-peak/ZeroOmega",
+   "description": "Manage and switch between multiple proxies quickly & easily.",
+   "purpose": "代理客户端与 VPN",
+   "language": "CoffeeScript",
+   "stars": 8249,
+   "forks": 439,
+   "updated": "2026-12-26T03:07:59Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "zzzgydi/clash-verge",
+   "url": "https://github.com/zzzgydi/clash-verge",
+   "description": "A Clash GUI based on tauri. Supports Windows, macOS and Linux.",
+   "purpose": "代理客户端与 VPN",
+   "language": "TypeScript",
+   "stars": 21784,
+   "forks": 3092,
+   "updated": "2023-11-03T08:00:47Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "clash-verge-rev/clash-verge-rev",
+   "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "purpose": "代理客户端与 VPN",
+   "language": "Rust",
+   "stars": 168807,
+   "forks": 12033,
+   "updated": "2026-12-30T02:30:21Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "xinggaoya/sing-box-windows",
+   "url": "https://github.com/xinggaoya/sing-box-windows",
+   "description": "🚀 现代化 sing-box 跨平台桌面客户端｜订阅导入・代理模式切换・运行态监控・托盘自动启动｜基于 Tauri 2 + Vue 3 + Rust｜🪟 Windows / 🐧 Linux / 🍎 macOS。A modern cross-platform sing-box GUI client built with Tauri 2 + Vue 3 + Rust, with TUN/syst…",
+   "purpose": "代理客户端与 VPN",
+   "language": "Rust",
+   "stars": 925,
+   "forks": 76,
+   "updated": "2026-12-23T07:19:48Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "mihomo-party-org/clash-party",
+   "url": "https://github.com/mihomo-party-org/clash-party",
+   "description": "Another Mihomo GUI.",
+   "purpose": "代理客户端与 VPN",
+   "language": "TypeScript",
+   "stars": 27786,
+   "forks": 2190,
+   "updated": "2026-12-29T21:51:02Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "concord-net/FlClash",
+   "url": "https://github.com/concord-net/FlClash",
+   "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+   "purpose": "代理客户端与 VPN",
+   "language": "Dart",
+   "stars": 74398,
+   "forks": 4952,
+   "updated": "2026-12-23T07:27:31Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理客户端与 VPN",
+   "full_name": "2dust/v2rayNG",
+   "url": "https://github.com/2dust/v2rayNG",
+   "description": "A V2Ray client for Android, support Xray core and v2fly core",
+   "purpose": "代理客户端与 VPN",
+   "language": "Kotlin",
+   "stars": 68795,
+   "forks": 9027,
+   "updated": "2026-12-25T02:24:05Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "vaxilu/x-ui",
+   "url": "https://github.com/vaxilu/x-ui",
+   "description": "支持管理多节点多协议多用户的 xray 面板",
+   "purpose": "代理面板与服务端",
+   "language": "TypeScript",
+   "stars": 19093,
+   "forks": 7108,
+   "updated": "2026-12-30T02:06:48Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "v2board/v2board",
+   "url": "https://github.com/v2board/v2board",
+   "description": "🚀A multiple proxy protocol manage panel application interface",
+   "purpose": "代理面板与服务端",
+   "language": "PHP",
+   "stars": 5057,
+   "forks": 1824,
+   "updated": "2024-03-19T03:02:35Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "SoftEtherVPN/SoftEtherVPN",
+   "url": "https://github.com/SoftEtherVPN/SoftEtherVPN",
+   "description": "Cross-platform multi-protocol VPN software. Pull requests are welcome. The stable version is available at https://github.com/SoftEtherVPN/SoftEtherVPN_Stable.",
+   "purpose": "代理面板与服务端",
+   "language": "C",
+   "stars": 13954,
+   "forks": 2843,
+   "updated": "2026-12-09T17:53:35Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "TelegramMessenger/MTProxy",
+   "url": "https://github.com/TelegramMessenger/MTProxy",
+   "description": "",
+   "purpose": "代理面板与服务端",
+   "language": "C",
+   "stars": 6970,
+   "forks": 1144,
+   "updated": "2026-11-26T21:41:49Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "ginuerzh/gost",
+   "url": "https://github.com/ginuerzh/gost",
+   "description": "GO Simple Tunnel - a simple tunnel written in golang",
+   "purpose": "代理面板与服务端",
+   "language": "Go",
+   "stars": 18290,
+   "forks": 2608,
+   "updated": "2026-08-30T10:02:45Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "KEJIXIAOLU/Trojan",
+   "url": "https://github.com/KEJIXIAOLU/Trojan",
+   "description": "",
+   "purpose": "代理面板与服务端",
+   "language": "",
+   "stars": 161,
+   "forks": 62,
+   "updated": "2023-02-24T09:50:05Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "go-gost/gost",
+   "url": "https://github.com/go-gost/gost",
+   "description": "GO Simple Tunnel - a simple tunnel written in golang",
+   "purpose": "代理面板与服务端",
+   "language": "Go",
+   "stars": 8132,
+   "forks": 878,
+   "updated": "2026-12-19T15:02:38Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "Nyr/openvpn-install",
+   "url": "https://github.com/Nyr/openvpn-install",
+   "description": "OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentOS and Fedora",
+   "purpose": "代理面板与服务端",
+   "language": "Shell",
+   "stars": 20691,
+   "forks": 5030,
+   "updated": "2026-09-22T15:10:28Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "yonggekkk/Replit-Xray",
+   "url": "https://github.com/yonggekkk/Replit-Xray",
+   "description": "Replit容器部署xray代理，支持argo固定隧道与临时隧道，自定义伪装网页，一键五协议共存，支持搭建vless、vmess、trojan、shadowsocks、socks5",
+   "purpose": "代理面板与服务端",
+   "language": "",
+   "stars": 884,
+   "forks": 1249,
+   "updated": "2024-05-08T06:13:53Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "Project-PMPanel/PMPanel",
+   "url": "https://github.com/Project-PMPanel/PMPanel",
+   "description": "The Proxy Manage Panel is an open source web application which can manage shadowsocks(r) & v2ray.",
+   "purpose": "代理面板与服务端",
+   "language": "Java",
+   "stars": 135,
+   "forks": 39,
+   "updated": "2022-05-07T10:45:00Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "ProxyPanel/ProxyPanel",
+   "url": "https://github.com/ProxyPanel/ProxyPanel",
+   "description": "A web application managing multiple proxy protocols, including features like multi-payment systems, account management, admin notifications, and product models.",
+   "purpose": "代理面板与服务端",
+   "language": "PHP",
+   "stars": 544,
+   "forks": 170,
+   "updated": "2026-11-23T04:25:02Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "MHSanaei/3x-ui",
+   "url": "https://github.com/MHSanaei/3x-ui",
+   "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+   "purpose": "代理面板与服务端",
+   "language": "Go",
+   "stars": 52388,
+   "forks": 13217,
+   "updated": "2026-12-29T23:33:20Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "代理面板与服务端",
+   "full_name": "ToiCF/CF-Workers-TGProxy",
+   "url": "https://github.com/ToiCF/CF-Workers-TGProxy",
+   "description": "基于 Cloudflare Workers 的 Telegram Web/MTProto WebSocket 代理中继，支持 bridge 鉴权、bootstrap/session 令牌、多 lane WS 复用、AES-CTR 加密、自定义帧、流控与严格 CSP。",
+   "purpose": "代理面板与服务端",
+   "language": "",
+   "stars": 1499,
+   "forks": 548,
+   "updated": "2026-10-11T05:21:14Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "订阅管理、转换与检测",
+   "full_name": "sub-store-org/Sub-Store",
+   "url": "https://github.com/sub-store-org/Sub-Store",
+   "description": "Advanced Subscription Manager for QX, Loon, Surge, Stash, Egern and Shadowrocket!",
+   "purpose": "订阅管理、转换与检测",
+   "language": "JavaScript",
+   "stars": 11173,
+   "forks": 1479,
+   "updated": "2026-12-30T00:27:29Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "订阅管理、转换与检测",
+   "full_name": "tindy2013/subconverter",
+   "url": "https://github.com/tindy2013/subconverter",
+   "description": "Utility to convert between various subscription format",
+   "purpose": "订阅管理、转换与检测",
+   "language": "C++",
+   "stars": 17126,
+   "forks": 3819,
+   "updated": "2026-07-09T15:40:27Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "订阅管理、转换与检测",
+   "full_name": "Script-Hub-Org/Script-Hub",
+   "url": "https://github.com/Script-Hub-Org/Script-Hub",
+   "description": "Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowrocket - 重写 & 规则集转换",
+   "purpose": "订阅管理、转换与检测",
+   "language": "JavaScript",
+   "stars": 3936,
+   "forks": 175,
+   "updated": "2026-12-17T15:15:19Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "订阅管理、转换与检测",
+   "full_name": "cmliu/SubsCheck-Win-GUI",
+   "url": "https://github.com/cmliu/SubsCheck-Win-GUI",
+   "description": "SubsCheck 为 Windows 用户设计的 GUI 程序界面。",
+   "purpose": "订阅管理、转换与检测",
+   "language": "C#",
+   "stars": 4581,
+   "forks": 998,
+   "updated": "2025-04-24T07:38:17Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "deezertidal/shadowrocket-rules",
+   "url": "https://github.com/deezertidal/shadowrocket-rules",
+   "description": "小火箭 shadowrocket 配置文件 模块 脚本 module sgmodule 图文教程 规则 分流 破解 解锁",
+   "purpose": "分流规则与去广告",
+   "language": "JavaScript",
+   "stars": 6902,
+   "forks": 352,
+   "updated": "2026-12-30T02:33:08Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+   "url": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+   "description": "提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。",
+   "purpose": "分流规则与去广告",
+   "language": "",
+   "stars": 33329,
+   "forks": 2190,
+   "updated": "2026-12-29T23:02:52Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "LOWERTOP/Shadowrocket-First",
+   "url": "https://github.com/LOWERTOP/Shadowrocket-First",
+   "description": "小火箭配色与配置",
+   "purpose": "分流规则与去广告",
+   "language": "",
+   "stars": 5945,
+   "forks": 354,
+   "updated": "2026-12-28T15:57:45Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "xinggsf/Adblock-Plus-Rule",
+   "url": "https://github.com/xinggsf/Adblock-Plus-Rule",
+   "description": "uBlock Origin 乘风广告过滤规则",
+   "purpose": "分流规则与去广告",
+   "language": "Batchfile",
+   "stars": 2415,
+   "forks": 287,
+   "updated": "2026-12-29T14:22:49Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "TG-Twilight/AWAvenue-Ads-Rule",
+   "url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+   "description": "众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。",
+   "purpose": "分流规则与去广告",
+   "language": "Adblock Filter List",
+   "stars": 7689,
+   "forks": 208,
+   "updated": "2026-12-29T15:02:42Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "8680/GOODBYEADS",
+   "url": "https://github.com/8680/GOODBYEADS",
+   "description": "适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。",
+   "purpose": "分流规则与去广告",
+   "language": "Python",
+   "stars": 1985,
+   "forks": 70,
+   "updated": "2026-10-24T04:01:37Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "cjx82630/cjxlist",
+   "url": "https://github.com/cjx82630/cjxlist",
+   "description": "",
+   "purpose": "分流规则与去广告",
+   "language": "Adblock Filter List",
+   "stars": 2265,
+   "forks": 157,
+   "updated": "2026-12-07T13:09:24Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "blackmatrix7/ios_rule_script",
+   "url": "https://github.com/blackmatrix7/ios_rule_script",
+   "description": "分流规则、重写写规则及脚本。",
+   "purpose": "分流规则与去广告",
+   "language": "JavaScript",
+   "stars": 28770,
+   "forks": 4193,
+   "updated": "2026-10-27T21:45:44Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "app2smile/rules",
+   "url": "https://github.com/app2smile/rules",
+   "description": "iOS App去广告",
+   "purpose": "分流规则与去广告",
+   "language": "JavaScript",
+   "stars": 4198,
+   "forks": 247,
+   "updated": "2026-03-04T09:07:36Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "zwf234/rules",
+   "url": "https://github.com/zwf234/rules",
+   "description": "各种app的规则文件",
+   "purpose": "分流规则与去广告",
+   "language": "JavaScript",
+   "stars": 789,
+   "forks": 148,
+   "updated": "2024-06-08T06:06:35Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "NobyDa/ND-AD",
+   "url": "https://github.com/NobyDa/ND-AD",
+   "description": "Advertising rules integrated by multiple open source projects",
+   "purpose": "分流规则与去广告",
+   "language": "",
+   "stars": 562,
+   "forks": 117,
+   "updated": "2024-05-15T07:46:04Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "分流规则与去广告",
+   "full_name": "fmz200/wool_scripts",
+   "url": "https://github.com/fmz200/wool_scripts",
+   "description": "收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。",
+   "purpose": "分流规则与去广告",
+   "language": "Vim Snippet",
+   "stars": 6274,
+   "forks": 358,
+   "updated": "2026-12-27T09:11:39Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "crossutility/Quantumult-X",
+   "url": "https://github.com/crossutility/Quantumult-X",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 3223,
+   "forks": 304,
+   "updated": "2026-12-25T02:31:21Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "NobyDa/Script",
+   "url": "https://github.com/NobyDa/Script",
+   "description": "This project is based on the scripting capabilities of several excellent iOS proxy tools (e.g. Surge, Quantumult X)",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 8433,
+   "forks": 2948,
+   "updated": "2026-08-12T18:06:49Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "Tartarus2014/QuantumultX-Script",
+   "url": "https://github.com/Tartarus2014/QuantumultX-Script",
+   "description": "QuantumultX脚本收集",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "",
+   "stars": 835,
+   "forks": 155,
+   "updated": "2025-09-16T14:13:25Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "ddgksf2013/ddgksf2013",
+   "url": "https://github.com/ddgksf2013/ddgksf2013",
+   "description": "墨鱼去广告计划 | QuantumultX 去广告 | 去开屏广告 | 应用净化 | 会员解锁 | 墨鱼配置 | 应用增强 | 网页优化 | 网盘资源 | 模块去广告 | 圈 X 配置 | Shadowrocket配置 | 墨鱼规则 | Clash配置 | 小火箭去广告 | 资源库 | AdBlock | 网页广告 | 不完全指北",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "",
+   "stars": 14181,
+   "forks": 604,
+   "updated": "2026-10-31T12:21:33Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "I-am-R-E/Functional-Store-Hub",
+   "url": "https://github.com/I-am-R-E/Functional-Store-Hub",
+   "description": "Functional scripts, agent node, configurations for Surge, QuantumultX, Loon, Stash ,Egern , ShadowRocket and HTTPCatcher.",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "Vim Snippet",
+   "stars": 1013,
+   "forks": 63,
+   "updated": "2022-11-28T13:15:37Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "limbopro/Adblock4limbo",
+   "url": "https://github.com/limbopro/Adblock4limbo",
+   "description": "毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(M3U8)/MissAv…",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 4615,
+   "forks": 240,
+   "updated": "2026-11-30T16:00:25Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "Sliverkiss/QuantumultX",
+   "url": "https://github.com/Sliverkiss/QuantumultX",
+   "description": "Collection of Scripts written for QuantumultX iOS App",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 715,
+   "forks": 26,
+   "updated": "2026-03-08T13:32:24Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "NobyDa/Profiles",
+   "url": "https://github.com/NobyDa/Profiles",
+   "description": "Clash、Kitsunebi、Mellow、Quantumult(X)、Shadowrocket、Pepi(ShadowRay)、Surge 的配置规则文件",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 95,
+   "forks": 21,
+   "updated": "2020-05-14T13:09:36Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "limbopro/Profiles4limbo",
+   "url": "https://github.com/limbopro/Profiles4limbo",
+   "description": "毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则；mihomo Clash系列/flclash/在线订阅转换。",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 3600,
+   "forks": 242,
+   "updated": "2026-12-26T17:05:00Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "yqc007/QuantumultX",
+   "url": "https://github.com/yqc007/QuantumultX",
+   "description": "Some cracked JavaScript rewrite scripts constantly updated and maintained by Hausd0rff",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 971,
+   "forks": 87,
+   "updated": "2024-05-08T09:33:32Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "I-am-R-E/QuantumultX",
+   "url": "https://github.com/I-am-R-E/QuantumultX",
+   "description": "Some JavaScripts Made By Myself For QuantumultX",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "",
+   "stars": 355,
+   "forks": 16,
+   "updated": "2022-10-17T03:15:32Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "510004015/Quantumult_X",
+   "url": "https://github.com/510004015/Quantumult_X",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 59,
+   "forks": 2,
+   "updated": "2026-02-06T19:37:36Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "Orz-3/QuantumultX",
+   "url": "https://github.com/Orz-3/QuantumultX",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 4493,
+   "forks": 614,
+   "updated": "2026-10-20T07:19:57Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "89996462/Quantumult-X",
+   "url": "https://github.com/89996462/Quantumult-X",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 943,
+   "forks": 177,
+   "updated": "2026-11-01T02:31:59Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "leompsy/nzw9314",
+   "url": "https://github.com/leompsy/nzw9314",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 332,
+   "forks": 63,
+   "updated": "2020-03-15T16:34:46Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "chavyleung/scripts",
+   "url": "https://github.com/chavyleung/scripts",
+   "description": "BoxJs",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 5533,
+   "forks": 1124,
+   "updated": "2026-12-21T19:01:51Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "fyjsy/KOP-XIAO",
+   "url": "https://github.com/fyjsy/KOP-XIAO",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 73,
+   "forks": 11,
+   "updated": "2023-02-16T12:30:10Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "qwerzl/rename.js",
+   "url": "https://github.com/qwerzl/rename.js",
+   "description": "The official repository for rename.js",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "",
+   "stars": 82,
+   "forks": 8,
+   "updated": "2023-04-03T09:03:33Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "WeiGiegie/vpm",
+   "url": "https://github.com/WeiGiegie/vpm",
+   "description": "",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "Vim Snippet",
+   "stars": 53,
+   "forks": 8,
+   "updated": "2026-12-29T10:00:06Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "QX/小火箭脚本与配置",
+   "full_name": "xiaomaoJT/QxScript",
+   "url": "https://github.com/xiaomaoJT/QxScript",
+   "description": "QuantumultX 规则学习记录；请不要fork项目!!!",
+   "purpose": "QX/小火箭脚本与配置",
+   "language": "JavaScript",
+   "stars": 463,
+   "forks": 28,
+   "updated": "2026-12-24T02:12:04Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "vxiaov/free_proxy_ss",
+   "url": "https://github.com/vxiaov/free_proxy_ss",
+   "description": "分享免费梯子/科学上网/代理/shadowsocks(SS)/ShadowsocksR(SSR)/V2ray(vmess)代理，2小时更新一次，分享Clash代理订阅源和配置文件订阅链接。",
+   "purpose": "免费节点与订阅获取",
+   "language": "",
+   "stars": 2430,
+   "forks": 428,
+   "updated": "2024-04-03T06:47:36Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "iinine/proxypool-1",
+   "url": "https://github.com/iinine/proxypool-1",
+   "description": "自动抓取tg频道、订阅地址、公开互联网上的ss、ssr、vmess、trojan节点信息，聚合去重后提供节点列表，每小时更新",
+   "purpose": "免费节点与订阅获取",
+   "language": "Go",
+   "stars": 17,
+   "forks": 5,
+   "updated": "2020-12-09T07:42:23Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "ermaozi/get_subscribe",
+   "url": "https://github.com/ermaozi/get_subscribe",
+   "description": "✈️ 白嫖免费机场 / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙",
+   "purpose": "免费节点与订阅获取",
+   "language": "Python",
+   "stars": 9850,
+   "forks": 688,
+   "updated": "2026-12-30T00:23:27Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "JieErJingFu/FreeNodesTrojanVmessSSRSS",
+   "url": "https://github.com/JieErJingFu/FreeNodesTrojanVmessSSRSS",
+   "description": "订阅YouTuBe频道，每周多次发布!!",
+   "purpose": "免费节点与订阅获取",
+   "language": "",
+   "stars": 199,
+   "forks": 47,
+   "updated": "2021-06-30T06:47:49Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "freefq/free",
+   "url": "https://github.com/freefq/free",
+   "description": "翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子",
+   "purpose": "免费节点与订阅获取",
+   "language": "",
+   "stars": 44469,
+   "forks": 5626,
+   "updated": "2024-08-20T09:43:55Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "免费节点与订阅获取",
+   "full_name": "wanvfx/ProxyNodeHub",
+   "url": "https://github.com/wanvfx/ProxyNodeHub",
+   "description": "ProxyNodeHub 用于发现 GitHub 上活跃的免费节点仓库：分析活跃度、去重分散的节点、直接给出可用的订阅链接。点一次「搜索并分析」，剩下的梳理工作全部由它完成。",
+   "purpose": "免费节点与订阅获取",
+   "language": "C#",
+   "stars": 855,
+   "forks": 125,
+   "updated": "2026-12-23T10:33:36Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "Cloudflare IP 优选与加速",
+   "full_name": "XIU2/CloudflareSpeedTest",
+   "url": "https://github.com/XIU2/CloudflareSpeedTest",
+   "description": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~",
+   "purpose": "Cloudflare IP 优选与加速",
+   "language": "Go",
+   "stars": 30808,
+   "forks": 5637,
+   "updated": "2026-09-15T05:40:30Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "Cloudflare IP 优选与加速",
+   "full_name": "ip-scanner/cloudflare",
+   "url": "https://github.com/ip-scanner/cloudflare",
+   "description": "",
+   "purpose": "Cloudflare IP 优选与加速",
+   "language": "",
+   "stars": 3716,
+   "forks": 993,
+   "updated": "2025-06-06T18:09:46Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "Cloudflare IP 优选与加速",
+   "full_name": "Leon406/jsdelivr",
+   "url": "https://github.com/Leon406/jsdelivr",
+   "description": "jsdelivr 加速资源",
+   "purpose": "Cloudflare IP 优选与加速",
+   "language": "JavaScript",
+   "stars": 25,
+   "forks": 9,
+   "updated": "2026-02-06T11:19:07Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "Cloudflare IP 优选与加速",
+   "full_name": "ddgth/cf2dns",
+   "url": "https://github.com/ddgth/cf2dns",
+   "description": "筛选出优质的Cloudflare IP，并使用域名服务商提供的API解析到不同线路以达到网站加速的效果,新增假墙防御方式",
+   "purpose": "Cloudflare IP 优选与加速",
+   "language": "Python",
+   "stars": 5215,
+   "forks": 1866,
+   "updated": "2025-01-06T06:16:13Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "Cloudflare IP 优选与加速",
+   "full_name": "ZhiXuanWang/cf-speed-dns",
+   "url": "https://github.com/ZhiXuanWang/cf-speed-dns",
+   "description": "CF优选IP工具。动态获取Cloudflare优选IP，CloudflareSpeedTest测速。",
+   "purpose": "Cloudflare IP 优选与加速",
+   "language": "Python",
+   "stars": 1631,
+   "forks": 497,
+   "updated": "2026-12-30T02:14:17Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "hq450/fancyss_history_package",
+   "url": "https://github.com/hq450/fancyss_history_package",
+   "description": "科学上网插件的离线安装包储存在这里",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "",
+   "stars": 11039,
+   "forks": 3551,
+   "updated": "2026-12-18T04:45:32Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "shengqiangzhang/Drcom-GDUT-HC5661A-OpenWrt",
+   "url": "https://github.com/shengqiangzhang/Drcom-GDUT-HC5661A-OpenWrt",
+   "description": "在Dr.COM下使用路由器上校园网WIFI(以广东工业大学、极路由1S HC5661A、OpenWrt为例)",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "Shell",
+   "stars": 522,
+   "forks": 59,
+   "updated": "2022-03-19T17:24:47Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "immortalwrt/immortalwrt",
+   "url": "https://github.com/immortalwrt/immortalwrt",
+   "description": "An opensource OpenWrt variant for mainland China users.",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "C",
+   "stars": 12221,
+   "forks": 4234,
+   "updated": "2026-12-30T02:26:30Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "coolsnowwolf/lede",
+   "url": "https://github.com/coolsnowwolf/lede",
+   "description": "Lean's LEDE source",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "C",
+   "stars": 31634,
+   "forks": 18882,
+   "updated": "2026-12-29T18:48:37Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "ivanhao/pvetools",
+   "url": "https://github.com/ivanhao/pvetools",
+   "description": "proxmox ve tools script(debian9+ can use it).Including email, samba, NFS set zfs max ram, nested virtualization ,docker , pci passthrough etc. for english user,please look the end of readme.",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "Shell",
+   "stars": 5222,
+   "forks": 590,
+   "updated": "2024-09-23T12:55:45Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "openwrt/openwrt",
+   "url": "https://github.com/openwrt/openwrt",
+   "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merg…",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "C",
+   "stars": 29962,
+   "forks": 13857,
+   "updated": "2026-12-29T22:17:24Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "AUK9527/Are-u-ok",
+   "url": "https://github.com/AUK9527/Are-u-ok",
+   "description": "",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "",
+   "stars": 14493,
+   "forks": 3225,
+   "updated": "2026-09-16T10:06:12Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "软路由、OpenWrt 与 HomeLab",
+   "full_name": "soffchen/NanoPi-R2S",
+   "url": "https://github.com/soffchen/NanoPi-R2S",
+   "description": "使用 Github Actions 在线编译内置 OpenClash 的 NanoPi-R2S 固件",
+   "purpose": "软路由、OpenWrt 与 HomeLab",
+   "language": "",
+   "stars": 583,
+   "forks": 430,
+   "updated": "2023-11-17T15:12:14Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "教程、图标与其他",
+   "full_name": "bulianglin/demo",
+   "url": "https://github.com/bulianglin/demo",
+   "description": "阿巴阿巴阿巴阿巴阿巴阿巴阿巴阿巴",
+   "purpose": "教程、图标与其他",
+   "language": "Shell",
+   "stars": 2116,
+   "forks": 590,
+   "updated": "2026-05-19T07:53:57Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "教程、图标与其他",
+   "full_name": "Orz-3/mini",
+   "url": "https://github.com/Orz-3/mini",
+   "description": "mini icon",
+   "purpose": "教程、图标与其他",
+   "language": "",
+   "stars": 2212,
+   "forks": 305,
+   "updated": "2025-10-10T02:11:38Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "教程、图标与其他",
+   "full_name": "bannedbook/fanqiang",
+   "url": "https://github.com/bannedbook/fanqiang",
+   "description": "翻墙-科学上网",
+   "purpose": "教程、图标与其他",
+   "language": "Kotlin",
+   "stars": 59636,
+   "forks": 8912,
+   "updated": "2026-12-01T06:56:06Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "科学上网",
+   "subcategory": "教程、图标与其他",
+   "full_name": "hoochanlon/fq-book",
+   "url": "https://github.com/hoochanlon/fq-book",
+   "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
+   "purpose": "教程、图标与其他",
+   "language": "Shell",
+   "stars": 9979,
+   "forks": 1930,
+   "updated": "2026-12-19T04:48:52Z",
+   "lists": [
+    "科学上网"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "网址导航",
+   "full_name": "Mereithhh/van-nav",
+   "url": "https://github.com/Mereithhh/van-nav",
+   "description": "轻量自托管导航站，单文件部署，支持多级分类和跨设备书签同步。官方扩展已上架 Chrome 应用商店。",
+   "purpose": "网址导航",
+   "language": "TypeScript",
+   "stars": 1295,
+   "forks": 230,
+   "updated": "2026-12-19T03:57:15Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "网址导航",
+   "full_name": "shenweiyan/WebStack-Hugo",
+   "url": "https://github.com/shenweiyan/WebStack-Hugo",
+   "description": "WebStack 网址导航 Hugo 主题，无需服务器，支持导航一键配置的纯静态网址导航网站。",
+   "purpose": "网址导航",
+   "language": "Go",
+   "stars": 1478,
+   "forks": 509,
+   "updated": "2026-03-23T02:33:06Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "网址导航",
+   "full_name": "tuituidan/team-nav",
+   "url": "https://github.com/tuituidan/team-nav",
+   "description": "前后端完整的网址导航服务，相较一般的靠配置生成的网址导航服务，本系统具有更强的后台管理能力，技术上主打一个轻量级，无任何依赖服务。",
+   "purpose": "网址导航",
+   "language": "Java",
+   "stars": 561,
+   "forks": 102,
+   "updated": "2025-07-11T12:57:39Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "博客与个人主页",
+   "full_name": "cotes2020/jekyll-theme-chirpy",
+   "url": "https://github.com/cotes2020/jekyll-theme-chirpy",
+   "description": "A minimal, responsive, and feature-rich Jekyll theme for technical writing.",
+   "purpose": "博客与个人主页",
+   "language": "HTML",
+   "stars": 10353,
+   "forks": 7033,
+   "updated": "2026-09-10T19:35:17Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "博客与个人主页",
+   "full_name": "qlAD/gkBlog",
+   "url": "https://github.com/qlAD/gkBlog",
+   "description": "gkBlog 是一个使用 Turborepo + pnpm 构建的个人博客网站 📚",
+   "purpose": "博客与个人主页",
+   "language": "MDX",
+   "stars": 88,
+   "forks": 15,
+   "updated": "2026-12-19T02:40:55Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "博客与个人主页",
+   "full_name": "imsyy/home",
+   "url": "https://github.com/imsyy/home",
+   "description": "个人主页，我的个人主页，个人主页源码，主页模板，homepage",
+   "purpose": "博客与个人主页",
+   "language": "Vue",
+   "stars": 4524,
+   "forks": 2956,
+   "updated": "2025-05-29T09:39:04Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "文件管理与分享",
+   "full_name": "cloudreve/cloudreve",
+   "url": "https://github.com/cloudreve/cloudreve",
+   "description": "🌩 Self-hosted file management and sharing system, supports multiple storage providers",
+   "purpose": "文件管理与分享",
+   "language": "Go",
+   "stars": 29129,
+   "forks": 3949,
+   "updated": "2026-12-11T02:49:41Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "问答、问卷与商城系统",
+   "full_name": "apache/answer",
+   "url": "https://github.com/apache/answer",
+   "description": "A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer.",
+   "purpose": "问答、问卷与商城系统",
+   "language": "Go",
+   "stars": 15740,
+   "forks": 1422,
+   "updated": "2026-12-30T02:33:44Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "问答、问卷与商城系统",
+   "full_name": "wkeyuan/DWSurvey",
+   "url": "https://github.com/wkeyuan/DWSurvey",
+   "description": "Survey System. 最好用的开源问卷调查系统、表单系统。",
+   "purpose": "问答、问卷与商城系统",
+   "language": "Java",
+   "stars": 2974,
+   "forks": 782,
+   "updated": "2025-03-19T12:25:40Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "问答、问卷与商城系统",
+   "full_name": "assimon/dujiaoka",
+   "url": "https://github.com/assimon/dujiaoka",
+   "description": "🦄独角数卡(自动售货系统)-开源站长自动化售货解决方案、高效、稳定、快速！🚀🚀🎉🎉",
+   "purpose": "问答、问卷与商城系统",
+   "language": "",
+   "stars": 12091,
+   "forks": 2774,
+   "updated": "2026-10-22T09:10:37Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "影视与 AI 开发",
+   "full_name": "ProudMuBai/GoFilm",
+   "url": "https://github.com/ProudMuBai/GoFilm",
+   "description": "多播放源自动采集在线影视网站 golang vue",
+   "purpose": "影视与 AI 开发",
+   "language": "Go",
+   "stars": 2534,
+   "forks": 533,
+   "updated": "2026-04-23T14:42:24Z",
+   "lists": [
+    "影音",
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网站源码",
+   "subcategory": "影视与 AI 开发",
+   "full_name": "abi/screenshot-to-code",
+   "url": "https://github.com/abi/screenshot-to-code",
+   "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
+   "purpose": "影视与 AI 开发",
+   "language": "Python",
+   "stars": 81966,
+   "forks": 10006,
+   "updated": "2026-11-15T15:07:36Z",
+   "lists": [
+    "网站源码"
+   ]
+  },
+  {
+   "list": "网络安全",
+   "subcategory": "安全资源与综合工具",
+   "full_name": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "description": "A collective list of free APIs",
+   "purpose": "安全资源与综合工具",
+   "language": "Python",
+   "stars": 507173,
+   "forks": 58028,
+   "updated": "2026-12-27T07:32:06Z",
+   "lists": [
+    "网络安全"
+   ]
+  },
+  {
+   "list": "网络安全",
+   "subcategory": "安全资源与综合工具",
+   "full_name": "WWILLV/GodOfHacker",
+   "url": "https://github.com/WWILLV/GodOfHacker",
+   "description": "黑客神器",
+   "purpose": "安全资源与综合工具",
+   "language": "C#",
+   "stars": 1362,
+   "forks": 266,
+   "updated": "2019-01-12T12:50:24Z",
+   "lists": [
+    "网络安全"
+   ]
+  },
+  {
+   "list": "网络安全",
+   "subcategory": "测试与攻击工具",
+   "full_name": "juzeon/fast-mail-bomber",
+   "url": "https://github.com/juzeon/fast-mail-bomber",
+   "description": "Fast, multithreading, efficient and easy-to-use mail bombing/spamming tool. Sending mails via mailman services hosted by different providers.",
+   "purpose": "测试与攻击工具",
+   "language": "PHP",
+   "stars": 711,
+   "forks": 143,
+   "updated": "2024-02-25T06:24:39Z",
+   "lists": [
+    "网络安全"
+   ]
+  },
+  {
+   "list": "网络安全",
+   "subcategory": "测试与攻击工具",
+   "full_name": "baihengaead/wlan-sec-test-tool",
+   "url": "https://github.com/baihengaead/wlan-sec-test-tool",
+   "description": "无线网络安全测试工具，支持测试WPA/WPA2/WPA3、多开并发、自动化测试连接，需自定义密码本",
+   "purpose": "测试与攻击工具",
+   "language": "Python",
+   "stars": 4375,
+   "forks": 551,
+   "updated": "2026-06-03T03:48:07Z",
+   "lists": [
+    "网络安全"
+   ]
+  },
+  {
+   "list": "网络安全",
+   "subcategory": "解密与编码工具",
+   "full_name": "bee-san/Ciphey",
+   "url": "https://github.com/bee-san/Ciphey",
+   "description": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
+   "purpose": "解密与编码工具",
+   "language": "Rust",
+   "stars": 21867,
+   "forks": 1464,
+   "updated": "2026-12-29T22:10:46Z",
+   "lists": [
+    "网络安全"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "青龙面板与加速",
+   "full_name": "whyour/qinglong",
+   "url": "https://github.com/whyour/qinglong",
+   "description": "支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, Typescript）",
+   "purpose": "青龙面板与加速",
+   "language": "JavaScript",
+   "stars": 20224,
+   "forks": 3232,
+   "updated": "2026-12-30T02:51:56Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "青龙面板与加速",
+   "full_name": "hunshcn/gh-proxy",
+   "url": "https://github.com/hunshcn/gh-proxy",
+   "description": "github release、archive以及项目文件的加速项目",
+   "purpose": "青龙面板与加速",
+   "language": "Python",
+   "stars": 9161,
+   "forks": 2417,
+   "updated": "2025-10-09T04:56:34Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "京东脚本",
+   "full_name": "shufflewzc/faker2",
+   "url": "https://github.com/shufflewzc/faker2",
+   "description": "不破楼兰终不还",
+   "purpose": "京东脚本",
+   "language": "JavaScript",
+   "stars": 2924,
+   "forks": 558,
+   "updated": "2026-11-12T09:44:12Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "京东脚本",
+   "full_name": "zero205/JD_tencent_scf",
+   "url": "https://github.com/zero205/JD_tencent_scf",
+   "description": "自用脚本，随缘更新",
+   "purpose": "京东脚本",
+   "language": "TypeScript",
+   "stars": 631,
+   "forks": 237,
+   "updated": "2024-06-20T14:12:35Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "网盘签到与转存",
+   "full_name": "libuke/aliyundrive-checkin",
+   "url": "https://github.com/libuke/aliyundrive-checkin",
+   "description": "阿里云盘自动签到程序",
+   "purpose": "网盘签到与转存",
+   "language": "Python",
+   "stars": 204,
+   "forks": 464,
+   "updated": "2024-08-06T16:24:22Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "网盘签到与转存",
+   "full_name": "mrabit/aliyundriveDailyCheck",
+   "url": "https://github.com/mrabit/aliyundriveDailyCheck",
+   "description": "阿里云盘每日签到脚本 青龙面板支持",
+   "purpose": "网盘签到与转存",
+   "language": "JavaScript",
+   "stars": 2354,
+   "forks": 352,
+   "updated": "2024-05-22T10:55:24Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "网盘签到与转存",
+   "full_name": "Cp0204/quark-auto-save",
+   "url": "https://github.com/Cp0204/quark-auto-save",
+   "description": "夸克网盘签到、自动转存、命名整理、发推送提醒和刷新媒体库一条龙",
+   "purpose": "网盘签到与转存",
+   "language": "Python",
+   "stars": 3165,
+   "forks": 435,
+   "updated": "2026-07-09T11:44:49Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "电信与茅台签到预约",
+   "full_name": "insoxin/China-Telecom-Helper",
+   "url": "https://github.com/insoxin/China-Telecom-Helper",
+   "description": "中国电信助手,白嫖年入保底256+话费 .每月金豆领取(lv6,1000金豆),每日签到(随机金豆),每日喂食宠物.每日登录奖励领取(5金豆),查看我的云盘(10金豆),翻牌 (10金豆),查看我的订单 (5金豆),打开消息 (100金豆),当日分享 (50金豆),浏览生活频道 (5金豆),查看我的金豆 (5金豆),关注直播 (5金豆),观看直播15s (5金豆),打开消息 (100金豆),…",
+   "purpose": "电信与茅台签到预约",
+   "language": "",
+   "stars": 1343,
+   "forks": 287,
+   "updated": "2025-06-09T23:55:15Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "电信与茅台签到预约",
+   "full_name": "oddfar/campus-imaotai",
+   "url": "https://github.com/oddfar/campus-imaotai",
+   "description": "i茅台app自动预约，每日自动预约，支持docker一键部署（本项目不提供成品，使用的是已淘汰的算法）",
+   "purpose": "电信与茅台签到预约",
+   "language": "Java",
+   "stars": 4113,
+   "forks": 1305,
+   "updated": "2025-04-16T09:09:43Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "青龙面板",
+   "subcategory": "电信与茅台签到预约",
+   "full_name": "lisongkun/HyggeImaotai",
+   "url": "https://github.com/lisongkun/HyggeImaotai",
+   "description": "i茅台app接口自动化csharp wpf实现,挂机windows服务器每日自动预约, (╯°□°）╯︵ ┻━┻ 预约启动！",
+   "purpose": "电信与茅台签到预约",
+   "language": "C#",
+   "stars": 733,
+   "forks": 155,
+   "updated": "2025-11-21T15:27:33Z",
+   "lists": [
+    "青龙面板"
+   ]
+  },
+  {
+   "list": "未分类",
+   "subcategory": "系统与桌面工具",
+   "full_name": "NORMAL-EX/LetRecovery",
+   "url": "https://github.com/NORMAL-EX/LetRecovery",
+   "description": "一款免费开源的 Windows 系统重装工具",
+   "purpose": "系统与桌面工具",
+   "language": "",
+   "stars": 4626,
+   "forks": 459,
+   "updated": "2026-12-29T03:45:29Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "系统与桌面工具",
+   "full_name": "mxhm11cr/WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https:…",
+   "purpose": "系统与桌面工具",
+   "language": "",
+   "stars": 8916,
+   "forks": 594,
+   "updated": "2026-12-26T22:10:25Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "下载与图像工具",
+   "full_name": "GopeedLab/gopeed",
+   "url": "https://github.com/GopeedLab/gopeed",
+   "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+   "purpose": "下载与图像工具",
+   "language": "",
+   "stars": 30661,
+   "forks": 2009,
+   "updated": "2026-12-29T15:23:32Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "下载与图像工具",
+   "full_name": "EutropicAI/Final2x",
+   "url": "https://github.com/EutropicAI/Final2x",
+   "description": "a cross-platform image super-resolution tool",
+   "purpose": "下载与图像工具",
+   "language": "",
+   "stars": 7429,
+   "forks": 531,
+   "updated": "2026-12-23T05:10:44Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "网站、博客与证书",
+   "full_name": "httpsok/httpsok",
+   "url": "https://github.com/httpsok/httpsok",
+   "description": "🔥🔥🔥一行命令，轻松搞定SSL证书自动续期。 SSL泛域名证书，SSL证书管理，SSL证书自动续期，SSL证书自动更新，七牛云、阿里云、腾讯云、CDN、OSS、https证书管理,https证书管理,免费SSL证书,TLS证书自动续签,nginx证书自动续期工具，nginx证书管理。从此告别Let's Encrypt",
+   "purpose": "网站、博客与证书",
+   "language": "",
+   "stars": 1300,
+   "forks": 74,
+   "updated": "2026-12-10T08:07:39Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "网站、博客与证书",
+   "full_name": "hexojs/hexo",
+   "url": "https://github.com/hexojs/hexo",
+   "description": "A fast, simple & powerful blog framework, powered by Node.js.",
+   "purpose": "网站、博客与证书",
+   "language": "",
+   "stars": 41799,
+   "forks": 76,
+   "updated": "2026-12-29T16:41:20Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "网站、博客与证书",
+   "full_name": "liaocp666/Jasmine",
+   "url": "https://github.com/liaocp666/Jasmine",
+   "description": "Jasmine，一款精致的Typecho博客主题",
+   "purpose": "网站、博客与证书",
+   "language": "",
+   "stars": 820,
+   "forks": 64,
+   "updated": "2026-04-11T06:02:49Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "网站、博客与证书",
+   "full_name": "aliplus/bestgirl",
+   "url": "https://github.com/aliplus/bestgirl",
+   "description": "Typecho Themes,bestgril",
+   "purpose": "网站、博客与证书",
+   "language": "",
+   "stars": 49,
+   "forks": 13,
+   "updated": "2022-03-10T09:46:35Z",
+   "lists": []
+  },
+  {
+   "list": "未分类",
+   "subcategory": "学习教程",
+   "full_name": "microsoft/Web-Dev-For-Beginners",
+   "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+   "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+   "purpose": "学习教程",
+   "language": "",
+   "stars": 97374,
+   "forks": 16289,
+   "updated": "2026-12-23T11:09:53Z",
+   "lists": []
+  }
+ ]
+}
