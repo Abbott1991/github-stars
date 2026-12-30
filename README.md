@@ -3,9 +3,9 @@
 > 整理自 GitHub 账号 **Abbott1991** 的公开星标；数据抓取时间：2026-12-30 12:39:42；链接访问检查时间：2026-12-30 12:51 (UTC+8)。
 
 - 当前星标项目：**396** 个（全部按下方分类直接展示）
-- 分类：**18 个用途分类** + **未分类（1）** + **待核查（13）**
+- 分类：**18 个用途分类** + **未分类（1）**
 - 每个项目包含：项目名称（链接）、描述（GitHub 原简介）、用途、语言、Stars、更新时间
-- 访问检查结果：当前 396 个星标项目全部可正常打开（HTTP 200）；另有 13 个分类页中的残留旧条目返回 404/451，已移入「待核查」分类。
+- 链接清理：当前 396 个星标项目全部可正常打开（HTTP 200）；此前「待核查」的 13 个失效链接已清理（11 个 404 仓库已不存在、2 个 451 已取消星标），不再列入分类。
 
 ## 分类总览
 
@@ -30,9 +30,8 @@
 | 17 | [网络安全](#security) | 5 | 安全资源与综合工具、测试与攻击工具、解密与编码工具 |
 | 18 | [青龙面板](#qinglong) | 10 | 青龙面板与加速、京东脚本、网盘签到与转存、电信与茅台签到预约 |
 | 19 | [未分类](#unlisted) | 1 | 图像工具 |
-| 20 | [待核查](#pending) | 13 | HTTP 404（11）、HTTP 451（2） |
 
-> 说明：`ProudMuBai/GoFilm` 同时归在「影音」和「网站源码」两个分类，因此各分类展示条数相加为 397 条、去重后为 396 个当前星标项目；「待核查」的 13 条不计入 396。
+> 说明：`ProudMuBai/GoFilm` 同时归在「影音」和「网站源码」两个分类，因此各分类展示条数相加为 397 条、去重后为 396 个当前星标项目。
 
 ## 分类明细
 
@@ -1912,71 +1911,9 @@
   - 描述：a cross-platform image super-resolution tool
   - 用途：图像工具 ｜ 语言：— ｜ ⭐ 7,429 ｜ 更新：2026-12-23
 
-<a id="pending"></a>
-
-### 20. 待核查（13）
-
-> 说明：以下项目链接检查无法正常打开（404/451），按要求统一移到「待核查」分类，原分类中不再保留这些失效链接。
-
-#### 20.1 HTTP 404（11）
-
-- **[lstprjct/IDM-Activation-Script](https://github.com/lstprjct/IDM-Activation-Script)**
-  - 描述：IDM Activation & Trail Reset Script
-  - 用途：待核查 ｜ 原分类：传输 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：Batchfile
-
-- **[GrowingGit/GitHub-Chinese-Top-Charts](https://github.com/GrowingGit/GitHub-Chinese-Top-Charts)**
-  - 描述：🇨🇳 GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。
-  - 用途：待核查 ｜ 原分类：学习 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：Java
-
-- **[PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)**
-  - 描述：ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。
-  - 用途：待核查 ｜ 原分类：学习 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：—
-
-- **[CatVodTVOfficial/TVBoxOSC](https://github.com/CatVodTVOfficial/TVBoxOSC)**
-  - 描述：真的没有QQ群、QQ频道、论坛。打包分发注意开源协议，保留出处，不守规矩就不要搞。
-  - 用途：待核查 ｜ 原分类：影音 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：Java
-
-- **[91p2022/haijiao](https://github.com/91p2022/haijiao)**
-  - 描述：海角社区 解锁VIP免费下载收费视频 Authorize anyone to distribute for non-profit 授权任何人非盈利分发
-  - 用途：待核查 ｜ 原分类：影音 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[91p2022/91](https://github.com/91p2022/91)**
-  - 描述：91porn 解锁91pornVIP Authorize anyone to distribute for non-profit 授权任何人非盈利分发
-  - 用途：待核查 ｜ 原分类：影音 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[catvod/CatVodOpen](https://github.com/catvod/CatVodOpen)**
-  - 描述：Open version of catvod.
-  - 用途：待核查 ｜ 原分类：影音 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[qiushuangju/QShop](https://github.com/qiushuangju/QShop)**
-  - 描述：QShop商城，是全新推出的一款轻量级、高性能、前后端分离的电商系统，支持微信小程序，前后端源码100%开源，完美支持二次开发，让您快速搭建个性化独立商城。 技术架构：.Net6、WebAPI、Swagger、NUnit、VUE、Element-UI、Ant Design Vue，专注轻量可持续稳定的高可用系统，可学习可商用。
-  - 用途：待核查 ｜ 原分类：网站源码 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[rcy1314/noisework](https://github.com/rcy1314/noisework)**
-  - 描述：#主页 #引导页 ⭐️多模式个人主页展示页，🌈带pwa模式，多组件效果，可随时切换的引导页🎉 添加右键弹出菜单，RSS动态文章卡片，视频播放📫ADS广告位
-  - 用途：待核查 ｜ 原分类：网站源码 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[rcy1314/nav-manage](https://github.com/rcy1314/nav-manage)**
-  - 描述：Nav-manage 为静态导航带来强大的管理扩展
-  - 用途：待核查 ｜ 原分类：网站源码 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：JavaScript
-
-- **[zqq-nuli/Cloudflare-Navihive](https://github.com/zqq-nuli/Cloudflare-Navihive)**
-  - 描述：NaviHive 是一个精美的个人网站导航管理系统，帮助你整理和管理你收藏的网站链接。支持分组管理、拖拽排序、暗色模式等功能，让你的网站收藏更有条理、更易访问。
-  - 用途：待核查 ｜ 原分类：网站源码 ｜ 访问状态：HTTP 404（无法打开） ｜ 语言：TypeScript
-
-#### 20.2 HTTP 451（2）
-
-- **[KurtBestor/Hitomi-Downloader](https://github.com/KurtBestor/Hitomi-Downloader)**
-  - 描述：🍰 Desktop utility to download images/videos/music/text from various websites, and more.
-  - 用途：待核查 ｜ 原分类：Win系统 ｜ 访问状态：HTTP 451（无法打开） ｜ 语言：Python
-
-- **[Cyril0563/lanjing_live](https://github.com/Cyril0563/lanjing_live)**
-  - 描述：🐋蓝鲸直播源-长期维护的电视直播源接口、TVBox、Pluto Player、猫影视TV、IPTV、BIUBIU TV、IPTV源、直播源、源享家、蓝鲸直播源、等影视及m3u8播放器通用接口都可观看
-  - 用途：待核查 ｜ 原分类：影音 ｜ 访问状态：HTTP 451（无法打开） ｜ 语言：—
-
 ## 数据说明
 
-- **分类**：18 个一级分类沿用你原来的分类名称（顺序不变），每个分类下按用途细分二级分类；「未分类」只剩 1 个尚未归类的星标项目 `EutropicAI/Final2x`；「待核查」为无法访问的失效链接。
+- **分类**：18 个一级分类沿用你原来的分类名称（顺序不变），每个分类下按用途细分二级分类；「未分类」只剩 1 个尚未归类的星标项目 `EutropicAI/Final2x`。
 - **描述**取自 GitHub 仓库简介原文（可能为中文或英文），未做翻译；没有简介的标为「原仓库未填写简介」。
 - **用途**显示的是该项目所在的二级分类；**语言 / Stars / 更新时间**为抓取时的 GitHub 页面数据。
-- 完整结构化数据见 [`data/stars.json`](data/stars.json)，表格版见 [`data/stars.csv`](data/stars.csv)，待核查清单见 [`data/pending_check.json`](data/pending_check.json)。
+- 完整结构化数据见 [`data/stars.json`](data/stars.json)，表格版见 [`data/stars.csv`](data/stars.csv)。
